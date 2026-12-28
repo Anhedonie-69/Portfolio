@@ -23,6 +23,11 @@ Commit de référence initial : d1a4297179c4a787b91a51acc4a28c82dc881d28
 - 01.6 : cinq fiches prioritaires, quatre projets web complémentaires conservés (Alpine et Cagnotte prioritaires), captures, schémas et vidéo du prototype, présentation sommaire de l'univers (lore privé), préparation progressive validés. Autorisations des contenus exacts en attente.
 - 01.7 : cahier des charges, critères d'acceptation et périmètre de la première version explicitement validés ; cahier des charges officialisé en v1.0.0. Clôture de la session 01 approuvée.
 
+## Session 02 — design
+- Session ouverte sur la branche de refonte à partir du cahier des charges v1.0.0.
+- 02.1 : trois pistes d'interprétation de la direction hybride et principes visuels proposés ; validation attendue.
+- 02.2 à 02.7 : à faire selon le plan détaillé de la session.
+
 ## Documents
 - [Audit initial](Portfolio-Audit.md)
 - [ADR-001 — Socle technologique](ADR-001-Technology-Stack.md)
@@ -32,9 +37,10 @@ Commit de référence initial : d1a4297179c4a787b91a51acc4a28c82dc881d28
 - [Cahier des charges fonctionnel](Functional-Requirements.md)
 - [Registre des décisions](DecisionLog.md)
 - [Session 01 — conception fonctionnelle](Session-01-Functional-Design.md)
+- [Session 02 — design et identité visuelle](Session-02-Visual-Design.md)
 
 ## Reprise
-**Session 02 — Design.** Ouvrir la session par la proposition de direction artistique et références visuelles (02.1), en se fondant sur la vision validée et le cahier des charges Functional-Requirements.md v1.0.0. Détailler ensuite le monogramme, la palette et la typographie, les composants visuels, les maquettes desktop/mobile et la validation de l'identité. La session 02 n'est pas encore ouverte. Les preuves et autorisations exactes en attente restent à suivre avant intégration. Les maquettes, le routage, la structure technique et le déploiement restent à définir et valider avant initialisation React/Vite.
+**Session 02.1 — valider la direction artistique proposée dans Session-02-Visual-Design.md.** Choisir une piste et les principes visuels, puis passer à 02.2 (monogramme BM). Les échantillons de couleurs et compositions restent indicatifs jusqu'à validation. Les preuves et autorisations exactes en attente restent à suivre avant intégration. Les maquettes, le routage, la structure technique et le déploiement restent à définir et valider avant initialisation React/Vite.
 
 La clôture de la session 01 concerne la conception fonctionnelle et le périmètre, non le développement ou la publication du futur site. Les contrôles mobile, accessibilité, performances et liens externes n'ont pas encore été exécutés ; ils restent planifiés. Aucun build React n'a été lancé.
 

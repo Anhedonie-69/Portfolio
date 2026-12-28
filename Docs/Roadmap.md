@@ -1,6 +1,6 @@
 # Feuille de route — refonte du portfolio
 
-Version : 0.1.9  
+Version : 0.1.10  
 Statut : feuille de route initiale validée ; détail des sessions à préciser progressivement  
 Date : 2026-12-28
 
@@ -10,7 +10,7 @@ Les sessions décrivent des livrables et des points de validation, pas des éch�
 | --- | --- | --- | --- |
 | 00 — Initialisation | Auditer, fixer la vision et organiser les travaux | Audit, décisions, documentation, validation du cadre | Terminée — clôture validée par le propriétaire |
 | 01 — Conception fonctionnelle | Structurer les parcours, les contenus et la navigation | Arborescence et exigences v1 approuvées ; sélection des contenus et suivi des autorisations | Terminée — clôture validée par le propriétaire |
-| 02 — Design | Définir l'identité et les composants visuels | Maquettes desktop/mobile, palette, typographie, monogramme, états et interactions validés | Prochaine session — à ouvrir |
+| 02 — Design | Définir l'identité et les composants visuels | Maquettes desktop/mobile, palette, typographie, monogramme, états et interactions validés | En cours — 02.1 |
 | 03 — Socle et implémentation | Initialiser React/Vite/Tailwind, configurer routage, composants et pages | Build local reproductible, pages principales et navigation opérationnelles | À faire |
 | 04 — Intégration des réalisations | Présenter les projets et les preuves techniques disponibles | Fiches et médias approuvés, statuts exacts, liens et contenus réels | À faire |
 | 05 — Validation | Tester le site, ses parcours et le build de production | Rapport des tests, anomalies, contrôles responsive/accessibilité/performance et liens | À faire |
@@ -30,9 +30,9 @@ Les sessions décrivent des livrables et des points de validation, pas des éch�
 
 Voir [le plan détaillé de conception fonctionnelle](Session-01-Functional-Design.md). Les étapes 01.1 à 01.6 sont terminées : parcours utilisateurs, arborescence, navigation, accueil, catalogues, fiches, parcours professionnel, contact et sélection des contenus validés. Le CV et le lore détaillé restent privés. L'étape 01.7 est terminée : [cahier des charges v1.0.0](Functional-Requirements.md), critères d'acceptation, périmètre et clôture approuvés par le propriétaire. Les médias et autorisations exactes restent à préparer et vérifier avant intégration.
 
-## Session 02 — prochaine étape
+## Session 02 — design
 
-Direction artistique et références visuelles, modernisation du monogramme BM, palette et typographie, composants visuels, maquettes desktop et mobile, validation de l'identité. Le plan détaillé et les décisions visuelles seront proposés à l'ouverture ; cette liste ne constitue pas un design validé.
+Voir [le plan détaillé de la session et les pistes de direction artistique](Session-02-Visual-Design.md). L'étape 02.1 est ouverte ; les variantes visuelles et principes proposés doivent être validés avant de détailler le monogramme, la palette et la typographie, les composants et les maquettes desktop/mobile. Aucun design détaillé n'est validé à ce stade.
 
 ## Dépendances
 
