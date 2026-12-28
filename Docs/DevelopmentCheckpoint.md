@@ -13,6 +13,11 @@ Commit de référence initial : d1a4297179c4a787b91a51acc4a28c82dc881d28
 - 00.5 — règles et documentation structurante : cadre initial rédigé et validé par le propriétaire.
 - 00.6 — clôture : validée par le propriétaire. La session 00 est close.
 
+## Session 01 — conception fonctionnelle
+- Session ouverte sur la branche de refonte.
+- 01.1 : parcours U01–U05 et critères C01–C06 proposés, validation attendue.
+- 01.2 à 01.7 : à faire selon le plan détaillé de la session.
+
 ## Documents
 - [Audit initial](Portfolio-Audit.md)
 - [ADR-001 — Socle technologique](ADR-001-Technology-Stack.md)
@@ -21,9 +26,10 @@ Commit de référence initial : d1a4297179c4a787b91a51acc4a28c82dc881d28
 - [Feuille de route](Roadmap.md)
 - [Cahier des charges fonctionnel](Functional-Requirements.md)
 - [Registre des décisions](DecisionLog.md)
+- [Session 01 — conception fonctionnelle et parcours proposés](Session-01-Functional-Design.md)
 
 ## Reprise
-**Session 01 — conception fonctionnelle, première étape : définir les parcours utilisateurs et l'arborescence des pages.** Ensuite, établir l'inventaire des contenus autorisés, préciser le modèle des fiches projets et valider les exigences détaillées. Les maquettes, le routage, la structure technique et le déploiement restent à définir et valider avant initialisation React/Vite.
+**Session 01.1 — valider les parcours utilisateurs et les premières hypothèses de navigation du document Session-01-Functional-Design.md.** Passer ensuite à 01.2, arborescence et navigation, puis établir l'inventaire des contenus autorisés, préciser le modèle des fiches projets et valider les exigences détaillées. Les maquettes, le routage, la structure technique et le déploiement restent à définir et valider avant initialisation React/Vite.
 
 La clôture concerne la préproduction documentaire initiale. Les contrôles mobile, accessibilité, performances et liens externes n'ont pas encore été exécutés ; ils restent planifiés. Aucun build React n'a été lancé.
 
