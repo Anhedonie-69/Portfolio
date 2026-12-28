@@ -1,7 +1,7 @@
 # Session 02 — Design et identité visuelle
 
-Version : 0.1.6  
-Statut : direction artistique validée (02.1) ; monogramme v0.2, déclinaisons, favicon compact et clôture de l'étape validés (02.2) ; palette, typographies, hiérarchie et hébergement local validés (02.3)  
+Version : 0.1.7  
+Statut : direction artistique validée (02.1) ; monogramme v0.2, déclinaisons, favicon compact et clôture de l'étape validés (02.2) ; palette, typographies, hiérarchie et hébergement local validés (02.3) ; design system proposé (02.4)  
 Date : 2026-12-28  
 Référence de départ : 624a9b324eb6302d21d988e6aa84dc84ff14e22f
 
@@ -20,7 +20,7 @@ Ne pas modifier le site, créer le socle React, publier des médias privés ou c
 | 02.1 | Direction artistique | Ambiance, langage visuel, hiérarchie et règles de référence approuvés | Terminée — validée par le propriétaire |
 | 02.2 | Monogramme BM | Variantes originales, lisibilité à petite taille et choix de direction | Terminée — v0.2 et clôture validées par le propriétaire |
 | 02.3 | Palette et typographies | Couleurs sémantiques, familles, hiérarchie, contrastes et licences vérifiés | Terminée — choix de conception validés par le propriétaire ; intégration à faire |
-| 02.4 | Design system | Espacements, grilles, composants, états focus/hover/actif, médias et interactions | À faire |
+| 02.4 | Design system | Espacements, grilles, composants, états focus/hover/actif, médias et interactions | En cours — proposition à valider |
 | 02.5 | Maquettes desktop | Accueil, catalogues, fiche fédératrice, fiche individuelle, parcours et contact ; état introuvable | À faire |
 | 02.6 | Maquettes mobile | Adaptations des pages et de la navigation ; vérification aux largeurs cibles | À faire |
 | 02.7 | Validation et clôture | Charte et maquettes approuvées, contrôles documentés et point de reprise pour le socle | À faire |
@@ -211,6 +211,10 @@ Limiter les longues lignes à environ 65–75 caractères, ne pas forcer les maj
 
 Les quatre choix de conception sont validés par le propriétaire ; 02.3 est terminée au niveau conception. Les couleurs du monogramme sont déjà celles de la palette validée. Les sources SVG de la signature et de la planche indiquent désormais Space Grotesk avec repli sans-serif pour le nom ; aucun fichier de police n'est embarqué et aucun changement des tracés ou du favicon n'est effectué. Les deux SVG modifiés ont été contrôlés comme XML, rendus avec Inkscape et relus visuellement avec une version de Space Grotesk présente dans l'environnement de travail. La correspondance exacte de graisse et le rendu final avec les fichiers WOFF2 sélectionnés restent à vérifier après installation dans le projet. La planche indique désormais le statut validé de la géométrie. 02.4 traitera le design system, les grilles, composants et états. Aucun code applicatif ni configuration de déploiement n'est modifié.
 
-## 6. Reprise
+## 6. Étape 02.4 — Design system
 
-02.1, 02.2 et 02.3 terminées au niveau conception. Reprendre en 02.4 — design system : espacements, grilles, composants, états focus/hover/actif, médias et interactions. Les choix chromatiques et typographiques validés constituent le socle. Le monogramme C v0.2 et ses déclinaisons restent acquis ; la signature indique la famille retenue mais son rendu avec la police réelle reste à vérifier. Le site reste inchangé. Ne pas intégrer les éléments dans le site avant les validations de design et d'implémentation prévues.
+La [spécification Design system v0.1.0](Design/Design-System.md) propose les fondations (échelle d'espacement, dimensions, rayons, contours), grille responsive et deux options de catalogue, navigation desktop/mobile, composants communs, cartes standard/phare, distinction nature/état/preuve, états d'interaction, médias et mouvement. Elle reprend la charte validée sans modification et reste à valider ; aucune maquette finale ni implémentation.
+
+## 7. Reprise
+
+02.1, 02.2 et 02.3 terminées au niveau conception. 02.4 en cours : valider les cinq choix de la spécification Design system v0.1.0 avant de passer aux maquettes desktop en 02.5. Les choix chromatiques et typographiques validés constituent le socle. Le monogramme C v0.2 et ses déclinaisons restent acquis ; la signature indique la famille retenue mais son rendu avec la police réelle reste à vérifier. Le site reste inchangé. Ne pas intégrer les éléments dans le site avant les validations de design et d'implémentation prévues.
