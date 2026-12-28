@@ -49,12 +49,14 @@ Ce registre indexe les décisions actées et les sujets ouverts ; les documents 
 | Accueil desktop (02.5.1) | Composition v0.1 validée : introduction et accès aux domaines, projet fédérateur phare, deux réalisations sélectionnées (prototype et application RPG web), profil, compétences et contact ; contenus exacts à vérifier et autoriser | [Maquettes desktop](Design/Mockups/Desktop/README.md) |
 | Catalogues desktop (02.5.2) | Structure commune, hiérarchie et ordre des deux catalogues, présentation des cartes validés ; application RPG web dans les deux domaines avec une fiche et une source de données uniques. Contenus exacts à vérifier et autoriser | [Maquettes desktop](Design/Mockups/Desktop/README.md) |
 
+| Étude fédératrice et fiche individuelle desktop (02.5.3) | Compositions v0.1 validées : étude fédératrice, structure commune adaptable, sommaire latéral sticky desktop, systèmes et choix techniques, preuves, limites et navigation contextuelle. Contenus exacts, autorisations, interaction et rendu final à vérifier | [Maquettes desktop](Design/Mockups/Desktop/README.md) |
+
 ## Décisions à instruire et valider
 
 - Médias et contenu précis des réalisations à vérifier et autoriser ; critères d'acceptation validés mais résultats de tests encore à établir.
 - Choix technique du routage compatible avec la publication statique.
 - Configuration des dépendances, version de Node, structure React et stratégie de tests.
-- Maquettes 02.5.3 — étude fédératrice et fiche individuelle v0.1 proposées : composition, tronc commun, sommaire latéral, systèmes/choix techniques, preuves et navigation à valider ; autres maquettes desktop/mobile à définir selon le design system v0.1.1 ; fichiers de polices exacts, licences associées et rendu final à contrôler.
+- Autres maquettes desktop (02.5.4 — parcours et contact, puis état introuvable) et mobile à définir selon le design system v0.1.1 ; fichiers de polices exacts, licences associées et rendu final à contrôler.
 - Liste des médias, sources et documents autorisés à paraître.
 - Stratégie GitHub Actions et plan de migration/retour arrière.
 
