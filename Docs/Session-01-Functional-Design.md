@@ -1,7 +1,7 @@
 # Session 01 — Conception fonctionnelle
 
-Version : 0.1.6  
-Statut : conception fonctionnelle et inventaire validés jusqu'à 01.6 ; consolidation proposée pour clôture (01.7)  
+Version : 0.1.7  
+Statut : session 01 clôturée ; conception fonctionnelle, périmètre et critères d'acceptation validés par le propriétaire  
 Date : 2026-12-28  
 Référence de départ : 6e1a44c612f67275fcc334086d9162f52610de81
 
@@ -11,7 +11,7 @@ Traduire la vision approuvée en parcours, arborescence, contenus et critères d
 
 Aucun choix de routage, d'architecture React, de palette ou de maquette définitive n'est arrêté ici. Aucun code applicatif n'est modifié. Les projets et documents individuels ne seront publiés qu'après validation de leur contenu et des droits de diffusion.
 
-## 2. Déroulement proposé
+## 2. Déroulement réalisé
 
 | Étape | Sujet | Livrable / critère de sortie | État |
 | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ Aucun choix de routage, d'architecture React, de palette ou de maquette définit
 | 01.4 | Catalogue et fiches | Modèle des cartes et fiches, états et liens | Terminée — validée par le propriétaire |
 | 01.5 | Parcours professionnel et contact | Structure et modes de diffusion approuvés | Terminée — validée par le propriétaire |
 | 01.6 | Inventaire | Sélection de réalisations et liste de preuves à préparer ; autorisations suivies séparément | Terminée — périmètre et préparation validés |
-| 01.7 | Validation et clôture | Cahier des charges consolidé, décisions et checkpoint | En cours — validation du propriétaire attendue |
+| 01.7 | Validation et clôture | Cahier des charges consolidé, décisions et checkpoint | Terminée — clôture validée par le propriétaire |
 
 ## 3. Étape 01.1 — Parcours utilisateurs validés
 
@@ -81,7 +81,7 @@ Le propriétaire a validé les trois choix suivants :
 - Navigation option A : accès distincts et directs aux domaines jeu vidéo et web (jeu vidéo en premier), avec données et composants communs.
 - Présentation du projet RPG : une étude de cas fédératrice et des fiches individuelles liées, sans duplication des fiches transversales entre domaines.
 
-C01–C06 restent les objectifs de vérification des parcours ; les critères d'acceptation détaillés sont proposés dans le cahier des charges consolidé en 01.7. Le plan fonctionnel est validé en 01.2 ci-dessous ; la structure technique, le routage et le contenu précis ne sont pas encore validés.
+C01–C06 sont les objectifs de vérification des parcours ; les critères d'acceptation détaillés ont été validés avec le cahier des charges v1.0.0 en 01.7. Ils restent à mesurer lors des sessions de validation. Le plan fonctionnel est validé en 01.2 ci-dessous ; la structure technique, le routage et le contenu précis ne sont pas encore validés.
 
 ## 6. Étape 01.2 — Arborescence et navigation validées
 
@@ -146,7 +146,7 @@ Présenter le positionnement de développeur logiciel junior, permettre un accè
 - Utiliser des médias authentiques autorisés, avec légende et alternative textuelle. En leur absence, conserver une présentation textuelle honnête. Pas de vidéo automatique ou de carrousel indispensable.
 - Sur mobile, préserver l'ordre de lecture et les actions essentielles ; vérifier la navigation clavier et les contrastes lors de la conception visuelle.
 
-### Critères candidats
+### Critères associés
 
 - C01 : le titre et les deux domaines sont compris rapidement ; le projet fédérateur est identifiable.
 - C02 : un lien direct pour chaque domaine depuis l'introduction.
@@ -165,7 +165,7 @@ Choix validé : grille simple et responsive en première version, sans moteur de
 
 ### Carte de réalisation commune
 
-| Champ | Règle proposée |
+| Champ | Règle fonctionnelle |
 | --- | --- |
 | Titre et résumé | Identifier la réalisation et son objectif en quelques mots |
 | Nature | Indiquer prototype, outil, application, étude de conception ou projet fédérateur selon le cas |
@@ -210,7 +210,7 @@ Le propriétaire a validé : catalogues en grille simple et ordonnancement manue
 
 Objectif : compléter les réalisations par un profil professionnel synthétique, compréhensible par un recruteur généraliste et cohérent avec le positionnement junior. La page n'est pas une copie intégrale du CV.
 
-| Ordre | Zone | Rôle proposé |
+| Ordre | Zone | Rôle fonctionnel |
 | --- | --- | --- |
 | 1 | Profil | Intitulé professionnel validé, présentation courte de la démarche et des deux domaines |
 | 2 | Formation et qualification | Qualification obtenue, formations pertinentes ; intitulés et informations exactes à contrôler avant diffusion |
@@ -232,7 +232,7 @@ Un CV déjà fourni n'est pas automatiquement autorisé à la publication. Ne pa
 
 Page dédiée conforme à 01.2, validée sans formulaire : courte invitation professionnelle, liens vers les profils ou canaux professionnels publics existants lorsqu'ils sont appropriés, vérifiés et explicitement autorisés ; lien vers le parcours, sans accès public au CV. Aucun formulaire de collecte, service back-end ou suivi analytique en première version. Ne pas afficher d'adresse personnelle, de numéro personnel ou d'autres informations identifiantes non nécessaires. Ne pas ajouter de compte, de lien inventé ou de bouton sans destination. Les coordonnées et liens précis ne sont pas demandés ni consignés dans les documents publics à ce stade.
 
-### Vérifications candidates
+### Vérifications prévues
 
 - F06 : qualification et parcours décrits avec exactitude ; compétences reliées aux réalisations pertinentes ; distinctions explicites entre apprentissage, expérience et projets.
 - F07 / Q06 : seuls les documents et liens professionnels approuvés sont accessibles ; aucun fichier personnel, donnée superflue ou contenu confidentiel dans le dépôt public.
@@ -295,31 +295,31 @@ Collecter les médias sans publier de données personnelles, de chemins privés,
 
 La fin de 01.6 valide le périmètre et la préparation des contenus, pas une autorisation générale de diffusion. Les éléments exacts en attente restent exclus jusqu'à vérification et approbation. Il n'est pas nécessaire de produire toutes les captures avant 01.7 ; les contenus manquants doivent être explicitement suivis.
 
-## 11. Étape 01.7 — Consolidation et proposition de clôture
+## 11. Étape 01.7 — Consolidation et clôture validées
 
-Le [cahier des charges fonctionnel consolidé](Functional-Requirements.md), version 0.2.0, rassemble les décisions 01.1–01.6, les exigences F01–F10, les exigences non fonctionnelles Q01–Q07 et les méthodes d'acceptation associées. Il est soumis à validation explicite du propriétaire avant passage à la version 1.0.0 et clôture de la session.
+Le propriétaire a explicitement validé le cahier des charges fonctionnel, ses critères d'acceptation, le périmètre de la première version et la clôture de la session 01. Le [cahier des charges fonctionnel](Functional-Requirements.md) est officialisé en version 1.0.0 : exigences F01–F10, Q01–Q07 et critères C01–C06. Le contenu substantiel soumis en v0.2.0 est conservé.
 
 ### Contrôle de sortie
 
 | Livrable | État |
 | --- | --- |
-| Parcours U01–U05 et objectifs C01–C06 | Parcours validés ; critères de réussite à approuver avec le cahier des charges, puis à mesurer |
+| Parcours U01–U05 et objectifs C01–C06 | Parcours et critères de réussite validés ; résultats à mesurer |
 | Plan de site, navigation et pages principales | Décisions validées |
 | Modèles de cartes, fiches et étude fédératrice | Décisions validées |
 | Parcours professionnel, contact et CV | Décisions validées ; CV réservé aux candidatures |
 | Sélection et préparation des réalisations | Périmètre validé ; collecte et autorisations précises encore à effectuer |
-| Cahier des charges consolidé | Proposition v0.2.0 à valider |
-| Clôture et passage à la session 02 | Accord du propriétaire attendu |
+| Cahier des charges consolidé | Version 1.0.0 validée |
+| Clôture de la session 01 | Accord explicite du propriétaire reçu ; session 02 prête à être ouverte |
 
 Les contrôles réalisés à ce stade sont documentaires. Aucun build, test de la future interface, vérification des liens externes ni validation de médias n'a été exécuté. La clôture de la conception fonctionnelle ne signifie ni que le site est développé, ni qu'il est prêt à être publié.
 
 ### Conditions de passage à la session 02
 
-- Valider les exigences consolidées et leur cadre d'acceptation ; les tests réels seront menés aux étapes pertinentes.
+- Exigences consolidées et cadre d'acceptation validés ; les tests réels seront menés aux étapes pertinentes.
 - Reporter les choix visuels (monogramme, palette, typographie, maquettes, états responsive et interactions) à la session 02.
 - Reporter les choix techniques détaillés (routage, versions de dépendances, build, stratégie de déploiement) à la préparation de la session 03.
 - Suivre la préparation et l'autorisation des contenus sans bloquer la conception visuelle sur des médias encore absents. Utiliser uniquement des emplacements temporaires neutres dans les maquettes, pas des preuves factices.
 
 ## 12. Reprise
 
-01.1 à 01.6 validées. Relire le cahier des charges v0.2.0, recueillir les éventuelles corrections et l'accord de clôture de 01.7. En cas d'accord, promouvoir le cahier des charges en v1.0.0, actualiser la feuille de route et le checkpoint, puis ouvrir la session 02 selon la validation du propriétaire. Ne pas initialiser React ou modifier main à ce stade.
+01.1 à 01.7 validées et session 01 close. Prochaine session : 02 — Design, en commençant par la direction artistique et les références visuelles, puis le monogramme, la palette et les typographies, les composants visuels, les maquettes desktop/mobile et la validation de l'identité. Le détail du déroulement sera proposé à l'ouverture de la session 02. Les contenus exacts restent à vérifier et autoriser. Ne pas initialiser React ou modifier main à ce stade.

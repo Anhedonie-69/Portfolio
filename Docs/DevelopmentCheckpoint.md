@@ -14,14 +14,14 @@ Commit de référence initial : d1a4297179c4a787b91a51acc4a28c82dc881d28
 - 00.6 — clôture : validée par le propriétaire. La session 00 est close.
 
 ## Session 01 — conception fonctionnelle
-- Session ouverte sur la branche de refonte.
+- Session clôturée sur la branche de refonte après validation explicite du propriétaire.
 - 01.1 : parcours U01–U05 validés ; navigation option A avec données et composants communs ; projet RPG fédérateur et fiches individuelles liées, validés par le propriétaire. C01–C06 sont les objectifs de vérification, non encore testés.
 - 01.2 : arborescence, navigation principale, accès directs et liens contextuels validés ; page Contact dédiée.
 - 01.3 : structure de l'accueil validée ; accroche A technique ; priorité au projet fédérateur ; sélection courte et compétences reliées aux réalisations.
 - 01.4 : catalogues en grille simple et ordre manuel, cartes communes, fiches à structure commune et blocs adaptés, étude de cas fédératrice, distinction nature/état/preuves et publication de médias et liens vérifiés et autorisés validés.
 - 01.5 : page Parcours validée, approche hybride, CV principal et adaptations ciblées, diffusion réservée aux candidatures (option A), page Contact dédiée sans formulaire.
 - 01.6 : cinq fiches prioritaires, quatre projets web complémentaires conservés (Alpine et Cagnotte prioritaires), captures, schémas et vidéo du prototype, présentation sommaire de l'univers (lore privé), préparation progressive validés. Autorisations des contenus exacts en attente.
-- 01.7 : cahier des charges consolidé v0.2.0 et contrôle de sortie documentés ; validation et clôture attendues.
+- 01.7 : cahier des charges, critères d'acceptation et périmètre de la première version explicitement validés ; cahier des charges officialisé en v1.0.0. Clôture de la session 01 approuvée.
 
 ## Documents
 - [Audit initial](Portfolio-Audit.md)
@@ -34,9 +34,9 @@ Commit de référence initial : d1a4297179c4a787b91a51acc4a28c82dc881d28
 - [Session 01 — conception fonctionnelle](Session-01-Functional-Design.md)
 
 ## Reprise
-**Session 01.7 — relire et valider le cahier des charges Functional-Requirements.md v0.2.0, puis approuver explicitement la clôture de la session 01.** Après accord, promouvoir le cahier des charges en v1.0.0 et préparer la session 02 (design). Les preuves et autorisations exactes en attente restent à suivre avant intégration. Les maquettes, le routage, la structure technique et le déploiement restent à définir et valider avant initialisation React/Vite.
+**Session 02 — Design.** Ouvrir la session par la proposition de direction artistique et références visuelles (02.1), en se fondant sur la vision validée et le cahier des charges Functional-Requirements.md v1.0.0. Détailler ensuite le monogramme, la palette et la typographie, les composants visuels, les maquettes desktop/mobile et la validation de l'identité. La session 02 n'est pas encore ouverte. Les preuves et autorisations exactes en attente restent à suivre avant intégration. Les maquettes, le routage, la structure technique et le déploiement restent à définir et valider avant initialisation React/Vite.
 
-La clôture concerne la préproduction documentaire initiale. Les contrôles mobile, accessibilité, performances et liens externes n'ont pas encore été exécutés ; ils restent planifiés. Aucun build React n'a été lancé.
+La clôture de la session 01 concerne la conception fonctionnelle et le périmètre, non le développement ou la publication du futur site. Les contrôles mobile, accessibilité, performances et liens externes n'ont pas encore été exécutés ; ils restent planifiés. Aucun build React n'a été lancé.
 
 Le dépôt est public : ne pas y consigner de données personnelles supplémentaires, d'éléments privés de projets ni de détails confidentiels. Documenter les décisions techniques et les statuts de validation. Toute publication vers main ou modification du déploiement nécessite une validation explicite du propriétaire.
 

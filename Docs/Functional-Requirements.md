@@ -1,7 +1,7 @@
 # Cahier des charges fonctionnel — Portfolio
 
-Version : 0.2.0  
-Statut : consolidation des décisions 01.1–01.6 ; proposition à valider en 01.7 avant version 1.0.0  
+Version : 1.0.0  
+Statut : périmètre, exigences et critères d'acceptation validés par le propriétaire à la clôture de la session 01.7  
 Date : 2026-12-28
 
 ## 1. Périmètre
@@ -14,13 +14,13 @@ Références : [vision](Project-Vision.md), [conception fonctionnelle](Session-0
 - Présentation courte de l'univers ; lore détaillé, prologue, sources privées et CV exclus de la diffusion publique. Refonte du CV et candidatures traitées séparément.
 - Site statique React, Vite et Tailwind CSS, hébergement GitHub Pages conservé. Stratégie de routage, versions, architecture précise et déploiement à valider avant leur mise en oeuvre.
 - Direction artistique hybride tech moderne et studio créatif, monogramme BM à moderniser ; design précis à définir en session 02.
-- Les décisions fonctionnelles sont validées jusqu'à 01.6 ; les critères ci-dessous sont proposés pour approbation en 01.7. Aucune implémentation ni validation de la future interface n'a été effectuée.
+- Les décisions fonctionnelles, le périmètre et les critères ci-dessous ont été validés en 01.7. Aucune implémentation ni validation de la future interface n'a été effectuée.
 
 ## 2. Exigences fonctionnelles
 
 Les identifiants F01–F08 reprennent ceux de la vision. P1 : nécessaire à la première publication ; P2 : amélioration conditionnelle, qui peut être différée. Ces priorités d'exigences sont distinctes des niveaux de mise en avant des réalisations dans l'inventaire. Les médias et liens individuels restent soumis à vérification et autorisation.
 
-| ID | Priorité | Fonction | Critère d'acceptation proposé |
+| ID | Priorité | Fonction | Critère d'acceptation |
 | --- | --- | --- | --- |
 | F01 | P1 | Accueil professionnel | Intitulé exact, accroche technique, deux accès directs aux domaines depuis l'introduction, étude fédératrice en premier, sélection courte de réalisations, profil relié aux preuves, accès au parcours et au contact. |
 | F02 | P1 | Navigation | Cinq destinations principales disponibles depuis toutes les pages et fiches ; retour accueil via monogramme ; indication de la section courante lorsque pertinente ; navigation clavier et mobile ; liens contextuels et état introuvable utile. |
@@ -49,7 +49,7 @@ Les identifiants F01–F08 reprennent ceux de la vision. P1 : nécessaire à la 
 
 Les parcours U01–U05 sont définis dans [la conception fonctionnelle](Session-01-Functional-Design.md). Les critères C01–C06 sont des objectifs à vérifier, non des résultats déjà obtenus. Une action est l'activation d'un lien ou bouton, le défilement n'étant pas compté.
 
-| ID | Contrôle | Méthode proposée |
+| ID | Contrôle | Méthode prévue |
 | --- | --- | --- |
 | C01 | En moins de 30 secondes, repérer le positionnement et un projet pertinent depuis l'accueil | Parcours chronométré à partir de la page d'accueil ; consigner scénario, temps et résultat (objectif, pas mesure acquise). |
 | C02 | Accéder à chacun des deux domaines en une action depuis l'accueil | Suivre les liens de l'introduction ; vérifier leurs destinations. |
@@ -77,4 +77,4 @@ Les parcours U01–U05 sont définis dans [la conception fonctionnelle](Session-
 
 Pour chaque exigence, consigner méthode, données de test, environnement, résultat (non testé / réussi / échec / non applicable justifié), anomalies et éventuelle correction. Une fonctionnalité n'est pas validée uniquement parce qu'elle est implémentée. Aucune valeur de performance, de couverture ou de réussite de test n'est revendiquée à ce stade.
 
-L'approbation du présent cahier des charges porte sur le périmètre et les critères de vérification, pas sur les résultats de tests futurs ni sur l'autorisation de publier les contenus individuels.
+L'approbation explicite du propriétaire le 2026-12-28 porte sur le périmètre et les critères de vérification, pas sur les résultats de tests futurs ni sur l'autorisation de publier les contenus individuels.

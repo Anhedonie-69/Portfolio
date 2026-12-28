@@ -33,10 +33,12 @@ Ce registre indexe les décisions actées et les sujets ouverts ; les documents 
 | Sélection des réalisations (01.6) | Cinq fiches prioritaires ; quatre projets web complémentaires conservés, Alpine et Cagnotte prioritaires parmi eux | [Session 01](Session-01-Functional-Design.md) |
 | Contenus et confidentialité (01.6) | Captures, schémas et vidéo du prototype à préparer ; présentation sommaire de l'univers, lore privé ; autorisations individuelles requises | [Session 01](Session-01-Functional-Design.md) |
 | Préparation (01.6) | Progressive en parallèle de la refonte ; intégration des seuls contenus approuvés | [Session 01](Session-01-Functional-Design.md) |
+| Cahier des charges (01.7) | Version 1.0.0 validée : périmètre de la première version, F01–F10, Q01–Q07, C01–C06 et cadre d'acceptation | [Cahier des charges](Functional-Requirements.md) |
+| Clôture session 01 | Accord explicite du propriétaire ; prochaine session : design | [Session 01](Session-01-Functional-Design.md) et [Checkpoint](DevelopmentCheckpoint.md) |
 
 ## Décisions à instruire et valider
 
-- Cahier des charges consolidé v0.2.0 et clôture de la session 01 (01.7) à valider ; médias et contenu précis des réalisations à vérifier et autoriser.
+- Médias et contenu précis des réalisations à vérifier et autoriser ; critères d'acceptation validés mais résultats de tests encore à établir.
 - Choix technique du routage compatible avec la publication statique.
 - Configuration des dépendances, version de Node, structure React et stratégie de tests.
 - Palette, typographie, monogramme définitif, maquettes et interactions.
