@@ -1,7 +1,7 @@
 # Session 02 — Design et identité visuelle
 
-Version : 0.1.4  
-Statut : direction artistique validée (02.1) ; monogramme v0.2, déclinaisons, favicon compact et clôture de l'étape validés (02.2)  
+Version : 0.1.5  
+Statut : direction artistique validée (02.1) ; monogramme v0.2, déclinaisons, favicon compact et clôture de l'étape validés (02.2) ; palette et typographies proposées (02.3)  
 Date : 2026-12-28  
 Référence de départ : 624a9b324eb6302d21d988e6aa84dc84ff14e22f
 
@@ -19,7 +19,7 @@ Ne pas modifier le site, créer le socle React, publier des médias privés ou c
 | --- | --- | --- | --- |
 | 02.1 | Direction artistique | Ambiance, langage visuel, hiérarchie et règles de référence approuvés | Terminée — validée par le propriétaire |
 | 02.2 | Monogramme BM | Variantes originales, lisibilité à petite taille et choix de direction | Terminée — v0.2 et clôture validées par le propriétaire |
-| 02.3 | Palette et typographies | Couleurs sémantiques, familles, hiérarchie, contrastes et licences vérifiés | À faire |
+| 02.3 | Palette et typographies | Couleurs sémantiques, familles, hiérarchie, contrastes et licences vérifiés | En cours — proposition à valider |
 | 02.4 | Design system | Espacements, grilles, composants, états focus/hover/actif, médias et interactions | À faire |
 | 02.5 | Maquettes desktop | Accueil, catalogues, fiche fédératrice, fiche individuelle, parcours et contact ; état introuvable | À faire |
 | 02.6 | Maquettes mobile | Adaptations des pages et de la navigation ; vérification aux largeurs cibles | À faire |
@@ -57,7 +57,7 @@ Trois interprétations de l'hybride déjà validé. Les codes couleurs sont des 
 - Médias réellement disponibles intégrables sans dépendre d'un arrière-plan spectaculaire.
 - Faisabilité avec le socle validé et sans animations coûteuses ou dépendances superflues (Q03).
 
-Le propriétaire a validé : option C — Studio logiciel ; thème sombre uniquement ; équilibre créatif et professionnel ; animations légères et discrètes ; captures authentiques et schémas. La palette exacte, le dessin du monogramme et les typographies restent à définir et valider.
+Le propriétaire a validé : option C — Studio logiciel ; thème sombre uniquement ; équilibre créatif et professionnel ; animations légères et discrètes ; captures authentiques et schémas. La géométrie du monogramme est validée en 02.2 ; la palette exacte et les typographies sont à valider en 02.3.
 
 ## 4. Étape 02.2 — Modernisation du monogramme BM
 
@@ -125,6 +125,92 @@ Les SVG sont stockés comme **références de design à géométrie validée**, 
 
 Le propriétaire valide la géométrie du monogramme C v0.2, y compris son espacement vertical corrigé, ainsi que la clôture de 02.2. Les déclinaisons et le favicon compact ont déjà été approuvés. Les sources SVG demeurent inchangées lors de cette clôture ; la planche conserve son libellé de proposition d'origine. Les couleurs exactes et la police du bloc avec nom restent à confirmer en 02.3. L'intégration et les tests en situation restent à réaliser.
 
-## 5. Reprise
+## 5. Étape 02.3 — Palette et typographies (proposition v0.1)
 
-02.1 et 02.2 terminées et validées par le propriétaire. Reprendre en 02.3 — palette et typographies : couleurs sémantiques, familles, hiérarchie, contrastes et licences. La géométrie du monogramme C v0.2 et les déclinaisons sont acquises ; les couleurs et la typographie demeurent provisoires. Ne pas intégrer les éléments dans le site avant les validations de design et d'implémentation prévues.
+### Palette — continuité Studio logiciel
+
+Conserver le socle de la direction C et les trois couleurs déjà utilisées dans les SVG du monogramme. Une seule identité pour les projets jeu vidéo et web ; la différence vient de leur hiérarchie et de leurs médias. Les couleurs ci-dessous sont des jetons de conception proposés, non encore intégrés à Tailwind.
+
+| Jeton | Couleur | Rôle |
+| --- | --- | --- |
+| background | #111720 | Fond général bleu nuit |
+| surface | #1A2532 | Cartes, sections et navigation selon les maquettes |
+| surface-raised | #223142 | Zones mises en relief, survol de surface selon contexte |
+| text | #F2F4F7 | Titres et texte principal |
+| text-muted | #B5BFCE | Descriptions, légendes, métadonnées lisibles |
+| accent | #62D9E8 | Liens, actions principales, repères actifs, accent facultatif du logo |
+| accent-hover | #8BE7F1 | Survol des liens et actions accentuées |
+| editorial-accent | #DBAC70 | Détails éditoriaux ponctuels (facultatif, pas de code par domaine) |
+| border-subtle | #39495A | Séparateurs décoratifs uniquement |
+| border-control | #74889E | Contours nécessaires pour identifier un contrôle |
+| success | #82D6A6 | Retour positif et états à signification explicite |
+| warning | #F2C879 | Avertissement |
+| error | #FF9BA5 | Erreur |
+| info | #A8C7FA | Information |
+
+Actions pleines cyan : texte #111720, non blanc ; liens cyan sur surface sombre, soulignement dans les paragraphes. Focus visible cyan sur les surfaces sombres ; sur un contrôle cyan, prévoir un contour sombre séparé du fond sombre par un anneau cyan (à valider en 02.4). Ne pas utiliser la couleur seule pour indiquer un état, une preuve ou la nature d'un projet ; associer libellés, forme et/ou icône. Ne pas traiter un prototype comme un avertissement par défaut. Les contours subtils et différences entre surfaces ne suffisent pas à identifier un contrôle. Les jetons d'état désignent des retours d'interface ; leur usage dans les fiches sera défini en 02.4. L'ambre éditorial est distinct de l'avertissement par son contexte et son libellé, non par la couleur seule.
+
+Deux traitements possibles : palette complète avec ambre éditorial ponctuel (recommandé), ou palette resserrée sans ambre éditorial (cyan seul comme accent de marque ; couleurs d'état conservées). Le cyan n'est pas destiné à colorer toutes les zones de l'interface.
+
+### Contrastes calculés
+
+Calcul par luminance relative sRGB et rapport (Lclaire + 0,05) / (Lsombre + 0,05), sans arrondir pour la décision de conformité ; valeurs affichées à deux décimales. Référence WCAG 2.2 AA : 4,5:1 pour texte ordinaire, 3:1 pour grand texte, 3:1 pour informations visuelles non textuelles nécessaires aux contrôles et états.
+
+| Couleur | Fond | Surface | Surface relevée |
+| --- | ---: | ---: | ---: |
+| text (#F2F4F7) | 16.33 | 14.07 | 12.02 |
+| muted (#B5BFCE) | 9.69 | 8.35 | 7.13 |
+| accent (#62D9E8) | 10.80 | 9.31 | 7.95 |
+| hover (#8BE7F1) | 12.68 | 10.92 | 9.33 |
+| warm (#DBAC70) | 8.69 | 7.49 | 6.40 |
+| border (#39495A) | 1.95 | 1.68 | 1.43 |
+| control (#74889E) | 4.93 | 4.25 | 3.63 |
+| success (#82D6A6) | 10.38 | 8.95 | 7.64 |
+| warning (#F2C879) | 11.41 | 9.83 | 8.39 |
+| error (#FF9BA5) | 8.98 | 7.74 | 6.61 |
+| info (#A8C7FA) | 10.46 | 9.02 | 7.70 |
+
+Texte sombre sur cyan : 10,80:1 ; sur cyan de survol : 12,68:1. Texte clair sur cyan : 1,51:1, à proscrire. Le contour décoratif ne satisfait pas le seuil non textuel et reste strictement décoratif ; le contour fonctionnel proposé dépasse 3:1 sur chacune des surfaces testées. Ces calculs ne constituent pas une certification d'accessibilité du site : les combinaisons définitives, états, focus, superpositions, textes sur images, zoom et mobile seront contrôlés après conception et intégration. Les textes sur médias sont à placer sur fond opaque ou séparés de l'image plutôt que de supposer un contraste suffisant.
+
+Références : [W3C — contraste minimum (1.4.3)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum) ; [W3C — contraste non textuel (1.4.11)](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast).
+
+### Typographies — trois options
+
+| Option | Titres et signature | Lecture, navigation, interface | Intention |
+| --- | --- | --- | --- |
+| A — Studio logiciel (recommandée) | Space Grotesk, 600–700 | Inter, 400–600 | Géométrie technique des titres en écho au BM, lecture neutre des études de cas |
+| B — Atelier technique | IBM Plex Sans, 600–700 | IBM Plex Sans, 400–600 | Une famille cohérente au caractère technique et humaniste |
+| C — Sobriété fonctionnelle | Inter, 600–700 | Inter, 400–600 | Neutralité maximale, un seul système de police |
+
+Code et identifiants techniques : pile monospace système (ui-monospace, SFMono-Regular, Consolas, monospace), réservée au code, pas aux métadonnées systématiquement. Le choix de la famille de titres s'appliquerait au libellé du nom de la signature BM, sans retoucher les tracés du monogramme ni le favicon.
+
+Les sources des trois familles indiquent une licence SIL Open Font License 1.1 ; les familles candidates couvrent le latin étendu ou proposent une couverture multilingue. Liens vers les sources et spécimens officiels : [Space Grotesk](https://github.com/floriankarsten/space-grotesk/blob/master/README.md), [Inter](https://rsms.me/inter/), [IBM Plex](https://www.ibm.com/design/language/typography/typeface/) et [licence IBM Plex Sans](https://github.com/IBM/plex/blob/master/packages/plex-sans/LICENSE.txt). Avant intégration, choisir les versions exactes, vérifier les fichiers de licence et les glyphes français/anglais (é, è, ê, ç, œ, É, Œ, guillemets, apostrophe), conserver les notices, privilégier les WOFF2 locaux et les graisses nécessaires, avec polices de repli système et font-display: swap. Aucun fichier de police n'a été installé ou rendu à ce stade ; les spécimens des éditeurs servent à comparer les dessins. L'impact réseau, les changements de mise en page et le rendu effectif seront à mesurer.
+
+### Hiérarchie de texte proposée
+
+Taille en px à racine 16 px (équivalents rem à utiliser en implémentation) ; adaptation fluide ou paliers à fixer en 02.4 et maquettes. Les titres gardent un ordre sémantique H1/H2/H3 indépendant du style.
+
+| Rôle | Bureau | Mobile | Graisse | Interligne |
+| --- | --- | --- | --- | --- |
+| H1 — titre de page / accroche | 48 px | 34 px | 700 | 1,15 |
+| H2 — section | 32 px | 26 px | 600 | 1,25 |
+| H3 — titre de fiche/carte | 24 px | 21 px | 600 | 1,3 |
+| Texte courant | 16 px | 16 px | 400 | 1,65 |
+| Introduction | 18 px | 17 px | 400 | 1,6 |
+| Navigation, boutons | 15–16 px | 15–16 px | 600 | 1,4 |
+| Métadonnées, légendes | 14 px | 14 px | 400–500 | 1,5 |
+
+Limiter les longues lignes à environ 65–75 caractères, ne pas forcer les majuscules ni justifier les paragraphes. Taille et poids ne remplacent pas les états visibles et la structure. Les visuels authentiques restent prioritaires ; aucun exemple de capture de gameplay n'est inventé.
+
+### Validation attendue
+
+1. Palette Studio logiciel (couleurs et rôles) ; traitement complet avec accent ambre ponctuel ou resserré sans accent ambre éditorial.
+2. Typographies A, B ou C ; police monospace système pour les extraits techniques ; famille de titres pour la signature.
+3. Échelle typographique proposée, à ajuster aux maquettes.
+4. Stratégie d'hébergement local des polices sélectionnées, notices incluses et vérifications à l'intégration.
+
+Ces choix ne sont pas encore validés. La validation de 02.3 déclenchera la mise à jour des références de couleur et de la signature si nécessaire, sans changer le dessin BM ou la géométrie favicon. 02.4 traitera le design system, les grilles, composants et états. Aucun code applicatif ni configuration de déploiement n'est modifié.
+
+## 6. Reprise
+
+02.1 et 02.2 terminées et validées par le propriétaire. 02.3 en cours : proposition v0.1 documentée, contrastes calculés et licences des familles candidates consultées. Valider les quatre choix avant de clôturer 02.3. Les sources SVG et le site restent inchangés. La géométrie du monogramme C v0.2 et les déclinaisons sont acquises ; les couleurs et la typographie demeurent provisoires. Ne pas intégrer les éléments dans le site avant les validations de design et d'implémentation prévues.
