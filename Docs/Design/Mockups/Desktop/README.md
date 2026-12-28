@@ -1,6 +1,6 @@
 # Maquettes desktop — session 02.5
 
-Version : 0.1.8  
+Version : 0.1.9  
 Statut : accueil desktop v0.1 validé au niveau conception (02.5.1) ; catalogues desktop v0.1 validés au niveau conception (02.5.2) ; étude fédératrice et fiche individuelle v0.1 validées au niveau conception (02.5.3) ; Parcours et Contact v0.1 validés au niveau conception (02.5.4)  
 Date : 2026-12-28
 
@@ -14,7 +14,7 @@ Références : [design system v0.1.1](../../Design-System.md), [conception fonct
 | 02.5.2 — Catalogues Jeu vidéo et Web | v0.1 validées — grille éditoriale commune |
 | 02.5.3 — Étude fédératrice et fiche individuelle | v0.1 validées — structure commune, blocs adaptés et sommaire desktop |
 | 02.5.4 — Parcours et Contact | v0.1 validées sans modification |
-| 02.5.5 — État introuvable | v0.1 à valider |
+| 02.5.5 — État introuvable | v0.1 validée |
 
 Ne pas clôturer 02.5 après validation de l'accueil seul. Réutiliser les composants de l'accueil pour les pages suivantes ; conserver les règles validées de la session 02.4.
 
@@ -181,9 +181,12 @@ Les deux compositions v0.1 sont validées sans modification par le propriétaire
 
 ## 02.5.5 — État introuvable (v0.1)
 
-02.5.5 : cinq orientations préliminaires validées (composition centrée, code 404 typographique, message neutre, retour accueil prioritaire, accès aux deux catalogues). Maquette v0.1 SVG 1440 × 900 et HTML autonome ; conteneur 720 px, navigation commune sans état actif. Liens illustratifs. Revue statique des sources uniquement ; rendu SVG et navigateur, focus et routage non testés. Validation finale attendue.
+02.5.5 : cinq orientations préliminaires validées (composition centrée, code 404 typographique, message neutre, retour accueil prioritaire, accès aux deux catalogues). Maquette v0.1 SVG 1440 × 900 et HTML autonome ; conteneur 720 px, navigation commune sans état actif. Liens illustratifs. Revue statique des sources uniquement ; rendu SVG et navigateur, focus et routage non testés. Composition validée sans modification par le propriétaire.
 
 - [Planche SVG](404-desktop.svg)
 - [Maquette HTML autonome](404-desktop.html)
 
 Le bandeau de travail ne fait pas partie du site. Aucun code applicatif ni configuration Pages modifié.
+
+
+**Clôture 02.5 —** 02.5.5 : maquette 404 desktop v0.1 validée sans modification. Les neuf compositions desktop sont approuvées. Prochaine étape : 02.6 — maquettes mobile. Les sources SVG/HTML restent inchangées ; rendu 404, tests navigateur, accessibilité et routage restent à vérifier. Aucun changement applicatif ni publication.
