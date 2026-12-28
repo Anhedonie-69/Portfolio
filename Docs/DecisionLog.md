@@ -38,15 +38,15 @@ Ce registre indexe les décisions actées et les sujets ouverts ; les documents 
 | Direction artistique (02.1) | Option C — Studio logiciel ; thème sombre uniquement ; équilibre créatif et professionnel | [Session 02](Session-02-Visual-Design.md) |
 | Animation et visuels (02.1) | Animations légères et discrètes ; captures authentiques et schémas | [Session 02](Session-02-Visual-Design.md) |
 | Direction du monogramme (02.2) | Variante C — Emblème ouvert ; monochrome clair avec accent cyan facultatif ; ensemble des déclinaisons | [Session 02](Session-02-Visual-Design.md) |
-
-| Déclinaisons et favicon (02.2) | Déclinaisons et favicon compact validés ; demande de réduction de l'espacement vertical des angles du signe principal, géométrie corrigée à approuver | [Session 02](Session-02-Visual-Design.md) |
+| Déclinaisons et favicon (02.2) | Déclinaisons et favicon compact validés | [Session 02](Session-02-Visual-Design.md) |
+| Géométrie et clôture (02.2) | Monogramme C v0.2 validé, espacement corrigé (25 à 12 unités), clôture explicitement approuvée ; prochaine étape 02.3 | [Session 02](Session-02-Visual-Design.md) et [Checkpoint](DevelopmentCheckpoint.md) |
 
 ## Décisions à instruire et valider
 
 - Médias et contenu précis des réalisations à vérifier et autoriser ; critères d'acceptation validés mais résultats de tests encore à établir.
 - Choix technique du routage compatible avec la publication statique.
 - Configuration des dépendances, version de Node, structure React et stratégie de tests.
-- Espacement vertical du monogramme C v0.2 à approuver ; palette, typographie, maquettes et états d'interaction.
+- Palette, typographie, maquettes et états d'interaction à approuver.
 - Liste des médias, sources et documents autorisés à paraître.
 - Stratégie GitHub Actions et plan de migration/retour arrière.
 
