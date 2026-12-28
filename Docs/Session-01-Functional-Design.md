@@ -1,7 +1,7 @@
 # Session 01 — Conception fonctionnelle
 
-Version : 0.1.4  
-Statut : parcours, navigation, accueil et fiches validés (01.1–01.4) ; parcours professionnel et contact proposés (01.5)  
+Version : 0.1.5  
+Statut : conception fonctionnelle validée jusqu'à 01.5 ; inventaire proposé (01.6)  
 Date : 2026-12-28  
 Référence de départ : 6e1a44c612f67275fcc334086d9162f52610de81
 
@@ -19,8 +19,8 @@ Aucun choix de routage, d'architecture React, de palette ou de maquette définit
 | 01.2 | Arborescence et navigation | Plan de site, navigation globale et accès directs approuvés | Terminée — validée par le propriétaire |
 | 01.3 | Accueil | Hiérarchie des sections, accroche et appels à l'action | Terminée — validée par le propriétaire |
 | 01.4 | Catalogue et fiches | Modèle des cartes et fiches, états et liens | Terminée — validée par le propriétaire |
-| 01.5 | Parcours professionnel et contact | Structure et modes de diffusion approuvés | En cours — proposition ci-dessous |
-| 01.6 | Inventaire | Liste des projets, preuves et médias disponibles et autorisés | À faire |
+| 01.5 | Parcours professionnel et contact | Structure et modes de diffusion approuvés | Terminée — validée par le propriétaire |
+| 01.6 | Inventaire | Sélection de réalisations et liste de preuves à préparer ; autorisations suivies séparément | En cours — proposition ci-dessous |
 | 01.7 | Validation et clôture | Cahier des charges consolidé, décisions et checkpoint | À faire |
 
 ## 3. Étape 01.1 — Parcours utilisateurs validés
@@ -204,7 +204,7 @@ Une page dédiée présente la vision du projet à haut niveau, ses objectifs te
 
 Le propriétaire a validé : catalogues en grille simple et ordonnancement manuel, composant de carte commun, tronc commun de fiche avec blocs adaptés, étude de cas fédératrice avec liens vers les fiches, distinction nature/état/preuve, et publication des seuls médias et liens vérifiés et autorisés. Le modèle de données technique, le design, les projets précis et leurs contenus restent ouverts ; aucun code n'est ajouté.
 
-## 9. Étape 01.5 — Proposition fonctionnelle du parcours professionnel et du contact
+## 9. Étape 01.5 — Parcours professionnel et contact validés
 
 ### Page Parcours
 
@@ -216,23 +216,21 @@ Objectif : compléter les réalisations par un profil professionnel synthétique
 | 2 | Formation et qualification | Qualification obtenue, formations pertinentes ; intitulés et informations exactes à contrôler avant diffusion |
 | 3 | Compétences | Groupes jeu vidéo et outils, web, conception et qualité logicielle ; exemples reliés aux fiches |
 | 4 | Parcours et expériences | Synthèse des expériences pertinentes et compétences transférables ; distinguer expérience professionnelle, formation et projets personnels |
-| 5 | CV et suite | Accès au CV selon le mode de diffusion retenu, renvoi vers Contact et projets |
+| 5 | Suite | Renvoi vers Contact et projets ; CV réservé aux candidatures, sans téléchargement public |
 
-Préférer un parcours orienté compétences et réalisations, avec chronologie courte si utile, plutôt qu'une chronologie exhaustive. Ne pas inventer d'expérience professionnelle en studio ni de niveau de maîtrise. Les intitulés, dates et contenus biographiques précis feront l'objet d'une revue privée avant toute diffusion.
+Approche hybride validée : parcours orienté compétences et réalisations, avec chronologie synthétique si utile, plutôt qu'une chronologie exhaustive. Ne pas inventer d'expérience professionnelle en studio ni de niveau de maîtrise. Les intitulés, dates et contenus biographiques précis feront l'objet d'une revue privée avant toute diffusion.
 
 ### CV
 
-Proposer un CV principal cohérent avec le positionnement de développeur logiciel junior, orienté jeu vidéo et développement web, puis une adaptation ciblée si nécessaire pour les candidatures. Une version courte, lisible, à texte sélectionnable est recommandée ; le contenu et la longueur exacte seront travaillés séparément.
+Choix validé : un CV principal cohérent avec le positionnement de développeur logiciel junior, orienté jeu vidéo et développement web, puis des adaptations ciblées si nécessaire pour les candidatures. Une version courte, lisible, à texte sélectionnable est recommandée ; le contenu et la longueur exacte seront travaillés séparément.
 
-Deux modes de diffusion à arbitrer :
-- A — CV complet réservé aux candidatures, page Parcours publique synthétique ; le CV n'est pas commité dans le dépôt public (recommandé par défaut).
-- B — Version publique distincte, limitée aux informations professionnelles nécessaires, PDF validé et expurgé de toute donnée personnelle ou sensible non nécessaire, après contrôle du contenu et des métadonnées. Le CV complet reste réservé aux candidatures.
+Mode de diffusion A validé : CV réservé aux candidatures, page Parcours publique synthétique ; aucun nouveau CV n'est commité dans le dépôt public ni proposé au téléchargement. L'option B de version publique distincte n'est pas retenue.
 
-Un CV déjà fourni n'est pas automatiquement autorisé à la publication. Ne pas publier de coordonnées personnelles, adresse, informations de naissance ou autres données non nécessaires. Ne pas inclure de lien de téléchargement avant disponibilité et autorisation explicite du fichier public. Toute version de CV doit rester cohérente avec les informations vérifiées du portfolio.
+Un CV déjà fourni n'est pas automatiquement autorisé à la publication. Ne pas publier de coordonnées personnelles, adresse, informations de naissance ou autres données non nécessaires. Ne pas inclure de lien de téléchargement public dans le mode A validé. Toute version de CV doit rester cohérente avec les informations vérifiées du portfolio.
 
 ### Page Contact
 
-Page dédiée conforme à 01.2. Proposition : courte invitation professionnelle, liens vers les profils ou canaux professionnels publics existants lorsqu'ils sont appropriés, vérifiés et explicitement autorisés ; lien vers le parcours et accès au CV uniquement selon la décision de diffusion. Aucun formulaire de collecte, service back-end ou suivi analytique en première version. Ne pas afficher d'adresse personnelle, de numéro personnel ou d'autres informations identifiantes non nécessaires. Ne pas ajouter de compte, de lien inventé ou de bouton sans destination. Les coordonnées et liens précis ne sont pas demandés ni consignés dans les documents publics à ce stade.
+Page dédiée conforme à 01.2, validée sans formulaire : courte invitation professionnelle, liens vers les profils ou canaux professionnels publics existants lorsqu'ils sont appropriés, vérifiés et explicitement autorisés ; lien vers le parcours, sans accès public au CV. Aucun formulaire de collecte, service back-end ou suivi analytique en première version. Ne pas afficher d'adresse personnelle, de numéro personnel ou d'autres informations identifiantes non nécessaires. Ne pas ajouter de compte, de lien inventé ou de bouton sans destination. Les coordonnées et liens précis ne sont pas demandés ni consignés dans les documents publics à ce stade.
 
 ### Vérifications candidates
 
@@ -240,8 +238,63 @@ Page dédiée conforme à 01.2. Proposition : courte invitation professionnelle,
 - F07 / Q06 : seuls les documents et liens professionnels approuvés sont accessibles ; aucun fichier personnel, donnée superflue ou contenu confidentiel dans le dépôt public.
 - C05 / C06 : accès direct au parcours et au contact depuis la navigation ; mêmes fonctions essentielles au clavier et sur mobile.
 
-À valider : structure de la page Parcours, organisation orientée compétences avec chronologie synthétique, principe d'un CV principal et adaptations ciblées, mode de diffusion du CV, page Contact sans formulaire avec uniquement des canaux professionnels publics approuvés. Les informations individuelles et liens exacts restent à vérifier et autoriser ; aucune nouvelle donnée personnelle n'est ajoutée.
+Le propriétaire a validé : structure de la page Parcours, organisation hybride, CV principal et adaptations ciblées, diffusion A réservée aux candidatures, page Contact dédiée sans formulaire. Les informations individuelles et liens exacts restent à vérifier et autoriser ; aucune nouvelle donnée personnelle n'est ajoutée.
 
-## 10. Reprise
+## 10. Étape 01.6 — Proposition d'inventaire et préparation des contenus
 
-01.1 à 01.4 validées. Confirmer le modèle fonctionnel du parcours professionnel et du contact (01.5), puis établir l'inventaire des réalisations, preuves et contenus autorisés (01.6). Ne pas initialiser React à ce stade.
+### Périmètre candidat pour la première version
+
+L'inventaire ci-dessous est fonctionnel et public-compatible : les réalisations non publiques sont désignées par leur rôle, sans noms privés ni détails internes. Les projets déjà affichés dans le catalogue public sont repris de la source existante. Leur sélection et leur contenu final restent à valider.
+
+| Élément | Destination candidate | Nature | Priorité |
+| --- | --- | --- | --- |
+| Projet RPG fédérateur | Accueil et jeu vidéo | Étude de cas de synthèse | P1 |
+| Prototype de jeu | Jeu vidéo | Prototype | P1 |
+| Outil de conception de données | Jeu vidéo | Outil logiciel | P1 |
+| Travaux de conception technique | Jeu vidéo | Documentation et conception | P1 |
+| Application RPG web | Web et liens depuis l'étude de cas | Application web | P1 |
+| Alpine | Web | Réalisation déjà affichée | P2 |
+| Cagnotte | Web | Réalisation déjà affichée | P2 |
+| Météo | Web | Réalisation déjà affichée | P2 |
+| Drum-Pad | Web | Réalisation déjà affichée | P2 |
+
+P1 : noyau candidat prioritaire pour la première version, sous réserve d'une description vérifiable et autorisée. P2 : sélection complémentaire selon qualité, pertinence et disponibilité. Aucun projet privé n'est rendu public par cet inventaire. Les quatre projets existants figurent dans `assets/projects.js` ; leur fonctionnement, leurs liens, droits et contributions ne sont pas revérifiés ici.
+
+### Preuves candidates et collecte
+
+| Élément | Contenus à préparer ou vérifier |
+| --- | --- |
+| Étude fédératrice | Synthèse publique courte, schéma original des réalisations liées, état de chacune, média autorisé si disponible |
+| Prototype | Captures réelles des systèmes représentatifs ; courte démonstration facultative de la boucle de jeu ; état et limites |
+| Outil | Captures autorisées si interface disponible ; schéma d'architecture ou de données ; résultats de tests seulement après vérification de leur périmètre et de leur référence |
+| Conception | Schéma ou aperçu documentaire spécialement préparé pour diffusion ; distinguer explicitement conception et implémentation |
+| Application web | Captures réelles, fonctionnalités, architecture et contribution ; URL ou démonstration seulement si accessible et autorisée |
+| Réalisations web existantes | Vérifier les destinations, la contribution, les droits et la pertinence ; capturer une vue réelle si retenue |
+| Parcours professionnel | Informations essentielles vérifiées et compétences reliées aux réalisations ; CV réservé aux candidatures et non publié |
+| Contact et identité | Canaux professionnels publics approuvés ; monogramme et médias d'identité à concevoir en session 02 |
+
+Proposition de priorité : une description vérifiée et au moins une preuve pertinente lorsqu'elle existe pour chaque réalisation prioritaire ; média optionnel si indisponible. Les preuves peuvent être préparées progressivement ; la conception visuelle peut utiliser des emplacements neutres et temporaires sans les présenter comme des captures réelles.
+
+### Suivi des contenus et autorisation
+
+Pour chaque réalisation ou média, distinguer trois dimensions indépendantes :
+- Disponibilité : à préparer, existant à récupérer ou disponible.
+- Vérification : non vérifié, déclaré, documentaire ou vérifié (indiquer la portée et la référence appropriées).
+- Diffusion : en attente, autorisée pour le contenu exact ou exclue.
+
+La revue nominative des contenus non publics se fait hors dépôt public. L'autorisation porte sur l'élément précis, pas sur l'intégralité d'un dépôt, d'un document ou d'une archive. Seuls les contenus effectivement vérifiés et explicitement approuvés sont intégrés dans le portfolio. Les fichiers sources privés, archives de travail, CV et métadonnées sensibles sont conservés hors dépôt. Les liens externes déjà présents doivent également être revérifiés avant réutilisation.
+
+Collecter les médias sans publier de données personnelles, de chemins privés, de secrets, de contenus tiers non autorisés ni de détails confidentiels. Pour les captures vidéo : vérifier aussi les notifications, l'audio et les éléments visibles ; prévoir légendes et alternatives adaptées. Aucun média n'a été collecté, importé ni validé pour diffusion lors de cette étape.
+
+### Décisions attendues
+
+- Sélection des réalisations prioritaires et ordre de présentation des projets complémentaires.
+- Type de preuves à préparer, et stratégie de sélection des éléments issus des travaux non publics.
+- Exclusion du CV et des sources privées ; validation ultérieure des contenus précis, sans ouvrir de dépôt privé.
+- Préparation progressive des contenus en parallèle du design, intégration en session 04 et contrôle avant publication.
+
+La fin de 01.6 valide le périmètre et la préparation des contenus, pas une autorisation générale de diffusion. Les éléments exacts en attente restent exclus jusqu'à vérification et approbation. Il n'est pas nécessaire de produire toutes les captures avant 01.7 ; les contenus manquants doivent être explicitement suivis.
+
+## 11. Reprise
+
+01.1 à 01.5 validées. Confirmer le périmètre candidat et le plan de collecte de 01.6 avant de consolider le cahier des charges et clôturer la session 01 (01.7). Les contenus exacts et leurs autorisations restent à vérifier avant intégration. Ne pas initialiser React à ce stade.
