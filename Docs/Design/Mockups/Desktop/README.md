@@ -1,7 +1,7 @@
 # Maquettes desktop — session 02.5
 
-Version : 0.1.3  
-Statut : accueil desktop v0.1 validé au niveau conception (02.5.1) ; catalogues desktop v0.1 validés au niveau conception (02.5.2) ; autres maquettes à concevoir  
+Version : 0.1.4  
+Statut : accueil desktop v0.1 validé au niveau conception (02.5.1) ; catalogues desktop v0.1 validés au niveau conception (02.5.2) ; étude fédératrice et fiche individuelle v0.1 proposées (02.5.3)  
 Date : 2026-12-28
 
 Références : [design system v0.1.1](../../Design-System.md), [conception fonctionnelle 01.3](../../../Session-01-Functional-Design.md), [cahier des charges v1.0.0](../../../Functional-Requirements.md).
@@ -99,3 +99,41 @@ Le propriétaire a validé les cinq choix de la session 02.5.2 :
 5. Cartes communes : état et nature distincts, technologies à vérifier, médias autorisés ou présentation textuelle.
 
 Les deux compositions v0.1 sont validées ; les fichiers SVG et HTML restent inchangés. Cette validation ne vaut pas autorisation de diffusion des contenus exacts ni contrôle de rendu navigateur. Prochaine étape : 02.5.3 — étude fédératrice et fiche individuelle. Les autres maquettes desktop restent à concevoir.
+
+## 02.5.3 — Étude de cas fédératrice et fiche individuelle (v0.1)
+
+**Statut : propositions à valider.** Les deux pages répondent à des intentions distinctes : comprendre le projet d'ensemble, puis examiner une contribution particulière sans recopier l'étude principale.
+
+| Maquette | Planche | Prototype HTML autonome |
+| --- | --- | --- |
+| Étude fédératrice, 1440 × 1912 | [SVG](etude-federatrice-desktop.svg) | [HTML](etude-federatrice-desktop.html) |
+| Fiche individuelle type, 1440 × 2440 | [SVG](fiche-individuelle-desktop.svg) | [HTML](fiche-individuelle-desktop.html) |
+
+### Étude fédératrice
+
+- Retour au catalogue Jeu vidéo, nature et état distincts, titre, synthèse et média 16:9 à préparer ; accès aux réalisations liées.
+- Vision et objectifs, axes de travail, présentation sommaire de l'univers sans lore privé.
+- Quatre cartes éditoriales textuelles (prototype, outil de conception de données, travaux de conception technique, application RPG web), chacune avec nature, état et lien illustratif vers sa fiche. Pas de duplication des preuves détaillées ni de seconde fiche pour l'application transversale.
+- Démarche, preuves à vérifier, état et perspectives ; retour au catalogue et accès au prototype.
+
+### Fiche individuelle
+
+- En-tête : retour(s) contextuel(s), titre, nature, domaine, résumé et panneau de métadonnées (nature, état, technologies si vérifiées).
+- Lecture principale 824 px, sommaire latéral 372 px, gouttière 52 px dans le conteneur 1248 px. Sommaire illustratif proposé sticky sur desktop, à tester avec l'en-tête et le focus ; comportement mobile en 02.6.
+- Tronc commun : contexte et objectif, contribution effective, réalisations et choix techniques, preuves et validation, état et perspectives, liens contextuels.
+- Exemple retenu : prototype de jeu. Schéma conceptuel de boucle, description des systèmes, questions techniques à documenter, emplacement de démonstration ; le schéma ne représente pas une architecture de code vérifiée. Le périmètre exact de contribution, les statuts, les technologies et les résultats restent à établir avant publication.
+- Adapter le bloc technique (flux, architecture, données, interfaces, documentation) et les preuves au type de réalisation ; mêmes sections et source de données par fiche, pas de sections artificielles en l'absence de contenu. Huit fiches individuelles et une étude fédératrice prévues.
+
+### Contrôles et limites
+
+Deux SVG analysés comme XML, rendus à leur résolution et relus visuellement ; HTML analysés avec un parseur. Rendu HTML dans un navigateur indisponible, interactions, focus, accessibilité et responsive non testés. Les SVG sont des planches fixes ; les HTML sont des traductions autonomes de la composition, non des pages finales ni une équivalence pixel à pixel. Les cadres pointillés et textes de travail ne constituent pas des preuves ; les noms non publics, médias réels, lore détaillé et sources privées ne figurent pas dans le dépôt. Les liens ne sont qu'illustratifs. Aucune modification du site ni de son déploiement.
+
+### Validation attendue
+
+1. Étude fédératrice : introduction, vision, quatre réalisations liées et état global.
+2. Fiche individuelle : en-tête, métadonnées, tronc commun et exemple prototype.
+3. Sommaire latéral : organisation et accès contextuel.
+4. Présentation des systèmes et des décisions techniques, adaptable aux autres projets.
+5. Preuves, limites, état et navigation de fin de fiche.
+
+Après validation : 02.5.4 — parcours et contact, puis état introuvable selon le plan.

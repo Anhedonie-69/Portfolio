@@ -54,7 +54,7 @@ Ce registre indexe les décisions actées et les sujets ouverts ; les documents 
 - Médias et contenu précis des réalisations à vérifier et autoriser ; critères d'acceptation validés mais résultats de tests encore à établir.
 - Choix technique du routage compatible avec la publication statique.
 - Configuration des dépendances, version de Node, structure React et stratégie de tests.
-- Autres maquettes desktop/mobile à définir et valider (02.5.3 — étude fédératrice et fiche individuelle) selon le design system v0.1.1 ; fichiers de polices exacts, licences associées et rendu final à contrôler.
+- Maquettes 02.5.3 — étude fédératrice et fiche individuelle v0.1 proposées : composition, tronc commun, sommaire latéral, systèmes/choix techniques, preuves et navigation à valider ; autres maquettes desktop/mobile à définir selon le design system v0.1.1 ; fichiers de polices exacts, licences associées et rendu final à contrôler.
 - Liste des médias, sources et documents autorisés à paraître.
 - Stratégie GitHub Actions et plan de migration/retour arrière.
 

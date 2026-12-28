@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototype de jeu — Maquette desktop 02.5.3 / v0.1</title>
+<style>
+:root{color-scheme:dark;--bg:#111720;--surface:#1A2532;--raised:#223142;--text:#F2F4F7;--muted:#B5BFCE;--cyan:#62D9E8;--hover:#8BE7F1;--amber:#DBAC70;--border:#39495A;--control:#74889E;--head:"Space Grotesk",system-ui,sans-serif;--body:"Inter",system-ui,sans-serif}
+*,*:before,*:after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.65 var(--body)}
+h1,h2,h3,p{margin:0} h1,h2,h3{font-family:var(--head);letter-spacing:-.025em;font-weight:600} h1{font-size:48px;line-height:1.15;font-weight:700} h2{font-size:32px;line-height:1.25} h3{font-size:24px;line-height:1.3}
+.wrap{width:min(calc(100% - 64px),1248px);margin-inline:auto}
+.preview-note{background:#223142;color:var(--muted);font-size:13px;line-height:1.5;text-align:center;padding:8px 16px;border-bottom:1px solid var(--border)}
+header{height:72px;background:var(--bg);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:5}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;gap:12px;align-items:center;font:600 19px/1.3 var(--head);white-space:nowrap;letter-spacing:-.02em}
+.brand svg{height:48px;width:48px;display:block}
+nav{display:flex;gap:32px;align-items:center;font-size:15px;font-weight:600;white-space:nowrap}
+.nav-item{height:44px;display:flex;align-items:center;position:relative;color:var(--muted)}
+.nav-item.active{color:var(--cyan)} .nav-item.active::after{content:"";position:absolute;height:2px;bottom:2px;left:0;right:0;background:var(--cyan)}
+.hero{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;align-items:center;padding:72px 0 64px;border-bottom:1px solid var(--border)}
+.hero h1{max-width:570px}
+.hero .intro{font-size:18px;line-height:1.6;color:var(--muted);max-width:540px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.action{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-size:15px;font-weight:600;line-height:1.4;min-height:44px;padding:12px 16px;border-radius:8px;white-space:nowrap}
+.primary{color:var(--bg);background:var(--cyan);border:1px solid var(--cyan)}
+.secondary{color:var(--text);background:transparent;border:1px solid var(--control)}
+.arrow{font-size:17px;line-height:1}
+section{margin-top:64px} .section-head{display:flex;justify-content:space-between;align-items:baseline;gap:24px;margin-bottom:24px}
+.section-head h2{font-weight:600} .section-head .warm{color:var(--amber)}
+.feature{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;align-items:center;border:1px solid var(--border);border-radius:16px;background:var(--surface);padding:24px}
+.feature-copy{padding:8px 8px 8px 0;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.meta{display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:14px;line-height:1.5;color:var(--muted)}
+.tag{background:var(--raised);border:1px solid var(--border);border-radius:6px;padding:4px 8px}
+.status{color:var(--muted)}
+.feature p,.project p,.skill p,.profile p,.contact p{color:var(--muted)}
+.tech{display:flex;gap:8px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.tech span{padding:3px 8px;border:1px solid var(--border);border-radius:6px}
+.feature .action{margin-top:8px}
+.media{width:100%;aspect-ratio:16/9;border-radius:12px;border:1px dashed var(--control);background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;color:var(--muted);padding:24px}
+.media svg{height:36px;width:36px;margin-bottom:4px;stroke:var(--muted);fill:none;stroke-width:1.4}
+.media strong{font:600 16px/1.4 var(--body);color:var(--text);letter-spacing:-.01em}
+.media small{font-size:14px;line-height:1.5;max-width:320px}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.project{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:24px;display:flex;flex-direction:column;align-items:stretch;gap:16px}
+.project .media{aspect-ratio:16/9} .project p{max-width:60ch}
+.link{display:inline-flex;align-items:center;gap:8px;color:var(--cyan);font-size:15px;font-weight:600;line-height:1.4;min-height:44px;text-decoration:underline;text-underline-offset:4px}
+.project .link{margin-top:auto;border-top:1px solid var(--border);padding-top:12px;text-decoration:none}
+.profile-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:start}
+.profile{padding:0 16px 0 0;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.profile h3{max-width:400px} .skill-list{border-top:1px solid var(--border)} .skill{display:grid;grid-template-columns:1fr;gap:4px;padding:16px 0;border-bottom:1px solid var(--border)}
+.skill h3{font:600 18px/1.4 var(--head)} .skill p{font-size:15px}
+.skill .link{min-height:0;font-size:14px;margin-top:4px}
+.contact{margin-bottom:64px;padding:32px;border:1px solid var(--border);border-radius:16px;background:var(--surface);display:flex;align-items:center;justify-content:space-between;gap:32px}
+.contact h2{margin-bottom:8px}.contact p{max-width:65ch}
+footer{border-top:1px solid var(--border);padding:24px 0;color:var(--muted);font-size:14px}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:24px}.footer-links{display:flex;gap:24px}
+@media(max-width:1023px){header{position:static}.brand{font-size:16px}nav{gap:16px;font-size:14px}.wrap{width:calc(100% - 48px)}.hero{gap:24px}.feature,.profile-grid{gap:24px}.feature-copy{padding:0}}
+@media(max-width:767px){.wrap{width:calc(100% - 32px)}header{height:auto;min-height:64px;padding:8px 0}.nav{flex-wrap:wrap;gap:8px}nav{flex-wrap:wrap;gap:12px}.nav-item{height:28px}.hero,.feature,.project-grid,.profile-grid{grid-template-columns:1fr}.hero{padding:48px 0;gap:16px}h1{font-size:34px}h2{font-size:26px}h3{font-size:21px}section{margin-top:48px}.contact,.footer-inner{flex-direction:column;align-items:flex-start}.section-head{flex-wrap:wrap}.feature,.project{padding:16px}.actions{gap:8px}.contact{padding:24px}.project .media{min-height:180px}}
+.crumb{display:flex;gap:24px;padding-top:24px;color:var(--cyan);font-size:14px;font-weight:600}.detail-hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;align-items:center;padding:32px 0 48px;border-bottom:1px solid var(--border)}.detail-copy{display:flex;flex-direction:column;align-items:flex-start;gap:16px}.detail-copy p,.reading p,.split p,.detail-panel p{color:var(--muted);max-width:70ch}.detail-copy .intro{font-size:18px}.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;align-items:start}.detail-panel{padding:24px;border:1px solid var(--border);border-radius:12px;background:var(--surface)}.detail-panel h3{margin-bottom:12px}.detail-panel p+p{margin-top:8px}.related .project{min-height:0;gap:12px}.related .project p{max-width:70ch}.related .project .link{margin-top:auto}.closing{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;margin-top:24px}.detail-end{padding-bottom:64px}.individual-hero,.reading-grid{display:grid;grid-template-columns:minmax(0,824fr) minmax(0,372fr);gap:52px;align-items:start}.individual-hero{padding:32px 0;border-bottom:1px solid var(--border)}.detail-meta{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:14px}.detail-meta span:nth-child(odd){color:var(--muted)}.detail-meta span:nth-child(even){text-align:right;font-weight:600}.reading-grid{padding:32px 0 64px}.reading section{margin-top:48px}.reading section:first-child{margin-top:0}.reading h2{margin-bottom:16px}.reading h3{margin:24px 0 12px}.reading .detail-panel h3{margin:0 0 12px}.toc{position:sticky;top:104px}.toc ol{list-style:none;padding:0;margin:16px 0;display:grid;gap:12px;color:var(--muted);font-size:15px}.toc li:first-child{color:var(--cyan);border-left:2px solid var(--cyan);padding-left:12px}.toc .link{border-top:1px solid var(--border);padding-top:12px}.flow{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 0}.flow span.node{flex:1;min-width:120px;background:var(--raised);border:1px solid var(--border);border-radius:8px;text-align:center;padding:12px 8px;font-size:15px;font-weight:600}.flow .arrow{color:var(--cyan)}.flow-note{font-size:14px}.systems{padding:0;list-style:none}.systems li{padding:16px 0;border-top:1px solid var(--border);list-style:none}.systems li:last-child{border-bottom:1px solid var(--border)}.systems strong{display:block;color:var(--text);font:600 18px/1.4 var(--head);margin-bottom:4px}.question-list{color:var(--muted);padding-left:22px}.reading figure{margin:24px 0 0}.reading figcaption{font-size:14px;color:var(--muted);margin-top:12px}@media(max-width:1023px){.split,.detail-hero,.individual-hero,.reading-grid{gap:24px}.toc{position:static}}@media(max-width:767px){.split,.detail-hero,.individual-hero,.reading-grid{grid-template-columns:1fr}.toc{grid-row:1}.crumb{flex-wrap:wrap;gap:8px}.detail-hero{padding:24px 0 32px}.flow{gap:8px}.closing{gap:12px}}
+</style>
+</head>
+<body>
+<div class="preview-note">Maquette desktop v0.1 · liens illustratifs, contenus et médias à vérifier avant diffusion</div>
+<header><div class="wrap nav"><div class="brand"><svg viewBox="0 0 128 128" aria-hidden="true" focusable="false">
+  
+  <path fill="#62D9E8" d="M8 21H44V29H16V57H8Z M120 107H84V99H112V71H120Z"/><path fill="#F2F4F7" fill-rule="evenodd" d="M22 41H46L60 53V59L54 64L60 69V75L48 87H22Z M32 50V60H44L50 56V54L45 50Z M32 68V78H45L50 73V72L45 68Z"/><path fill="#F2F4F7" d="M66 41H76L86 55L96 41H106V87H96V58L86 72L76 58V87H66Z"/>
+</svg><span>Bruno Martignat</span></div><nav aria-label="Navigation illustrative"><span class="nav-item">Accueil</span><span class="nav-item">Jeu vidéo</span><span class="nav-item">Web</span><span class="nav-item">Parcours</span><span class="nav-item">Contact</span></nav></div></header>
+<main class="wrap"><div class="crumb"><span>← Catalogue Jeu vidéo</span><span>← Étude de cas du projet RPG</span></div><div class="individual-hero"><div class="detail-copy"><div class="meta"><span class="tag">Prototype</span><span>Jeu vidéo</span></div><h1>Prototype de jeu</h1><p class="intro">Exploration, combat au tour par tour et progression : présentation des systèmes réalisés et de leurs limites, dans le cadre du projet RPG.</p></div><div class="detail-panel"><h3>Informations projet</h3><div class="detail-meta"><span>Nature</span><span>Prototype</span><span>État</span><span>À confirmer</span><span>Technologies</span><span>À vérifier</span></div></div></div><div class="reading-grid"><article class="reading"><section><h2>Contexte et objectif</h2><p>Le prototype sert à expérimenter les mécaniques de jeu avant la production d’un jeu finalisé. Il permet de décrire un périmètre de réalisation limité et les systèmes représentatifs du projet.</p></section><section><h2>Ma contribution</h2><div class="detail-panel"><h3>Périmètre de contribution à confirmer</h3><p>Préciser les systèmes pris en charge, les décisions personnelles, le travail éventuel en collaboration et les éléments effectivement réalisés.</p></div></section><section><h2>Réalisations et choix techniques</h2><p>Boucle de jeu — synthèse conceptuelle de la description, à vérifier sur la démo.</p><div class="detail-panel" style="margin-top:16px"><div class="flow"><span class="node">Exploration</span><span class="arrow">→</span><span class="node">Combat</span><span class="arrow">→</span><span class="node">Progression</span></div><p class="flow-note">Retour vers l’exploration · schéma de principe, non preuve d’implémentation.</p></div><ul class="systems"><li><strong>Exploration</strong><p>Présenter le périmètre des déplacements et de l’environnement.</p></li><li><strong>Combat au tour par tour</strong><p>Décrire les interactions, le déroulement et les limites.</p></li><li><strong>Progression</strong><p>Décrire les mécanismes de progression du prototype.</p></li></ul><h3>Décisions techniques à documenter</h3><ul class="question-list"><li>Comment les transitions entre exploration, combat et progression sont-elles gérées ?</li><li>Comment les données et les états de jeu sont-ils représentés ?</li><li>Quels compromis et quelles limites du prototype restent à expliquer ?</li></ul></section><section><h2>Preuves et validation</h2><p>Présenter une démonstration datée et son périmètre, après vérification.</p><figure><div class="media"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="3"/><circle cx="11" cy="12" r="2"/><path d="M4 23l8-7 6 5 5-6 6 7"/></svg><strong>Vidéo de la boucle de jeu à préparer</strong><small>Démonstration authentique et autorisée · emplacement non preuve</small></div><figcaption>Légende : version, systèmes démontrés et limites. Une vidéo ne prouve pas à elle seule la qualité du code, les performances ou l’ensemble du jeu.</figcaption></figure></section><section><h2>État et perspectives</h2><p>Préciser les fonctionnalités réalisées, les limites et la maturité du prototype. L’optimisation et les résultats de tests restent à vérifier.</p><div class="closing"><span class="link">Revenir à l’étude fédératrice →</span><span class="link">Tous les projets jeu vidéo →</span></div></section></article><aside class="detail-panel toc"><h3>Sur cette page</h3><ol><li>Contexte et objectif</li><li>Ma contribution</li><li>Réalisations et choix techniques</li><li>Preuves et validation</li><li>État et perspectives</li></ol><span class="link">Retour à l’étude fédératrice →</span></aside></div></main><footer><div class="wrap footer-inner"><span>Bruno Martignat</span><div class="footer-links"><span>Jeu vidéo</span><span>Web</span><span>Parcours</span><span>Contact</span></div></div></footer>
+</body></html>

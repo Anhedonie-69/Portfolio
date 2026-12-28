@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projet RPG fédérateur — Maquette desktop 02.5.3 / v0.1</title>
+<style>
+:root{color-scheme:dark;--bg:#111720;--surface:#1A2532;--raised:#223142;--text:#F2F4F7;--muted:#B5BFCE;--cyan:#62D9E8;--hover:#8BE7F1;--amber:#DBAC70;--border:#39495A;--control:#74889E;--head:"Space Grotesk",system-ui,sans-serif;--body:"Inter",system-ui,sans-serif}
+*,*:before,*:after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.65 var(--body)}
+h1,h2,h3,p{margin:0} h1,h2,h3{font-family:var(--head);letter-spacing:-.025em;font-weight:600} h1{font-size:48px;line-height:1.15;font-weight:700} h2{font-size:32px;line-height:1.25} h3{font-size:24px;line-height:1.3}
+.wrap{width:min(calc(100% - 64px),1248px);margin-inline:auto}
+.preview-note{background:#223142;color:var(--muted);font-size:13px;line-height:1.5;text-align:center;padding:8px 16px;border-bottom:1px solid var(--border)}
+header{height:72px;background:var(--bg);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:5}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;gap:12px;align-items:center;font:600 19px/1.3 var(--head);white-space:nowrap;letter-spacing:-.02em}
+.brand svg{height:48px;width:48px;display:block}
+nav{display:flex;gap:32px;align-items:center;font-size:15px;font-weight:600;white-space:nowrap}
+.nav-item{height:44px;display:flex;align-items:center;position:relative;color:var(--muted)}
+.nav-item.active{color:var(--cyan)} .nav-item.active::after{content:"";position:absolute;height:2px;bottom:2px;left:0;right:0;background:var(--cyan)}
+.hero{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;align-items:center;padding:72px 0 64px;border-bottom:1px solid var(--border)}
+.hero h1{max-width:570px}
+.hero .intro{font-size:18px;line-height:1.6;color:var(--muted);max-width:540px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.action{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-size:15px;font-weight:600;line-height:1.4;min-height:44px;padding:12px 16px;border-radius:8px;white-space:nowrap}
+.primary{color:var(--bg);background:var(--cyan);border:1px solid var(--cyan)}
+.secondary{color:var(--text);background:transparent;border:1px solid var(--control)}
+.arrow{font-size:17px;line-height:1}
+section{margin-top:64px} .section-head{display:flex;justify-content:space-between;align-items:baseline;gap:24px;margin-bottom:24px}
+.section-head h2{font-weight:600} .section-head .warm{color:var(--amber)}
+.feature{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;align-items:center;border:1px solid var(--border);border-radius:16px;background:var(--surface);padding:24px}
+.feature-copy{padding:8px 8px 8px 0;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.meta{display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:14px;line-height:1.5;color:var(--muted)}
+.tag{background:var(--raised);border:1px solid var(--border);border-radius:6px;padding:4px 8px}
+.status{color:var(--muted)}
+.feature p,.project p,.skill p,.profile p,.contact p{color:var(--muted)}
+.tech{display:flex;gap:8px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.tech span{padding:3px 8px;border:1px solid var(--border);border-radius:6px}
+.feature .action{margin-top:8px}
+.media{width:100%;aspect-ratio:16/9;border-radius:12px;border:1px dashed var(--control);background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;color:var(--muted);padding:24px}
+.media svg{height:36px;width:36px;margin-bottom:4px;stroke:var(--muted);fill:none;stroke-width:1.4}
+.media strong{font:600 16px/1.4 var(--body);color:var(--text);letter-spacing:-.01em}
+.media small{font-size:14px;line-height:1.5;max-width:320px}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.project{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:24px;display:flex;flex-direction:column;align-items:stretch;gap:16px}
+.project .media{aspect-ratio:16/9} .project p{max-width:60ch}
+.link{display:inline-flex;align-items:center;gap:8px;color:var(--cyan);font-size:15px;font-weight:600;line-height:1.4;min-height:44px;text-decoration:underline;text-underline-offset:4px}
+.project .link{margin-top:auto;border-top:1px solid var(--border);padding-top:12px;text-decoration:none}
+.profile-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:start}
+.profile{padding:0 16px 0 0;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.profile h3{max-width:400px} .skill-list{border-top:1px solid var(--border)} .skill{display:grid;grid-template-columns:1fr;gap:4px;padding:16px 0;border-bottom:1px solid var(--border)}
+.skill h3{font:600 18px/1.4 var(--head)} .skill p{font-size:15px}
+.skill .link{min-height:0;font-size:14px;margin-top:4px}
+.contact{margin-bottom:64px;padding:32px;border:1px solid var(--border);border-radius:16px;background:var(--surface);display:flex;align-items:center;justify-content:space-between;gap:32px}
+.contact h2{margin-bottom:8px}.contact p{max-width:65ch}
+footer{border-top:1px solid var(--border);padding:24px 0;color:var(--muted);font-size:14px}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:24px}.footer-links{display:flex;gap:24px}
+@media(max-width:1023px){header{position:static}.brand{font-size:16px}nav{gap:16px;font-size:14px}.wrap{width:calc(100% - 48px)}.hero{gap:24px}.feature,.profile-grid{gap:24px}.feature-copy{padding:0}}
+@media(max-width:767px){.wrap{width:calc(100% - 32px)}header{height:auto;min-height:64px;padding:8px 0}.nav{flex-wrap:wrap;gap:8px}nav{flex-wrap:wrap;gap:12px}.nav-item{height:28px}.hero,.feature,.project-grid,.profile-grid{grid-template-columns:1fr}.hero{padding:48px 0;gap:16px}h1{font-size:34px}h2{font-size:26px}h3{font-size:21px}section{margin-top:48px}.contact,.footer-inner{flex-direction:column;align-items:flex-start}.section-head{flex-wrap:wrap}.feature,.project{padding:16px}.actions{gap:8px}.contact{padding:24px}.project .media{min-height:180px}}
+.crumb{display:flex;gap:24px;padding-top:24px;color:var(--cyan);font-size:14px;font-weight:600}.detail-hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;align-items:center;padding:32px 0 48px;border-bottom:1px solid var(--border)}.detail-copy{display:flex;flex-direction:column;align-items:flex-start;gap:16px}.detail-copy p,.reading p,.split p,.detail-panel p{color:var(--muted);max-width:70ch}.detail-copy .intro{font-size:18px}.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;align-items:start}.detail-panel{padding:24px;border:1px solid var(--border);border-radius:12px;background:var(--surface)}.detail-panel h3{margin-bottom:12px}.detail-panel p+p{margin-top:8px}.related .project{min-height:0;gap:12px}.related .project p{max-width:70ch}.related .project .link{margin-top:auto}.closing{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;margin-top:24px}.detail-end{padding-bottom:64px}.individual-hero,.reading-grid{display:grid;grid-template-columns:minmax(0,824fr) minmax(0,372fr);gap:52px;align-items:start}.individual-hero{padding:32px 0;border-bottom:1px solid var(--border)}.detail-meta{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:14px}.detail-meta span:nth-child(odd){color:var(--muted)}.detail-meta span:nth-child(even){text-align:right;font-weight:600}.reading-grid{padding:32px 0 64px}.reading section{margin-top:48px}.reading section:first-child{margin-top:0}.reading h2{margin-bottom:16px}.reading h3{margin:24px 0 12px}.reading .detail-panel h3{margin:0 0 12px}.toc{position:sticky;top:104px}.toc ol{list-style:none;padding:0;margin:16px 0;display:grid;gap:12px;color:var(--muted);font-size:15px}.toc li:first-child{color:var(--cyan);border-left:2px solid var(--cyan);padding-left:12px}.toc .link{border-top:1px solid var(--border);padding-top:12px}.flow{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 0}.flow span.node{flex:1;min-width:120px;background:var(--raised);border:1px solid var(--border);border-radius:8px;text-align:center;padding:12px 8px;font-size:15px;font-weight:600}.flow .arrow{color:var(--cyan)}.flow-note{font-size:14px}.systems{padding:0;list-style:none}.systems li{padding:16px 0;border-top:1px solid var(--border);list-style:none}.systems li:last-child{border-bottom:1px solid var(--border)}.systems strong{display:block;color:var(--text);font:600 18px/1.4 var(--head);margin-bottom:4px}.question-list{color:var(--muted);padding-left:22px}.reading figure{margin:24px 0 0}.reading figcaption{font-size:14px;color:var(--muted);margin-top:12px}@media(max-width:1023px){.split,.detail-hero,.individual-hero,.reading-grid{gap:24px}.toc{position:static}}@media(max-width:767px){.split,.detail-hero,.individual-hero,.reading-grid{grid-template-columns:1fr}.toc{grid-row:1}.crumb{flex-wrap:wrap;gap:8px}.detail-hero{padding:24px 0 32px}.flow{gap:8px}.closing{gap:12px}}
+</style>
+</head>
+<body>
+<div class="preview-note">Maquette desktop v0.1 · liens illustratifs, contenus et médias à vérifier avant diffusion</div>
+<header><div class="wrap nav"><div class="brand"><svg viewBox="0 0 128 128" aria-hidden="true" focusable="false">
+  
+  <path fill="#62D9E8" d="M8 21H44V29H16V57H8Z M120 107H84V99H112V71H120Z"/><path fill="#F2F4F7" fill-rule="evenodd" d="M22 41H46L60 53V59L54 64L60 69V75L48 87H22Z M32 50V60H44L50 56V54L45 50Z M32 68V78H45L50 73V72L45 68Z"/><path fill="#F2F4F7" d="M66 41H76L86 55L96 41H106V87H96V58L86 72L76 58V87H66Z"/>
+</svg><span>Bruno Martignat</span></div><nav aria-label="Navigation illustrative"><span class="nav-item">Accueil</span><span class="nav-item">Jeu vidéo</span><span class="nav-item">Web</span><span class="nav-item">Parcours</span><span class="nav-item">Contact</span></nav></div></header>
+<main class="wrap detail-end"><div class="crumb"><span>← Catalogue Jeu vidéo</span></div><div class="detail-hero"><div class="detail-copy"><div class="meta"><span class="tag">Projet fédérateur</span><span>État global à confirmer</span></div><h1>Projet RPG fédérateur</h1><p class="intro">Un projet de jeu de rôle qui réunit la conception de systèmes de jeu, un prototype, des outils de développement et une application web.</p><p>Une vision d’ensemble des réalisations et des décisions techniques qui les relient.</p><span class="action primary">Voir les réalisations liées →</span></div><div class="media"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="3"/><circle cx="11" cy="12" r="2"/><path d="M4 23l8-7 6 5 5-6 6 7"/></svg><strong>Présentation du projet</strong><small>Capture ou schéma à préparer · ceci n’est pas une preuve</small></div></div><section class="split"><div><h2>Vision et objectifs</h2><p style="margin-top:16px">Présenter à haut niveau l’univers d’un RPG et les objectifs de conception. Montrer comment la démarche associe réalisation de systèmes, outillage et web.</p></div><div class="detail-panel"><h3>Axes de travail</h3><ul class="question-list"><li>Systèmes de jeu et expérimentation</li><li>Conception de données et documentation</li><li>Développement d’une application web associée</li></ul></div></section><section class="related"><div class="section-head"><div><h2>Les réalisations du projet</h2><p style="color:var(--muted);margin-top:8px">Chaque fiche présente son propre périmètre, sa contribution et ses éléments de preuve.</p></div></div><div class="project-grid"><article class="project"><div class="meta"><span class="tag">Prototype</span><span class="status">État à confirmer</span></div><h3>Prototype de jeu</h3><p>Présenter les systèmes d’exploration, de combat et de progression ainsi que leurs limites.</p><span class="link">Voir la fiche →</span></article>
+<article class="project"><div class="meta"><span class="tag">Outil logiciel</span><span class="status">État à confirmer</span></div><h3>Outil de conception de données</h3><p>Expliquer le rôle de l’outil et le périmètre des données à concevoir ou organiser.</p><span class="link">Voir la fiche →</span></article>
+<article class="project"><div class="meta"><span class="tag">Étude de conception</span><span class="status">État à confirmer</span></div><h3>Travaux de conception technique</h3><p>Présenter les décisions et la documentation ; distinguer conception et fonctionnalités réalisées.</p><span class="link">Voir la fiche →</span></article>
+<article class="project"><div class="meta"><span class="tag">Application web</span><span class="status">État à confirmer</span></div><h3>Application RPG web</h3><p>Expliquer le rôle du développement web associé au projet, sans dupliquer sa fiche individuelle.</p><span class="link">Voir la fiche →</span></article></div></section><section class="split"><div><h2>Démarche et preuves</h2><p style="margin-top:16px">Distinguer ce qui est conçu, mis en œuvre ou documenté dans chaque réalisation. Les fiches expliqueront les décisions et les limites.</p></div><div class="detail-panel"><h3>Éléments à vérifier</h3><p>Captures et démonstration du prototype, schémas ou résultats de validation autorisés dans les fiches.</p></div></section><section class="detail-panel"><h2>État et perspectives</h2><p style="margin-top:16px">Synthétiser l’avancement à partir des états vérifiés des réalisations liées. Présenter les travaux à venir sans assimiler le prototype à un jeu finalisé.</p><div class="closing"><span class="link">Parcourir les projets jeu vidéo →</span><span class="link">Découvrir le prototype →</span></div></section></main><footer><div class="wrap footer-inner"><span>Bruno Martignat</span><div class="footer-links"><span>Jeu vidéo</span><span>Web</span><span>Parcours</span><span>Contact</span></div></div></footer>
+</body></html>
