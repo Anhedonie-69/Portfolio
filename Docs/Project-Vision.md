@@ -1,7 +1,7 @@
 # Portfolio — Vision du projet
 
-Version : 0.1.0  
-Statut : proposition soumise à validation du propriétaire  
+Version : 0.1.1  
+Statut : orientations de vision validées par le propriétaire ; exigences détaillées, maquettes et architecture à valider  
 Date : 2026-12-28  
 Périmètre : refonte du portfolio public
 
@@ -9,7 +9,7 @@ Périmètre : refonte du portfolio public
 
 Présenter un profil de développeur en début de parcours professionnel dans le logiciel, capable de valoriser ses réalisations en développement web et en programmation de jeux vidéo (Unity/C#).
 
-Le portfolio doit permettre à un recruteur de comprendre rapidement le profil, de consulter des preuves concrètes de compétences et d'approfondir les projets les plus pertinents pour son métier. Il reste généraliste : le développement de jeux vidéo devient visible et prioritaire dans le parcours correspondant, sans effacer le développement web.
+Le portfolio doit permettre à un recruteur de comprendre rapidement le profil, de consulter des preuves concrètes de compétences et d'approfondir les projets les plus pertinents pour son métier. Il reste généraliste : le jeu vidéo bénéficie de la première place sur l'accueil et dans la sélection des projets, tandis que le développement web reste clairement visible et directement accessible.
 
 ## 2. Décisions actées
 
@@ -18,7 +18,17 @@ Le portfolio doit permettre à un recruteur de comprendre rapidement le profil, 
 - Ne pas modifier main ni les paramètres de déploiement avant validation explicite de la migration.
 - Documentation et points de reprise versionnés.
 
-Les orientations ci-dessous restent des propositions jusqu'à validation.
+### Orientations validées le 2026-12-28 (session 00.4)
+
+| Sujet | Décision |
+| --- | --- |
+| Positionnement | Développeur logiciel junior |
+| Hiérarchie des domaines | Jeu vidéo en premier, développement web toujours visible |
+| Direction artistique | Hybride A + B : tech moderne et studio créatif |
+| Identité graphique | Moderniser le monogramme BM |
+| Langues | Français en première version, anglais ultérieurement |
+
+Ces choix fixent la direction générale, sans valider une maquette, une palette précise, un logo définitif ou une architecture de navigation. Les autres orientations et exigences ci-dessous restent des propositions jusqu'à leur validation.
 
 ## 3. Publics et parcours
 
@@ -69,13 +79,13 @@ Distinguer explicitement prototype, développement en cours, conception et réal
 ## 7. Qualité et direction visuelle proposées
 
 - Interface professionnelle, sobre, contemporaine et personnelle ; ne pas transformer le portfolio en jeu ni imiter l'interface d'un studio.
-- Explorer une palette sombre et des accents cyan issus de l'existant ; conserver ou redessiner le monogramme après maquettes.
+- Direction artistique retenue : associer une esthétique tech moderne à une dimension éditoriale de studio créatif. Explorer une palette sombre, des accents cyan et des tonalités plus chaleureuses ; moderniser le monogramme BM. Palette, typographie et dessin du monogramme restent à définir et valider sur maquettes.
 - Utiliser des captures réelles des réalisations plutôt que des visuels décoratifs trompeurs.
 - Responsive : vérifier les parcours à 360, 768 et 1440 px, sans débordement horizontal non intentionnel.
 - Accessibilité : ordre de tabulation logique, focus visible, contrastes suffisants, textes alternatifs pertinents, respect de la réduction de mouvement ; vérifier les parcours manuellement et avec un outil automatisé.
 - Performance : images optimisées, chargement différé approprié, éviter les dépendances inutiles et les vidéos lourdes au chargement initial.
 - SEO : titres/descriptions distincts, hiérarchie des titres, liens explicites et partage des pages.
-- Langue française en première version ; une version anglaise pourra être étudiée séparément.
+- Langue française en première version (validé) ; version anglaise ultérieurement, hors périmètre initial.
 - Ne pas publier de documents privés, sources privées, données confidentielles ou coordonnées personnelles supplémentaires. Vérifier l'autorisation de chaque média, extrait de code et CV avant publication.
 
 ## 8. Périmètre de la première publication
@@ -86,13 +96,12 @@ Hors périmètre initial proposé : CMS, back-end, compte utilisateur, blog, ana
 
 ## 9. Questions à trancher
 
-- Intitulé professionnel exact : développeur logiciel junior, développeur web et Unity/C#, ou autre formulation.
-- Hiérarchie des deux domaines sur l'accueil : égalité visuelle ou priorité aux projets de jeu vidéo, tout en conservant un parcours web clair.
-- Charte visuelle : continuité sombre/cyan ou nouvelle direction ; monogramme à conserver ou redessiner.
+- Formulation détaillée de l'accroche professionnelle et organisation du contenu selon la hiérarchie validée.
+- Charte visuelle détaillée : palette, typographie, monogramme modernisé et maquettes.
 - Contenus et médias réellement autorisés à paraître, ainsi que choix des CV publics.
 - Stratégie de routage, arborescence technique, dépendances et workflow de déploiement.
 - Maquettes et critères de validation détaillés.
 
 ## 10. Étapes suivantes
 
-Valider la vision et les exigences, consolider les règles de collaboration et la feuille de route, puis réaliser les maquettes. Ne pas initialiser le projet React avant accord sur le périmètre et les choix techniques structurants.
+Les cinq orientations de vision sont validées. Consolider les règles de collaboration, la feuille de route et les exigences détaillées, puis réaliser et valider les maquettes. Ne pas initialiser le projet React avant accord sur le périmètre et les choix techniques structurants.
