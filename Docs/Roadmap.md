@@ -1,6 +1,6 @@
 # Feuille de route — refonte du portfolio
 
-Version : 0.1.11  
+Version : 0.1.12  
 Statut : feuille de route initiale validée ; détail des sessions à préciser progressivement  
 Date : 2026-12-28
 
@@ -32,7 +32,7 @@ Voir [le plan détaillé de conception fonctionnelle](Session-01-Functional-Desi
 
 ## Session 02 — design
 
-Voir [le plan détaillé de la session et les pistes de direction artistique](Session-02-Visual-Design.md). L'étape 02.1 est terminée : direction Studio logiciel, thème sombre et principes visuels validés. L'étape 02.2 est ouverte avec trois pistes de modernisation du monogramme BM. Le dessin, la palette et la typographie, les composants et les maquettes desktop/mobile restent à valider.
+Voir [le plan détaillé de la session et les pistes de direction artistique](Session-02-Visual-Design.md). L'étape 02.1 est terminée : direction Studio logiciel, thème sombre et principes visuels validés. L'étape 02.2 reste ouverte : direction C — Emblème ouvert, monochrome clair avec accent cyan facultatif et déclinaisons choisies. La [planche vectorielle v0.1](Design/Monogram/bm-preview.svg) est soumise à validation. Le dessin, la palette et la typographie, les composants et les maquettes desktop/mobile restent à valider.
 
 ## Dépendances
 

@@ -26,7 +26,7 @@ Commit de référence initial : d1a4297179c4a787b91a51acc4a28c82dc881d28
 ## Session 02 — design
 - Session ouverte sur la branche de refonte à partir du cahier des charges v1.0.0.
 - 02.1 : direction C — Studio logiciel, thème sombre uniquement, équilibre créatif et professionnel, animations légères et discrètes, captures authentiques et schémas validés.
-- 02.2 : monogramme actuel textuel identifié dans index.html ; trois directions de modernisation proposées, choix et contrôles de lisibilité attendus.
+- 02.2 : direction C — Emblème ouvert choisie ; monochrome clair avec accent cyan facultatif et toutes déclinaisons validés comme orientations. Dessin vectoriel v0.1 préparé dans Docs/Design/Monogram ; rendus favicon 16/24/32/48 px vérifiés (16 px pour monochrome), planche contrôlée ; dessin et déclinaisons à approuver. Couleurs et typographie provisoires.
 - 02.3 à 02.7 : à faire selon le plan détaillé de la session.
 
 ## Documents
@@ -41,7 +41,7 @@ Commit de référence initial : d1a4297179c4a787b91a51acc4a28c82dc881d28
 - [Session 02 — design et identité visuelle](Session-02-Visual-Design.md)
 
 ## Reprise
-**Session 02.2 — choisir et affiner le monogramme BM proposé dans Session-02-Visual-Design.md.** Vérifier les déclinaisons et la lisibilité avant de passer à 02.3 (palette et typographies). Les couleurs et compositions restent indicatives jusqu'à validation. Les preuves et autorisations exactes en attente restent à suivre avant intégration. Les maquettes, le routage, la structure technique et le déploiement restent à définir et valider avant initialisation React/Vite.
+**Session 02.2 — valider ou retoucher le dessin vectoriel C v0.1 et ses déclinaisons dans Docs/Design/Monogram, selon Session-02-Visual-Design.md.** Après accord explicite, clôturer 02.2 et passer à 02.3 (palette et typographies). Les couleurs et la typographie de la signature restent provisoires ; aucun logo n'est intégré au site. Les preuves et autorisations exactes en attente restent à suivre avant intégration. Les maquettes, le routage, la structure technique et le déploiement restent à définir et valider avant initialisation React/Vite.
 
 La clôture de la session 01 concerne la conception fonctionnelle et le périmètre, non le développement ou la publication du futur site. Les contrôles mobile, accessibilité, performances et liens externes n'ont pas encore été exécutés ; ils restent planifiés. Aucun build React n'a été lancé.
 

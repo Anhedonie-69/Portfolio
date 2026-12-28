@@ -37,13 +37,14 @@ Ce registre indexe les décisions actées et les sujets ouverts ; les documents 
 | Clôture session 01 | Accord explicite du propriétaire ; prochaine session : design | [Session 01](Session-01-Functional-Design.md) et [Checkpoint](DevelopmentCheckpoint.md) |
 | Direction artistique (02.1) | Option C — Studio logiciel ; thème sombre uniquement ; équilibre créatif et professionnel | [Session 02](Session-02-Visual-Design.md) |
 | Animation et visuels (02.1) | Animations légères et discrètes ; captures authentiques et schémas | [Session 02](Session-02-Visual-Design.md) |
+| Direction du monogramme (02.2) | Variante C — Emblème ouvert ; monochrome clair avec accent cyan facultatif ; ensemble des déclinaisons | [Session 02](Session-02-Visual-Design.md) |
 
 ## Décisions à instruire et valider
 
 - Médias et contenu précis des réalisations à vérifier et autoriser ; critères d'acceptation validés mais résultats de tests encore à établir.
 - Choix technique du routage compatible avec la publication statique.
 - Configuration des dépendances, version de Node, structure React et stratégie de tests.
-- Direction du monogramme proposée en 02.2, dessin définitif et déclinaisons ; palette, typographie, maquettes et états d'interaction.
+- Dessin vectoriel v0.1 du monogramme C et déclinaisons à approuver ; palette, typographie, maquettes et états d'interaction.
 - Liste des médias, sources et documents autorisés à paraître.
 - Stratégie GitHub Actions et plan de migration/retour arrière.
 
