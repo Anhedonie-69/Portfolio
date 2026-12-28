@@ -1,7 +1,7 @@
 # Session 02 — Design et identité visuelle
 
-Version : 0.1.0  
-Statut : session ouverte ; plan et pistes de direction artistique proposés (02.1)  
+Version : 0.1.1  
+Statut : direction artistique validée (02.1) ; modernisation du monogramme proposée (02.2)  
 Date : 2026-12-28  
 Référence de départ : 624a9b324eb6302d21d988e6aa84dc84ff14e22f
 
@@ -17,15 +17,15 @@ Ne pas modifier le site, créer le socle React, publier des médias privés ou c
 
 | Étape | Sujet | Livrable / critère de sortie | État |
 | --- | --- | --- | --- |
-| 02.1 | Direction artistique | Ambiance, langage visuel, hiérarchie et règles de référence approuvés | En cours — proposition ci-dessous |
-| 02.2 | Monogramme BM | Variantes originales, lisibilité à petite taille et choix de direction | À faire |
+| 02.1 | Direction artistique | Ambiance, langage visuel, hiérarchie et règles de référence approuvés | Terminée — validée par le propriétaire |
+| 02.2 | Monogramme BM | Variantes originales, lisibilité à petite taille et choix de direction | En cours — proposition ci-dessous |
 | 02.3 | Palette et typographies | Couleurs sémantiques, familles, hiérarchie, contrastes et licences vérifiés | À faire |
 | 02.4 | Design system | Espacements, grilles, composants, états focus/hover/actif, médias et interactions | À faire |
 | 02.5 | Maquettes desktop | Accueil, catalogues, fiche fédératrice, fiche individuelle, parcours et contact ; état introuvable | À faire |
 | 02.6 | Maquettes mobile | Adaptations des pages et de la navigation ; vérification aux largeurs cibles | À faire |
 | 02.7 | Validation et clôture | Charte et maquettes approuvées, contrôles documentés et point de reprise pour le socle | À faire |
 
-## 3. Étape 02.1 — Pistes de direction artistique
+## 3. Étape 02.1 — Direction artistique validée
 
 Trois interprétations de l'hybride déjà validé. Les codes couleurs sont des échantillons de travail, non des jetons définitifs. Les références sont des familles graphiques générales et des compositions originales, non des reproductions de sites existants.
 
@@ -33,18 +33,18 @@ Trois interprétations de l'hybride déjà validé. Les codes couleurs sont des 
 | --- | --- | --- | --- |
 | A — Atelier logiciel | Documentation technique contemporaine, interfaces d'outillage créatif | Graphite bleuté, cyan, typographie sans-serif nette, surfaces structurées, médias cadrés | Aspect trop proche d'un tableau de bord ou d'une documentation |
 | B — Éditorial créatif | Dossiers de conception, portfolios d'art et de production numérique | Anthracite chaud, ivoire et accent cuivre, titres expressifs, grandes respirations et médias éditoriaux | Identité trop orientée art ou présentation du jeu plutôt que du développeur |
-| C — Studio logiciel (recommandation) | Édition numérique et outils de création, avec une base technique claire | Bleu nuit/graphite, texte clair, cyan discret pour les actions, ambre chaud en accent secondaire, titres sobres et visuels de projets généreux | Accumulation d'accents et d'effets décoratifs ; rester lisible |
+| C — Studio logiciel (retenue) | Édition numérique et outils de création, avec une base technique claire | Bleu nuit/graphite, texte clair, cyan discret pour les actions, ambre chaud en accent secondaire, titres sobres et visuels de projets généreux | Accumulation d'accents et d'effets décoratifs ; rester lisible |
 
 Échantillons indicatifs :
 - A : fond #101820, surface #1C2934, texte #EAF2F6, accent #55D8E9.
 - B : fond #201C1A, surface #302824, texte #F5EBDD, accent #DCA777.
 - C : fond #111720, surface #1A2532, texte #F2F4F7, action #62D9E8, accent secondaire #DBAC70.
 
-### Principes communs proposés
+### Principes visuels retenus
 
 - Une identité unique pour les deux domaines ; le jeu vidéo se distingue par la hiérarchie, les médias et les contenus, non par un autre site.
 - Accueil orienté profil professionnel et projet phare, espace généreux, lecture facile, visuels de projet plus importants que les décorations. Utiliser une grille cohérente de cartes ; éviter le vocabulaire graphique de RPG dans la navigation générale.
-- Thème sombre unique proposé pour la première version, sans imposer un sélecteur lumineux. La décision et les contrastes réels seront confirmés en 02.3. Les accents n'ont pas vocation à coder seuls un état.
+- Thème sombre unique validé pour la première version, sans sélecteur lumineux. La palette définitive et les contrastes réels seront confirmés en 02.3. Les accents n'ont pas vocation à coder seuls un état.
 - Style original, traits fins et coins modérément arrondis, iconographie cohérente, labels explicites et typographie lisible. Les détails sont réservés aux sessions suivantes.
 - Mouvement discret et optionnel (états de transition et de focus), sans animation de chargement bloquante, vidéo automatique ou effet qui gêne la lecture. Respect de la préférence de réduction de mouvement.
 - Captures authentiques et schémas validés, cadrages généreux, légendes utiles. Les emplacements de composition peuvent rester neutres en attendant les médias réels. Éviter les illustrations générées qui pourraient être prises pour des réalisations ou du gameplay.
@@ -57,8 +57,41 @@ Trois interprétations de l'hybride déjà validé. Les codes couleurs sont des 
 - Médias réellement disponibles intégrables sans dépendre d'un arrière-plan spectaculaire.
 - Faisabilité avec le socle validé et sans animations coûteuses ou dépendances superflues (Q03).
 
-À valider : piste principale A/B/C (ou combinaison précisée), thème initial sombre ou autre organisation, intensité de l'expression créative, principes d'animation et de présentation des médias. Le choix du monogramme précis, de la palette et des typographies n'est pas arrêté ici.
+Le propriétaire a validé : option C — Studio logiciel ; thème sombre uniquement ; équilibre créatif et professionnel ; animations légères et discrètes ; captures authentiques et schémas. La palette exacte, le dessin du monogramme et les typographies restent à définir et valider.
 
-## 4. Reprise
+## 4. Étape 02.2 — Modernisation du monogramme BM
 
-Valider la direction artistique de 02.1 avec le propriétaire, puis explorer le dessin original du monogramme BM (02.2). Les couleurs ci-dessus et les compositions de démonstration sont uniquement indicatives. Les contrastes, la lisibilité et les maquettes restent à tester et valider ; aucun code applicatif, média privé ou paramètre de déploiement n'est modifié.
+### Existant
+
+Le fichier `index.html` du site actuel présente les initiales BM entourées des chevrons de code (texte littéral `<BM>`), en caractères gras cyan. Il s'agit d'une construction typographique dans un titre HTML, non d'un fichier de logo dédié. Aucun logo vectoriel dédié n'a été identifié dans l'arborescence actuelle examinée.
+
+### Objectifs
+
+- Garder les initiales BM comme signe personnel, avec une identité plus singulière et adaptée aux deux domaines.
+- Rester reconnaissable dans la navigation, sur les maquettes, en favicon et éventuellement dans des documents professionnels.
+- Préférer un signe géométrique simple, utilisable sur fond sombre et en monochrome, sans symbole de studio existant, dégradé indispensable ou détails trop fins.
+- Préserver un accès à l'accueil correctement nommé et accessible ; le dessin du logotype ne remplace pas le nom accessible du lien.
+
+### Trois directions de dessin à explorer
+
+| Variante | Construction | Intérêt | Point à vérifier |
+| --- | --- | --- | --- |
+| A — Signature de code | BM lisible, chevrons stylisés et resserrés autour des initiales, géométrie et épaisseur harmonisées | Continuité directe avec l'identité actuelle | Largeur du bloc à petite taille ; ne pas se limiter à un symbole générique de code |
+| B — Ligature géométrique (recommandée) | B et M dessinés ensemble, partage d'un montant vertical, B à deux contreformes et M à diagonales franches, sans chevrons externes | Signe compact, personnel et adapté à une identité de studio logiciel | Reconnaissance distincte des deux lettres malgré leur liaison |
+| C — Emblème ouvert | BM géométrique non fusionné, inscrit dans deux angles ouverts d'un cadre carré discret | Bonne modularité pour les icônes et le favicon, clin d'oeil aux interfaces de création | Éviter la surcharge du cadre et assurer la lisibilité à 16–32 px |
+
+Les variantes sont des pistes à sélectionner puis affiner, non des logos définitifs. Une planche de concepts peut servir à la discussion ; les proportions et la construction vectorielle devront être contrôlées avant intégration. Couleurs d'essai : clair et cyan sur le fond bleu nuit de la direction C ; ambre éventuel en détail non indispensable. La palette définitive appartient à 02.3.
+
+### Déclinaisons et contrôles proposés
+
+- Signe principal pour l'en-tête (avec ou sans libellé de nom selon l'espace).
+- Variante compacte pour favicon et petites tailles ; tester 16, 24, 32 et 48 px, en taille réelle, pas seulement sur une grande planche.
+- Version monochrome claire sur fond sombre et version sombre sur fond clair pour les supports externes ; le site v1 reste sombre uniquement.
+- Consolider ensuite un dessin vectoriel original et des exports adaptés ; conserver un espace de protection et une épaisseur suffisante. Les formats et dimensions exacts seront définis après choix.
+- Vérifier les contreformes, alignements, lisibilité BM, contraste et absence de ressemblance volontaire à une marque existante. Aucune recherche d'antériorité juridique ou vérification à petite taille n'a été effectuée à ce stade.
+
+À valider : direction A/B/C (ou combinaison à préciser), conservation des chevrons ou non, préférence de traitement monochrome ou accent cyan, déclinaisons souhaitées. Le dessin final devra ensuite être contrôlé ; ne pas intégrer une esquisse non approuvée dans le site.
+
+## 5. Reprise
+
+02.1 validée. Choisir la direction du monogramme de 02.2, puis affiner son dessin et vérifier ses déclinaisons, avant de fixer palette et typographies (02.3). Aucun code applicatif, image de projet privée ni paramètre de déploiement n'est modifié. Les essais de lisibilité, contrastes et maquettes restent à effectuer.
