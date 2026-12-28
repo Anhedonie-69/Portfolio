@@ -15,8 +15,9 @@ Commit de référence initial : d1a4297179c4a787b91a51acc4a28c82dc881d28
 
 ## Session 01 — conception fonctionnelle
 - Session ouverte sur la branche de refonte.
-- 01.1 : parcours U01–U05 et critères C01–C06 proposés, validation attendue.
-- 01.2 à 01.7 : à faire selon le plan détaillé de la session.
+- 01.1 : parcours U01–U05 validés ; navigation option A avec données et composants communs ; projet RPG fédérateur et fiches individuelles liées, validés par le propriétaire. C01–C06 sont les objectifs de vérification, non encore testés.
+- 01.2 : proposition d'arborescence et de navigation consignée ; validation attendue.
+- 01.3 à 01.7 : à faire selon le plan détaillé de la session.
 
 ## Documents
 - [Audit initial](Portfolio-Audit.md)
@@ -26,10 +27,10 @@ Commit de référence initial : d1a4297179c4a787b91a51acc4a28c82dc881d28
 - [Feuille de route](Roadmap.md)
 - [Cahier des charges fonctionnel](Functional-Requirements.md)
 - [Registre des décisions](DecisionLog.md)
-- [Session 01 — conception fonctionnelle et parcours proposés](Session-01-Functional-Design.md)
+- [Session 01 — conception fonctionnelle](Session-01-Functional-Design.md)
 
 ## Reprise
-**Session 01.1 — valider les parcours utilisateurs et les premières hypothèses de navigation du document Session-01-Functional-Design.md.** Passer ensuite à 01.2, arborescence et navigation, puis établir l'inventaire des contenus autorisés, préciser le modèle des fiches projets et valider les exigences détaillées. Les maquettes, le routage, la structure technique et le déploiement restent à définir et valider avant initialisation React/Vite.
+**Session 01.2 — valider l'arborescence et la navigation proposées dans Session-01-Functional-Design.md.** Passer ensuite à 01.3, accueil, puis préciser le modèle des fiches projets et établir l'inventaire des contenus autorisés avant de valider les exigences détaillées. Les maquettes, le routage, la structure technique et le déploiement restent à définir et valider avant initialisation React/Vite.
 
 La clôture concerne la préproduction documentaire initiale. Les contrôles mobile, accessibilité, performances et liens externes n'ont pas encore été exécutés ; ils restent planifiés. Aucun build React n'a été lancé.
 

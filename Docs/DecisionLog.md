@@ -17,11 +17,14 @@ Ce registre indexe les décisions actées et les sujets ouverts ; les documents 
 | Langues | Français d'abord, anglais ultérieurement | [Vision v0.1.1](Project-Vision.md) |
 | Mémoire de projet | Documentation et points de reprise versionnés | [Checkpoint](DevelopmentCheckpoint.md) |
 | Cadre initial | Clôture de la session 00 validée par le propriétaire ; lancement de la conception fonctionnelle comme prochaine étape | [Feuille de route](Roadmap.md) et [Checkpoint](DevelopmentCheckpoint.md) |
+| Parcours utilisateurs (01.1) | U01–U05 validés | [Session 01](Session-01-Functional-Design.md) |
+| Navigation (01.1) | Option A : accès distincts aux deux domaines, données et composants communs | [Session 01](Session-01-Functional-Design.md) |
+| Présentation du RPG (01.1) | Projet fédérateur et fiches individuelles liées | [Session 01](Session-01-Functional-Design.md) |
 
 ## Décisions à instruire et valider
 
-- Arborescence des pages, parcours et contenu précis des fiches projets.
-- Modèle de navigation et routage compatibles avec la publication statique.
+- Arborescence proposée en 01.2, libellés, navigation contextuelle et contenu précis des fiches projets.
+- Choix technique du routage compatible avec la publication statique.
 - Configuration des dépendances, version de Node, structure React et stratégie de tests.
 - Palette, typographie, monogramme définitif, maquettes et interactions.
 - Liste des médias, sources et documents autorisés à paraître.
