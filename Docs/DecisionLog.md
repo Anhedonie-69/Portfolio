@@ -22,10 +22,12 @@ Ce registre indexe les décisions actées et les sujets ouverts ; les documents 
 | Présentation du RPG (01.1) | Projet fédérateur et fiches individuelles liées | [Session 01](Session-01-Functional-Design.md) |
 | Arborescence et navigation (01.2) | Plan de site validé ; Accueil, Jeu vidéo, Web, Parcours et Contact ; accès directs et liens contextuels | [Session 01](Session-01-Functional-Design.md) |
 | Contact (01.2) | Page dédiée ; contenus et moyens de contact à valider ultérieurement | [Session 01](Session-01-Functional-Design.md) |
+| Accueil (01.3) | Structure validée, double accès aux domaines et accroche A — technique | [Session 01](Session-01-Functional-Design.md) |
+| Réalisations et compétences à l'accueil (01.3) | Projet fédérateur prioritaire, sélection courte de réalisations, compétences reliées aux réalisations | [Session 01](Session-01-Functional-Design.md) |
 
 ## Décisions à instruire et valider
 
-- Hiérarchie de l'accueil, accroche, actions et réalisations sélectionnées ; modèle et contenu précis des fiches projets.
+- Modèle des catalogues, cartes et fiches proposé en 01.4 ; sélection nominative, médias et contenu précis des réalisations.
 - Choix technique du routage compatible avec la publication statique.
 - Configuration des dépendances, version de Node, structure React et stratégie de tests.
 - Palette, typographie, monogramme définitif, maquettes et interactions.

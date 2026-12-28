@@ -1,6 +1,6 @@
 # Feuille de route — refonte du portfolio
 
-Version : 0.1.4  
+Version : 0.1.5  
 Statut : feuille de route initiale validée ; détail des sessions à préciser progressivement  
 Date : 2026-12-28
 
@@ -9,7 +9,7 @@ Les sessions décrivent des livrables et des points de validation, pas des éch�
 | Session | Objectif | Livrable / critère de passage | État |
 | --- | --- | --- | --- |
 | 00 — Initialisation | Auditer, fixer la vision et organiser les travaux | Audit, décisions, documentation, validation du cadre | Terminée — clôture validée par le propriétaire |
-| 01 — Conception fonctionnelle | Structurer les parcours, les contenus et la navigation | Arborescence et exigences v1 approuvées ; inventaire des contenus autorisés | En cours — 01.3 |
+| 01 — Conception fonctionnelle | Structurer les parcours, les contenus et la navigation | Arborescence et exigences v1 approuvées ; inventaire des contenus autorisés | En cours — 01.4 |
 | 02 — Design | Définir l'identité et les composants visuels | Maquettes desktop/mobile, palette, typographie, monogramme, états et interactions validés | À faire |
 | 03 — Socle et implémentation | Initialiser React/Vite/Tailwind, configurer routage, composants et pages | Build local reproductible, pages principales et navigation opérationnelles | À faire |
 | 04 — Intégration des réalisations | Présenter les projets et les preuves techniques disponibles | Fiches et médias approuvés, statuts exacts, liens et contenus réels | À faire |
@@ -28,7 +28,7 @@ Les sessions décrivent des livrables et des points de validation, pas des éch�
 
 ## Session 01 — conception fonctionnelle
 
-Voir [le plan détaillé de conception fonctionnelle](Session-01-Functional-Design.md). Les étapes 01.1 et 01.2 sont terminées : parcours, arborescence, navigation et page Contact dédiée validés. L'étape 01.3 est ouverte avec une proposition fonctionnelle de l'accueil ; les étapes suivantes et leurs critères seront validés progressivement.
+Voir [le plan détaillé de conception fonctionnelle](Session-01-Functional-Design.md). Les étapes 01.1 à 01.3 sont terminées : parcours, arborescence, navigation, page Contact dédiée et structure de l'accueil validés. L'étape 01.4 est ouverte avec une proposition de modèle des catalogues et fiches ; les étapes suivantes et leurs critères seront validés progressivement.
 
 ## Dépendances
 

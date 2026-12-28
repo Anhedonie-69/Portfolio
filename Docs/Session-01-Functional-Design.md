@@ -1,7 +1,7 @@
 # Session 01 — Conception fonctionnelle
 
-Version : 0.1.2  
-Statut : parcours, arborescence et navigation validés (01.1–01.2) ; accueil proposé (01.3)  
+Version : 0.1.3  
+Statut : parcours, navigation et accueil validés (01.1–01.3) ; catalogues et fiches proposés (01.4)  
 Date : 2026-12-28  
 Référence de départ : 6e1a44c612f67275fcc334086d9162f52610de81
 
@@ -17,8 +17,8 @@ Aucun choix de routage, d'architecture React, de palette ou de maquette définit
 | --- | --- | --- | --- |
 | 01.1 | Parcours utilisateurs | Publics, besoins, scénarios prioritaires et critères de réussite définis | Terminée — parcours et principes validés par le propriétaire |
 | 01.2 | Arborescence et navigation | Plan de site, navigation globale et accès directs approuvés | Terminée — validée par le propriétaire |
-| 01.3 | Accueil | Hiérarchie des sections, accroche et appels à l'action | En cours — proposition ci-dessous |
-| 01.4 | Catalogue et fiches | Modèle des cartes et fiches, états et liens | À faire |
+| 01.3 | Accueil | Hiérarchie des sections, accroche et appels à l'action | Terminée — validée par le propriétaire |
+| 01.4 | Catalogue et fiches | Modèle des cartes et fiches, états et liens | En cours — proposition ci-dessous |
 | 01.5 | Parcours professionnel et contact | Structure, contenus à publier et modes de contact autorisés | À faire |
 | 01.6 | Inventaire | Liste des projets, preuves et médias disponibles et autorisés | À faire |
 | 01.7 | Validation et clôture | Cahier des charges consolidé, décisions et checkpoint | À faire |
@@ -119,13 +119,13 @@ Accueil
 
 Le propriétaire a validé l'arborescence, les cinq destinations de navigation principale, les accès directs et liens contextuels, ainsi qu'une page Contact dédiée. Les fiches transversales uniques restent le principe retenu en 01.1. Aucun nom de route ni mécanisme technique n'est arrêté ici.
 
-## 7. Étape 01.3 — Proposition fonctionnelle de l'accueil
+## 7. Étape 01.3 — Structure fonctionnelle de l'accueil validée
 
 ### Objectif
 
 Présenter le positionnement de développeur logiciel junior, permettre un accès immédiat à chacun des deux domaines et orienter vers une réalisation pertinente sans imposer la lecture d'un long récit. L'accueil résume le portfolio ; il ne remplace ni les catalogues ni les études de cas.
 
-### Hiérarchie proposée
+### Hiérarchie validée
 
 | Ordre | Zone | Contenu et rôle | Action principale |
 | --- | --- | --- | --- |
@@ -138,7 +138,7 @@ Présenter le positionnement de développeur logiciel junior, permettre un accè
 
 ### Principes de présentation
 
-- Le titre principal est « Développeur logiciel junior ». L'accroche finale sera ajustée avec le propriétaire ; elle n'implique aucune expérience ou réalisation non établie.
+- Le titre principal est « Développeur logiciel junior ». Orientation de l'accroche A — technique, validée : « Je développe des systèmes de jeu, des outils de conception et des applications web. » Texte de référence à intégrer sous réserve de la validation des contenus publics ; aucune expérience non établie n'est revendiquée.
 - Le jeu vidéo a la priorité visuelle, mais l'accès Web reste immédiatement identifiable dans l'introduction et la navigation globale. Les deux liens sont accessibles sans survol.
 - Le projet fédérateur est la première réalisation mise en avant, avec accès direct à son étude de cas. Les autres cartes conduisent à leurs fiches uniques.
 - Préférer une sélection limitée, par exemple deux réalisations jeu vidéo et une web distincte du bloc fédérateur, à une liste exhaustive. Le nombre et la sélection dépendent de l'inventaire et des autorisations.
@@ -153,8 +153,57 @@ Présenter le positionnement de développeur logiciel junior, permettre un accè
 - C03 : un lien direct pour l'étude de cas fédératrice et les réalisations sélectionnées.
 - C04–C06 : statut exact des réalisations, navigation globale, accès au parcours et au contact, mêmes fonctions essentielles au clavier et sur mobile.
 
-À valider : hiérarchie des sections, double accès aux domaines dans l'introduction, mise en avant du projet fédérateur avant les autres réalisations, sélection courte et résumé du profil relié à des preuves. La rédaction définitive, les projets et médias précis, la composition visuelle et le routage restent à définir.
+Le propriétaire a validé la structure de l'accueil, l'accroche option A — technique, la priorité du projet fédérateur, une sélection courte de réalisations et des compétences reliées aux réalisations. La sélection nominative, les médias, les contenus publics détaillés, la composition visuelle et le routage restent à définir.
 
-## 8. Reprise
+## 8. Étape 01.4 — Proposition fonctionnelle des catalogues et fiches
 
-01.1 et 01.2 validées. Confirmer la structure fonctionnelle de l'accueil (01.3), puis détailler les catalogues et fiches (01.4). Les projets, preuves et contenus précis feront l'objet d'une validation de diffusion. Ne pas initialiser React à ce stade.
+### Catalogues
+
+Deux pages de catalogue, distinctes dans la navigation, utilisent le même modèle de données et de cartes. La page jeu vidéo met le projet fédérateur en premier, puis des réalisations individuelles sélectionnées et ordonnées manuellement par pertinence. La page web met en avant la réalisation principale du domaine, puis les autres projets pertinents. Une réalisation transversale peut figurer dans les deux pages tout en ouvrant la même fiche.
+
+Proposition : grille simple et responsive en première version, sans moteur de recherche, filtre ou tri dynamique imposé tant que le nombre de projets ne le justifie pas (F09 reste une amélioration éventuelle).
+
+### Carte de réalisation commune
+
+| Champ | Règle proposée |
+| --- | --- |
+| Titre et résumé | Identifier la réalisation et son objectif en quelques mots |
+| Nature | Indiquer prototype, outil, application, étude de conception ou projet fédérateur selon le cas |
+| État actuel | Distinguer travail en cours, terminé, en pause ou archivé, sur la base de faits confirmés ; ne pas confondre nature et état |
+| Technologies | Afficher uniquement les technologies réellement utilisées ou clairement signalées comme envisagées |
+| Média | Aperçu réel autorisé si disponible ; présentation textuelle sinon |
+| Lien | Accès explicite à la fiche unique, partageable |
+
+Les liens externes ne sont pas nécessaires sur les cartes ; ils figurent dans les fiches lorsqu'ils sont disponibles et autorisés.
+
+### Fiche individuelle : tronc commun et blocs adaptés
+
+| Zone | Contenu |
+| --- | --- |
+| En-tête | Titre, résumé, nature, état, domaine(s), technologies pertinentes |
+| Contexte et objectif | Problème traité, contexte personnel ou formation, périmètre |
+| Contribution | Rôle réel, travail réalisé individuellement ou en collaboration, responsabilités |
+| Réalisations et choix techniques | Fonctionnalités effectivement réalisées, explication des décisions et des compromis ; distinguer la conception du code |
+| Preuves et validation | Médias, démonstrations, extraits ou résultats autorisés ; préciser le périmètre et les limites des vérifications ; ne pas inventer de métriques |
+| État et perspectives | Ce qui existe, ce qui reste à faire et les limites constatées ou déclarées |
+| Navigation contextuelle | Lien vers le projet fédérateur si pertinent, réalisations liées, accès au catalogue |
+
+Adapter les blocs approfondis à la nature de la réalisation : boucle de jeu et systèmes pour un prototype ; modèle de données, architecture et tests pour un outil ; spécifications et décisions pour une étude de conception ; fonctionnalités, architecture front-end/back-end et échanges de données pour une application web. N'afficher que les blocs pertinents renseignés.
+
+### Étude de cas fédératrice
+
+Une page dédiée présente la vision du projet à haut niveau, ses objectifs techniques, une vue d'ensemble des réalisations liées et leur état réel. Elle explique le rôle de chaque réalisation et renvoie à sa fiche individuelle sans dupliquer les développements techniques. L'étude de cas ne présente pas les travaux de conception comme des fonctionnalités déjà implémentées et n'intègre aucun contenu privé sans autorisation.
+
+### Preuves, états et liens
+
+- Distinguer le type de réalisation de son état de développement et du niveau de preuve disponible ; une démonstration ancienne ou partielle ne valide pas l'ensemble d'un projet.
+- Pour chaque affirmation technique importante, privilégier une preuve autorisée (capture, vidéo, schéma original validé, démonstration, résultat de test vérifié). À défaut, préciser le caractère déclaré ou documentaire de l'information, sans inventer de résultat.
+- Les dépôts privés ne nécessitent ni ouverture publique ni lien inaccessible au recruteur. Prévoir des éléments de présentation autorisés et indépendants du code privé.
+- Les médias restent facultatifs lorsqu'ils ne sont pas disponibles ; ne pas rendre de bouton vide, de lien de démonstration factice ou d'état présenté comme vérifié sans preuve.
+- Les cartes et fiches sont accessibles sans survol, avec texte alternatif pertinent et lien explicite ; les vidéos restent contrôlables. Les rechargements et liens directs seront vérifiés sur l'hébergement cible.
+
+À valider : catalogues en grille simple et ordonnancement manuel, cartes communes, tronc commun de fiche avec blocs adaptés, distinction nature/état/preuve, étude de cas fédératrice avec liens vers les fiches, publication des seuls médias et liens vérifiés et autorisés. Le modèle de données technique, le design, les projets précis et leurs contenus restent ouverts ; aucun code n'est ajouté.
+
+## 9. Reprise
+
+01.1 à 01.3 validées. Confirmer le modèle fonctionnel des catalogues et fiches (01.4), puis détailler le parcours et le contact (01.5). Les projets, preuves et contenus précis feront l'objet d'une validation de diffusion. Ne pas initialiser React à ce stade.
