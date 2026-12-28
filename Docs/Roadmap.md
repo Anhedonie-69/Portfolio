@@ -1,6 +1,6 @@
 # Feuille de route — refonte du portfolio
 
-Version : 0.1.21  
+Version : 0.1.22  
 Statut : feuille de route initiale validée ; détail des sessions à préciser progressivement  
 Date : 2026-12-28
 
@@ -32,7 +32,7 @@ Voir [le plan détaillé de conception fonctionnelle](Session-01-Functional-Desi
 
 ## Session 02 — design
 
-Voir [le plan détaillé de la session et les pistes de direction artistique](Session-02-Visual-Design.md). L'étape 02.1 est terminée : direction Studio logiciel, thème sombre et principes visuels validés. L'étape 02.2 est terminée : direction C — Emblème ouvert, monochrome clair avec accent cyan facultatif, déclinaisons, favicon compact, géométrie et espacement corrigé de la [planche vectorielle v0.2](Design/Monogram/bm-preview.svg) validés ; clôture approuvée par le propriétaire. 02.3 terminée au niveau conception : palette B cyan et ambre, Space Grotesk + Inter, hiérarchie et hébergement local validés ; contrastes calculés, intégration et vérifications des fichiers de polices à réaliser. 02.4 terminée au niveau conception : [design system v0.1.1](Design/Design-System.md) validé (fondations, grille éditoriale A, navigation sticky bureau/statique mobile, composants et variantes, états et médias). 02.5 en cours : [accueil desktop v0.1 validé au niveau conception (02.5.1)](Design/Mockups/Desktop/README.md), planche rendue et relue ; 02.5.2 ouverte — catalogues Jeu vidéo et Web v0.1 proposés, planches rendues et relues, choix à valider avant les autres maquettes. Maquettes mobile en 02.6. Tests de rendu et d'intégration à venir.
+Voir [le plan détaillé de la session et les pistes de direction artistique](Session-02-Visual-Design.md). L'étape 02.1 est terminée : direction Studio logiciel, thème sombre et principes visuels validés. L'étape 02.2 est terminée : direction C — Emblème ouvert, monochrome clair avec accent cyan facultatif, déclinaisons, favicon compact, géométrie et espacement corrigé de la [planche vectorielle v0.2](Design/Monogram/bm-preview.svg) validés ; clôture approuvée par le propriétaire. 02.3 terminée au niveau conception : palette B cyan et ambre, Space Grotesk + Inter, hiérarchie et hébergement local validés ; contrastes calculés, intégration et vérifications des fichiers de polices à réaliser. 02.4 terminée au niveau conception : [design system v0.1.1](Design/Design-System.md) validé (fondations, grille éditoriale A, navigation sticky bureau/statique mobile, composants et variantes, états et médias). 02.5 en cours : [accueil desktop v0.1 validé au niveau conception (02.5.1)](Design/Mockups/Desktop/README.md), planche rendue et relue ; 02.5.2 terminée au niveau conception — catalogues Jeu vidéo et Web v0.1 validés, structure, ordres, carte transversale avec fiche unique et présentation des cartes approuvés ; planches rendues et relues. Prochaine étape : 02.5.3 — étude fédératrice et fiche individuelle. Maquettes mobile en 02.6. Tests de rendu et d'intégration à venir.
 
 ## Dépendances
 
