@@ -55,3 +55,6 @@ La clôture de la session 01 concerne la conception fonctionnelle et le périmè
 Le dépôt est public : ne pas y consigner de données personnelles supplémentaires, d'éléments privés de projets ni de détails confidentiels. Documenter les décisions techniques et les statuts de validation. Toute publication vers main ou modification du déploiement nécessite une validation explicite du propriétaire.
 
 Aucun code applicatif ni paramètre de déploiement n'est modifié par ce point de reprise.
+
+
+02.5.5 : cinq orientations préliminaires validées (composition centrée, code 404 typographique, message neutre, retour accueil prioritaire, accès aux deux catalogues). Maquette v0.1 SVG 1440 × 900 et HTML autonome ; conteneur 720 px, navigation commune sans état actif. Liens illustratifs. Revue statique des sources uniquement ; rendu SVG et navigateur, focus et routage non testés. Validation finale attendue.

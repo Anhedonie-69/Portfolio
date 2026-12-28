@@ -1,6 +1,6 @@
 # Maquettes desktop — session 02.5
 
-Version : 0.1.7  
+Version : 0.1.8  
 Statut : accueil desktop v0.1 validé au niveau conception (02.5.1) ; catalogues desktop v0.1 validés au niveau conception (02.5.2) ; étude fédératrice et fiche individuelle v0.1 validées au niveau conception (02.5.3) ; Parcours et Contact v0.1 validés au niveau conception (02.5.4)  
 Date : 2026-12-28
 
@@ -14,7 +14,7 @@ Références : [design system v0.1.1](../../Design-System.md), [conception fonct
 | 02.5.2 — Catalogues Jeu vidéo et Web | v0.1 validées — grille éditoriale commune |
 | 02.5.3 — Étude fédératrice et fiche individuelle | v0.1 validées — structure commune, blocs adaptés et sommaire desktop |
 | 02.5.4 — Parcours et Contact | v0.1 validées sans modification |
-| État introuvable | À concevoir |
+| 02.5.5 — État introuvable | v0.1 à valider |
 
 Ne pas clôturer 02.5 après validation de l'accueil seul. Réutiliser les composants de l'accueil pour les pages suivantes ; conserver les règles validées de la session 02.4.
 
@@ -142,7 +142,7 @@ Les deux compositions v0.1 sont validées ; les fichiers SVG et HTML restent inc
 
 ## 02.5.4 — Parcours et Contact (v0.1)
 
-**Statut : cinq orientations préliminaires validées ; maquettes détaillées v0.1 soumises à validation finale.**
+**Statut : compositions v0.1 validées sans modification.**
 
 | Maquette | Planche | Prototype HTML autonome |
 | --- | --- | --- |
@@ -178,3 +178,12 @@ Deux SVG analysés comme XML, rendus à leur résolution avec Inkscape et relus 
 ### Validation finale attendue
 
 Les deux compositions v0.1 sont validées sans modification par le propriétaire. Les SVG et HTML restent inchangés. Cette validation graphique ne vaut ni autorisation de diffusion des informations exactes ni validation du rendu navigateur. Prochaine étape : 02.5.5 — état introuvable, puis 02.6 — mobile.
+
+## 02.5.5 — État introuvable (v0.1)
+
+02.5.5 : cinq orientations préliminaires validées (composition centrée, code 404 typographique, message neutre, retour accueil prioritaire, accès aux deux catalogues). Maquette v0.1 SVG 1440 × 900 et HTML autonome ; conteneur 720 px, navigation commune sans état actif. Liens illustratifs. Revue statique des sources uniquement ; rendu SVG et navigateur, focus et routage non testés. Validation finale attendue.
+
+- [Planche SVG](404-desktop.svg)
+- [Maquette HTML autonome](404-desktop.html)
+
+Le bandeau de travail ne fait pas partie du site. Aucun code applicatif ni configuration Pages modifié.

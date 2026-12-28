@@ -1,6 +1,6 @@
 # Feuille de route — refonte du portfolio
 
-Version : 0.1.26  
+Version : 0.1.27  
 Statut : feuille de route initiale validée ; détail des sessions à préciser progressivement  
 Date : 2026-12-28
 
@@ -37,3 +37,6 @@ Voir [le plan détaillé de la session et les pistes de direction artistique](Se
 ## Dépendances
 
 Les maquettes dépendent des parcours et contenus. L'implémentation ne débute qu'après approbation des choix structurants et de la stratégie de routage. La collecte de captures peut avancer indépendamment. Les dates, contenus privés et éventuelles démarches externes ne sont pas inclus dans ce dépôt public.
+
+
+02.5.5 : cinq orientations préliminaires validées (composition centrée, code 404 typographique, message neutre, retour accueil prioritaire, accès aux deux catalogues). Maquette v0.1 SVG 1440 × 900 et HTML autonome ; conteneur 720 px, navigation commune sans état actif. Liens illustratifs. Revue statique des sources uniquement ; rendu SVG et navigateur, focus et routage non testés. Validation finale attendue.

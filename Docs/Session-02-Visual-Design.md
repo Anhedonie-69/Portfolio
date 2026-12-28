@@ -1,6 +1,6 @@
 # Session 02 — Design et identité visuelle
 
-Version : 0.1.16  
+Version : 0.1.17  
 Statut : direction artistique validée (02.1) ; monogramme v0.2, déclinaisons, favicon compact et clôture de l'étape validés (02.2) ; palette, typographies, hiérarchie et hébergement local validés (02.3) ; design system validé au niveau conception (02.4) ; accueil desktop v0.1 validé au niveau conception (02.5.1), catalogues desktop v0.1 validés au niveau conception (02.5.2), étude fédératrice et fiche individuelle v0.1 validées au niveau conception (02.5.3) ; Parcours et Contact v0.1 validés au niveau conception (02.5.4)  
 Date : 2026-12-28  
 Référence de départ : 624a9b324eb6302d21d988e6aa84dc84ff14e22f
@@ -226,3 +226,6 @@ Voir [les maquettes desktop et le suivi](Design/Mockups/Desktop/README.md). Accu
 ## 8. Reprise
 
 02.1 à 02.4 terminées au niveau conception. 02.5 en cours : 02.5.1 — accueil desktop v0.1 validé. 02.5.2 terminée au niveau conception : catalogues Jeu vidéo et Web v0.1 validés. 02.5.3 terminée au niveau conception — étude fédératrice et fiche individuelle type v0.1 validées ; 02.5.4 terminée au niveau conception — Parcours et Contact v0.1 validés sans modification ; reprendre par 02.5.5 — état introuvable. Soumettre les maquettes à validation ; médias temporaires neutres uniquement lorsque les contenus autorisés manquent. Les choix chromatiques et typographiques validés constituent le socle. Le monogramme C v0.2 et ses déclinaisons restent acquis ; la signature indique la famille retenue mais son rendu avec la police réelle reste à vérifier. Le site reste inchangé. Ne pas intégrer les éléments dans le site avant les validations de design et d'implémentation prévues.
+
+
+02.5.5 : cinq orientations préliminaires validées (composition centrée, code 404 typographique, message neutre, retour accueil prioritaire, accès aux deux catalogues). Maquette v0.1 SVG 1440 × 900 et HTML autonome ; conteneur 720 px, navigation commune sans état actif. Liens illustratifs. Revue statique des sources uniquement ; rendu SVG et navigateur, focus et routage non testés. Validation finale attendue.
