@@ -1,7 +1,7 @@
 # Maquettes desktop — session 02.5
 
-Version : 0.1.1  
-Statut : accueil desktop v0.1 validé au niveau conception (02.5.1) ; autres maquettes à concevoir  
+Version : 0.1.2  
+Statut : accueil desktop v0.1 validé au niveau conception (02.5.1) ; catalogues desktop v0.1 proposés (02.5.2)  
 Date : 2026-12-28
 
 Références : [design system v0.1.1](../../Design-System.md), [conception fonctionnelle 01.3](../../../Session-01-Functional-Design.md), [cahier des charges v1.0.0](../../../Functional-Requirements.md).
@@ -11,7 +11,7 @@ Références : [design system v0.1.1](../../Design-System.md), [conception fonct
 | Maquette | État |
 | --- | --- |
 | 02.5.1 — Accueil | v0.1 validée |
-| 02.5.2 — Catalogues Jeu vidéo et Web | Prochaine étape — grille éditoriale commune |
+| 02.5.2 — Catalogues Jeu vidéo et Web | v0.1 à valider — grille éditoriale commune |
 | Étude fédératrice et fiche individuelle | À concevoir — structure commune et blocs adaptés |
 | Parcours et Contact | À concevoir |
 | État introuvable | À concevoir |
@@ -49,4 +49,50 @@ Le propriétaire a validé les quatre choix de la session 02.5.1 :
 3. Deux projets sélectionnés, dans la composition illustrée (prototype de jeu puis application RPG web).
 4. Profil, compétences et contact.
 
-La composition de l'accueil v0.1 est donc validée comme référence pour les autres pages. Les sources SVG et HTML restent inchangées ; les statuts, textes exacts, détails techniques, preuves et médias doivent être vérifiés et autorisés avant diffusion. La validation de la composition n'est pas une validation des contrôles navigateur ou de publication. Prochaine étape : 02.5.2 — concevoir les deux catalogues à partir de la grille éditoriale et des cartes approuvées, sans rouvrir les fondations sauf décision motivée.
+La composition de l'accueil v0.1 est donc validée comme référence pour les autres pages. Les sources SVG et HTML restent inchangées ; les statuts, textes exacts, détails techniques, preuves et médias doivent être vérifiés et autorisés avant diffusion. La validation de la composition n'est pas une validation des contrôles navigateur ou de publication. Prochaine étape : 02.5.2 — deux catalogues à partir de la grille éditoriale et des cartes approuvées, sans rouvrir les fondations sauf décision motivée.
+
+
+## Catalogues desktop v0.1 — 02.5.2
+
+| Catalogue | Planche 1440 × 2240 | Maquette HTML locale |
+| --- | --- | --- |
+| Jeu vidéo | [SVG](catalogue-jeu-video-desktop.svg) | [HTML](catalogue-jeu-video-desktop.html) |
+| Web | [SVG](catalogue-web-desktop.svg) | [HTML](catalogue-web-desktop.html) |
+
+Reprise de l'accueil approuvé : signature, en-tête et repère de page courante, introduction en deux colonnes, en-tête éditorial ambre, grande carte phare, cartes standard en grille éditoriale 2 colonnes de 612 px (gouttière 24 px), fond/surfaces, typographies, navigation de pied de page. Chaque carte conserve un accès illustratif à sa fiche ; pas de bouton de démonstration externe, filtre, tri dynamique ni carrousel. Les planches sont des références visuelles fixes, les HTML autonomes une traduction de la composition ; aucun code React, routage ou CSS du site actuel n'est modifié.
+
+### Jeu vidéo — ordre proposé
+
+1. Projet RPG fédérateur, à la une, accès à l'étude de cas.
+2. Prototype de jeu.
+3. Outil de conception de données.
+4. Travaux de conception technique.
+5. Application RPG web (carte transversale, libellé Web).
+
+La quatrième carte individuelle transversale est proposée pour rendre visible le lien entre le projet jeu vidéo et le développement web, et équilibrer la grille 2 × 2. La première version n'ajoute pas une nouvelle réalisation : l'application est la même que celle du catalogue Web, avec une seule fiche et une seule source de données à l'implémentation. Autre possibilité : conserver uniquement les trois réalisations individuelles du domaine jeu vidéo et lier l'application web depuis l'étude fédératrice. Les noms privés restent désignés par leur rôle dans le dépôt public.
+
+### Web — ordre proposé
+
+1. Application RPG web, mise en avant dans une carte large, accès à sa fiche unique.
+2. Alpine.
+3. Cagnotte.
+4. Météo.
+5. Drum-Pad.
+
+La disposition met les deux compléments prioritaires Alpine et Cagnotte sur la première rangée, puis Météo et Drum-Pad. Les noms, descriptions sommaires et technologies de ces quatre réalisations proviennent de l'inventaire public existant (assets/projects.js, relu sur la branche au commit de départ). Leurs technologies sont reprises comme données déclarées à revérifier, sans nouvelle allégation de contribution, fonctionnement, état ou preuve. Aucun lien externe n'est ajouté. Le nombre de fiches prévues reste neuf selon l'inventaire 01.6, dont une réalisation transversale non dupliquée.
+
+### Contrôles et limites
+
+- Cohérence de composition vérifiée par revue documentaire conformément à 01.4, F02–F05 et 02.4 : premier projet en vedette, cartes communes, ordre manuel, nature et état distincts, technologie lorsqu'elle est renseignée, accès illustratif à la fiche.
+- Les deux SVG ont été analysés comme XML, rendus à 1440 × 2240 px avec Inkscape et relus visuellement. Les deux HTML ont été analysés avec un parseur HTML ; l'exécutable Chromium reste indisponible dans l'environnement, donc aucun test de rendu navigateur, navigation, focus, responsive ou accessibilité n'est revendiqué. Les polices locales présentes sont utilisées pour la planche, les fichiers WOFF2 définitifs restent à sélectionner et contrôler.
+- Aucun média de projet, source privée, lien non vérifié ou contenu de preuve n'a été publié. Les rectangles pointillés sont des emplacements de composition explicitement signalés, à remplacer uniquement avec des médias authentiques autorisés ou à supprimer en production. Les états à confirmer ne sont pas publiables en l'état. Les noms exacts non publics ne sont pas inscrits dans les sources du dépôt.
+- La validation de 02.5.2 portera sur la composition, pas sur les performances, le fonctionnement des liens, les contenus exacts/technologies ou le build.
+
+### Validation demandée
+
+1. Structure commune : introduction, projet mis en avant, grille de cartes et navigation.
+2. Jeu vidéo : projet fédérateur phare, ordre des réalisations ; présence de la carte application Web transversale (recommandée) ou lien depuis le projet fédérateur sans carte supplémentaire.
+3. Web : application RPG web principale, ordre Alpine puis Cagnotte, Météo puis Drum-Pad.
+4. Cartes : réutilisation des composants validés, état et nature distincts, technologies vérifiées lorsqu'elles seront disponibles, médias autorisés ou présentation textuelle.
+
+Après accord, reprendre en 02.5.3 — étude fédératrice et fiche individuelle. Les autres maquettes desktop restent à concevoir.

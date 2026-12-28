@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2240" viewBox="0 0 1440 2240" role="img" aria-labelledby="title"><title id="title">Catalogue Jeu vidéo — maquette desktop v0.1</title>
+<rect x="0" y="0" width="1440" height="2240" rx="0" fill="#111720"/>
+<rect x="0" y="0" width="1440" height="36" rx="0" fill="#223142"/>
+<text x="720" y="24" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="13" font-weight="400" text-anchor="middle">Maquette desktop v0.1 · liens illustratifs, contenus et médias à vérifier avant diffusion</text>
+<g transform="translate(96 47) scale(.40)"><path fill="#62D9E8" d="M8 21H44V29H16V57H8Z M120 107H84V99H112V71H120Z"/><path fill="#F2F4F7" fill-rule="evenodd" d="M22 41H46L60 53V59L54 64L60 69V75L48 87H22Z M32 50V60H44L50 56V54L45 50Z M32 68V78H45L50 73V72L45 68Z"/><path fill="#F2F4F7" d="M66 41H76L86 55L96 41H106V87H96V58L86 72L76 58V87H66Z"/></g>
+<text x="159" y="79" fill="#F2F4F7" font-family="Space Grotesk, sans-serif" font-size="19" font-weight="600" text-anchor="start">Bruno Martignat</text>
+<text x="858" y="80" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Accueil</text>
+<text x="951" y="80" fill="#62D9E8" font-family="Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Jeu vidéo</text>
+<rect x="951" y="92" width="72" height="2" rx="0" fill="#62D9E8"/>
+<text x="1057" y="80" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Web</text>
+<text x="1128" y="80" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Parcours</text>
+<text x="1247" y="80" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Contact</text>
+<path d="M0 108H1440" stroke="#39495A"/>
+<text x="96" y="210" fill="#F2F4F7" font-family="Space Grotesk, sans-serif" font-size="48" font-weight="700" text-anchor="start">Jeu vidéo</text>
+<text x="756" y="191" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="18" font-weight="400" text-anchor="start">Systèmes de jeu, prototypes et outils de conception.</text>
+<text x="756" y="220" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="18" font-weight="400" text-anchor="start">Découvrir les réalisations et leur rôle dans le projet RPG.</text>
+<path d="M96 276H1344" stroke="#39495A"/>
+<text x="96" y="336" fill="#DBAC70" font-family="Space Grotesk, sans-serif" font-size="32" font-weight="600" text-anchor="start">Projet phare</text>
+<rect x="96" y="364" width="1248" height="422" rx="16" fill="#1A2532" stroke="#39495A"/>
+<rect x="120" y="422" width="149" height="28" rx="6" fill="#223142" stroke="#39495A"/>
+<text x="129" y="441" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="14" font-weight="400" text-anchor="start">Projet fédérateur</text>
+<text x="283" y="441" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="14" font-weight="400" text-anchor="start">État à confirmer</text>
+<text x="120" y="495" fill="#F2F4F7" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="600" text-anchor="start">Projet RPG fédérateur</text>
+<text x="120" y="532" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="16" font-weight="400" text-anchor="start">Un projet de jeu de rôle qui réunit la</text>
+<text x="120" y="559" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="16" font-weight="400" text-anchor="start">conception de systèmes de jeu, un prototype,</text>
+<text x="120" y="586" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="16" font-weight="400" text-anchor="start">des outils de développement et une</text>
+<text x="120" y="613" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="16" font-weight="400" text-anchor="start">application web.</text>
+<text x="120" y="658" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="16" font-weight="400" text-anchor="start">Une étude de cas pour expliquer les choix</text>
+<text x="120" y="685" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="16" font-weight="400" text-anchor="start">techniques et relier les réalisations.</text>
+<rect x="120" y="715" width="258" height="46" rx="8" fill="#62D9E8" stroke="#62D9E8"/>
+<text x="136" y="744" fill="#111720" font-family="Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Découvrir l’étude de cas</text>
+<text x="362" y="744" fill="#111720" font-family="Inter, sans-serif" font-size="17" font-weight="600" text-anchor="end">→</text>
+<rect x="660" y="388" width="660" height="371" rx="12" fill="#111720" stroke="#74889E" stroke-dasharray="6 6"/>
+<g transform="translate(972 526.5)" stroke="#B5BFCE" stroke-width="1.5" fill="none"><rect x="2" y="3" width="32" height="28" rx="4"/><circle cx="12" cy="12" r="3"/><path d="M3 26l9-8 7 6 6-7 9 9"/></g>
+<text x="990" y="591.5" fill="#F2F4F7" font-family="Inter, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Emplacement du média du projet</text>
+<text x="990" y="617.5" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Média à préparer · ceci n’est pas une preuve</text>
+<text x="96" y="862" fill="#F2F4F7" font-family="Space Grotesk, sans-serif" font-size="32" font-weight="600" text-anchor="start">Réalisations liées</text>
+<rect x="96" y="892" width="612" height="576" rx="12" fill="#1A2532" stroke="#39495A"/>
+<rect x="120" y="916" width="564" height="317" rx="12" fill="#111720" stroke="#74889E" stroke-dasharray="6 6"/>
+<g transform="translate(384 1027.5)" stroke="#B5BFCE" stroke-width="1.5" fill="none"><rect x="2" y="3" width="32" height="28" rx="4"/><circle cx="12" cy="12" r="3"/><path d="M3 26l9-8 7 6 6-7 9 9"/></g>
+<text x="402" y="1092.5" fill="#F2F4F7" font-family="Inter, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Capture du prototype</text>
+<text x="402" y="1118.5" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Média à préparer · non preuve</text>
+<rect x="120" y="1249" width="88" height="28" rx="6" fill="#223142" stroke="#39495A"/>
+<text x="129" y="1268" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="14" font-weight="400" text-anchor="start">Prototype</text>
+<text x="222" y="1268" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="14" font-weight="400" text-anchor="start">État à confirmer</text>
+<text x="120" y="1308" fill="#F2F4F7" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="600" text-anchor="start">Prototype de jeu</text>
+<text x="120" y="1341" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="16" font-weight="400" text-anchor="start">Exploration, combat au tour par tour et progression :</text>
+<text x="120" y="1367" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="16" font-weight="400" text-anchor="start">présentation des systèmes et de leurs limites.</text>
+<path d="M120 1421H684" stroke="#39495A"/>
+<text x="120" y="1449" fill="#62D9E8" font-family="Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Voir la fiche →</text>
+<rect x="732" y="892" width="612" height="576" rx="12" fill="#1A2532" stroke="#39495A"/>
+<rect x="756" y="916" width="564" height="317" rx="12" fill="#111720" stroke="#74889E" stroke-dasharray="6 6"/>
+<g transform="translate(1020 1027.5)" stroke="#B5BFCE" stroke-width="1.5" fill="none"><rect x="2" y="3" width="32" height="28" rx="4"/><circle cx="12" cy="12" r="3"/><path d="M3 26l9-8 7 6 6-7 9 9"/></g>
+<text x="1038" y="1092.5" fill="#F2F4F7" font-family="Inter, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Capture de l’outil</text>
+<text x="1038" y="1118.5" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Média à préparer · non preuve</text>
+<rect x="756" y="1249" width="126" height="28" rx="6" fill="#223142" stroke="#39495A"/>
+<text x="765" y="1268" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="14" font-weight="400" text-anchor="start">Outil logiciel</text>
+<text x="896" y="1268" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="14" font-weight="400" text-anchor="start">État à confirmer</text>
+<text x="756" y="1308" fill="#F2F4F7" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="600" text-anchor="start">Outil de conception de données</text>
+<text x="756" y="1341" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="16" font-weight="400" text-anchor="start">Outil associé au projet RPG : périmètre, données</text>
+<text x="756" y="1367" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="16" font-weight="400" text-anchor="start">et choix de conception à détailler dans la fiche.</text>
+<path d="M756 1421H1320" stroke="#39495A"/>
+<text x="756" y="1449" fill="#62D9E8" font-family="Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Voir la fiche →</text>
+<rect x="96" y="1492" width="612" height="576" rx="12" fill="#1A2532" stroke="#39495A"/>
+<rect x="120" y="1516" width="564" height="317" rx="12" fill="#111720" stroke="#74889E" stroke-dasharray="6 6"/>
+<g transform="translate(384 1627.5)" stroke="#B5BFCE" stroke-width="1.5" fill="none"><rect x="2" y="3" width="32" height="28" rx="4"/><circle cx="12" cy="12" r="3"/><path d="M3 26l9-8 7 6 6-7 9 9"/></g>
+<text x="402" y="1692.5" fill="#F2F4F7" font-family="Inter, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Aperçu de conception à préparer</text>
+<text x="402" y="1718.5" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Média à préparer · non preuve</text>
+<rect x="120" y="1849" width="164" height="28" rx="6" fill="#223142" stroke="#39495A"/>
+<text x="129" y="1868" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="14" font-weight="400" text-anchor="start">Étude de conception</text>
+<text x="298" y="1868" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="14" font-weight="400" text-anchor="start">État à confirmer</text>
+<text x="120" y="1908" fill="#F2F4F7" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="600" text-anchor="start">Travaux de conception technique</text>
+<text x="120" y="1941" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="16" font-weight="400" text-anchor="start">Documentation des systèmes et des décisions ;</text>
+<text x="120" y="1967" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="16" font-weight="400" text-anchor="start">distinguer la conception du code réalisé.</text>
+<path d="M120 2021H684" stroke="#39495A"/>
+<text x="120" y="2049" fill="#62D9E8" font-family="Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Voir la fiche →</text>
+<rect x="732" y="1492" width="612" height="576" rx="12" fill="#1A2532" stroke="#39495A"/>
+<rect x="756" y="1516" width="564" height="317" rx="12" fill="#111720" stroke="#74889E" stroke-dasharray="6 6"/>
+<g transform="translate(1020 1627.5)" stroke="#B5BFCE" stroke-width="1.5" fill="none"><rect x="2" y="3" width="32" height="28" rx="4"/><circle cx="12" cy="12" r="3"/><path d="M3 26l9-8 7 6 6-7 9 9"/></g>
+<text x="1038" y="1692.5" fill="#F2F4F7" font-family="Inter, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Capture de l’application</text>
+<text x="1038" y="1718.5" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Média à préparer · non preuve</text>
+<rect x="756" y="1849" width="133" height="28" rx="6" fill="#223142" stroke="#39495A"/>
+<text x="765" y="1868" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="14" font-weight="400" text-anchor="start">Application web</text>
+<text x="903" y="1868" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="14" font-weight="400" text-anchor="start">État à confirmer</text>
+<text x="1320" y="1868" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="13" font-weight="400" text-anchor="end">Transversal · Web</text>
+<text x="756" y="1908" fill="#F2F4F7" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="600" text-anchor="start">Application RPG web</text>
+<text x="756" y="1941" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="16" font-weight="400" text-anchor="start">Présentation du développement web associé au projet et</text>
+<text x="756" y="1967" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="16" font-weight="400" text-anchor="start">des choix de conception à détailler dans la fiche.</text>
+<path d="M756 2021H1320" stroke="#39495A"/>
+<text x="756" y="2049" fill="#62D9E8" font-family="Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Voir la fiche →</text>
+<path d="M0 2176H1440" stroke="#39495A"/>
+<text x="96" y="2213" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="14" font-weight="400" text-anchor="start">Bruno Martignat</text>
+<text x="944" y="2213" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="14" font-weight="400" text-anchor="start">Jeu vidéo</text>
+<text x="1048" y="2213" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="14" font-weight="400" text-anchor="start">Web</text>
+<text x="1152" y="2213" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="14" font-weight="400" text-anchor="start">Parcours</text>
+<text x="1256" y="2213" fill="#B5BFCE" font-family="Inter, sans-serif" font-size="14" font-weight="400" text-anchor="start">Contact</text>
+</svg>
