@@ -1,7 +1,7 @@
 # Maquettes desktop — session 02.5
 
-Version : 0.1.6  
-Statut : accueil desktop v0.1 validé au niveau conception (02.5.1) ; catalogues desktop v0.1 validés au niveau conception (02.5.2) ; étude fédératrice et fiche individuelle v0.1 validées au niveau conception (02.5.3) ; Parcours et Contact v0.1 proposés après validation préliminaire (02.5.4)  
+Version : 0.1.7  
+Statut : accueil desktop v0.1 validé au niveau conception (02.5.1) ; catalogues desktop v0.1 validés au niveau conception (02.5.2) ; étude fédératrice et fiche individuelle v0.1 validées au niveau conception (02.5.3) ; Parcours et Contact v0.1 validés au niveau conception (02.5.4)  
 Date : 2026-12-28
 
 Références : [design system v0.1.1](../../Design-System.md), [conception fonctionnelle 01.3](../../../Session-01-Functional-Design.md), [cahier des charges v1.0.0](../../../Functional-Requirements.md).
@@ -13,7 +13,7 @@ Références : [design system v0.1.1](../../Design-System.md), [conception fonct
 | 02.5.1 — Accueil | v0.1 validée |
 | 02.5.2 — Catalogues Jeu vidéo et Web | v0.1 validées — grille éditoriale commune |
 | 02.5.3 — Étude fédératrice et fiche individuelle | v0.1 validées — structure commune, blocs adaptés et sommaire desktop |
-| 02.5.4 — Parcours et Contact | Orientations validées ; v0.1 à valider |
+| 02.5.4 — Parcours et Contact | v0.1 validées sans modification |
 | État introuvable | À concevoir |
 
 Ne pas clôturer 02.5 après validation de l'accueil seul. Réutiliser les composants de l'accueil pour les pages suivantes ; conserver les règles validées de la session 02.4.
@@ -177,4 +177,4 @@ Deux SVG analysés comme XML, rendus à leur résolution avec Inkscape et relus 
 
 ### Validation finale attendue
 
-Valider la composition détaillée de Parcours (qualification, compétences, chronologie et navigation) et de Contact (hiérarchie, canaux illustratifs et navigation), sans présumer l'autorisation de diffuser les informations exactes. Ensuite : maquette de l'état introuvable, puis 02.6 — mobile.
+Les deux compositions v0.1 sont validées sans modification par le propriétaire. Les SVG et HTML restent inchangés. Cette validation graphique ne vaut ni autorisation de diffusion des informations exactes ni validation du rendu navigateur. Prochaine étape : 02.5.5 — état introuvable, puis 02.6 — mobile.

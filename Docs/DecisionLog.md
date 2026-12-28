@@ -51,14 +51,14 @@ Ce registre indexe les décisions actées et les sujets ouverts ; les documents 
 
 | Étude fédératrice et fiche individuelle desktop (02.5.3) | Compositions v0.1 validées : étude fédératrice, structure commune adaptable, sommaire latéral sticky desktop, systèmes et choix techniques, preuves, limites et navigation contextuelle. Contenus exacts, autorisations, interaction et rendu final à vérifier | [Maquettes desktop](Design/Mockups/Desktop/README.md) |
 
-| Parcours et Contact desktop (02.5.4, orientations préliminaires) | Composition générale Parcours, groupes de compétences liés aux réalisations, chronologie verticale, composition épurée Contact et navigation contextuelle approuvés ; maquettes v0.1 en attente de validation finale | [Maquettes desktop](Design/Mockups/Desktop/README.md) |
+| Parcours et Contact desktop (02.5.4) | Composition générale Parcours, groupes de compétences liés aux réalisations, chronologie verticale, composition épurée Contact et navigation contextuelle approuvés ; maquettes v0.1 validées sans modification | [Maquettes desktop](Design/Mockups/Desktop/README.md) |
 
 ## Décisions à instruire et valider
 
 - Médias et contenu précis des réalisations à vérifier et autoriser ; critères d'acceptation validés mais résultats de tests encore à établir.
 - Choix technique du routage compatible avec la publication statique.
 - Configuration des dépendances, version de Node, structure React et stratégie de tests.
-- Validation finale des maquettes 02.5.4 (Parcours et Contact v0.1), état introuvable et maquettes mobile à définir selon le design system v0.1.1 ; fichiers de polices exacts, licences associées et rendu final à contrôler.
+- État introuvable et maquettes mobile à définir selon le design system v0.1.1 ; fichiers de polices exacts, licences associées et rendu final à contrôler.
 - Liste des médias, sources et documents autorisés à paraître.
 - Stratégie GitHub Actions et plan de migration/retour arrière.
 
