@@ -43,13 +43,16 @@ Ce registre indexe les décisions actées et les sujets ouverts ; les documents 
 | Palette (02.3) | Option B — cyan principal et ambre éditorial ponctuel ; jetons et rôles validés | [Session 02](Session-02-Visual-Design.md) |
 | Typographies et hiérarchie (02.3) | Space Grotesk pour les titres et signature, Inter pour les textes et interfaces ; échelle proposée validée | [Session 02](Session-02-Visual-Design.md) |
 | Gestion des polices (02.3) | Hébergement local, notices de licence ; fichiers exacts et rendu à vérifier lors de l'intégration | [Session 02](Session-02-Visual-Design.md) |
+| Fondations et grille (02.4) | Échelle d'espacement, dimensions et arrondis validés ; option A — grille éditoriale 2/2/1 et projet phare plus large | [Design system](Design/Design-System.md) |
+| Navigation (02.4) | En-tête sticky sur bureau, statique avec menu dépliable sur mobile/tablette | [Design system](Design/Design-System.md) |
+| Composants et états (02.4) | Composants et variantes, états interactifs, animations et médias validés au niveau conception ; vérifications réelles à venir | [Design system](Design/Design-System.md) |
 
 ## Décisions à instruire et valider
 
 - Médias et contenu précis des réalisations à vérifier et autoriser ; critères d'acceptation validés mais résultats de tests encore à établir.
 - Choix technique du routage compatible avec la publication statique.
 - Configuration des dépendances, version de Node, structure React et stratégie de tests.
-- Design system v0.1.0 proposé : fondations, grille de catalogue, navigation, composants, états et médias à valider ; maquettes à définir, fichiers de polices exacts, licences associées et rendu final à contrôler.
+- Maquettes desktop/mobile à définir et valider selon le design system v0.1.1 ; fichiers de polices exacts, licences associées et rendu final à contrôler.
 - Liste des médias, sources et documents autorisés à paraître.
 - Stratégie GitHub Actions et plan de migration/retour arrière.
 

@@ -1,7 +1,7 @@
 # Design system — Studio logiciel
 
-Version : 0.1.0  
-Statut : proposition de conception 02.4 à valider  
+Version : 0.1.1  
+Statut : choix de conception 02.4 validés par le propriétaire ; référence pour les maquettes, intégration et tests à faire  
 Date : 2026-12-28
 
 Références : [Session 02](../Session-02-Visual-Design.md) (palette, typographies, monogramme validés), [cahier des charges v1.0.0](../Functional-Requirements.md), [conception fonctionnelle](../Session-01-Functional-Design.md). Cette référence définit des conventions de design, pas une implémentation React ni un choix de dépendances.
@@ -10,14 +10,14 @@ Références : [Session 02](../Session-02-Visual-Design.md) (palette, typographi
 
 La palette sémantique et l'échelle typographique de 02.3 sont reprises sans modification : bleu nuit #111720, surface #1A2532, surface relevée #223142, texte #F2F4F7, secondaire #B5BFCE, cyan #62D9E8, survol #8BE7F1, ambre éditorial #DBAC70 ; autres jetons selon la table 02.3. Space Grotesk pour les titres/signature, Inter pour la lecture et les interfaces, monospace système pour le code. L'ambre reste ponctuel, sans attribuer une couleur à chaque domaine. Les SVG BM et favicon validés restent inchangés.
 
-| Domaine | Convention proposée |
+| Domaine | Convention validée |
 | --- | --- |
 | Espacements | Échelle 4, 8, 12, 16, 24, 32, 48, 64, 96 px (rem à l'implémentation, base 16 px). 4/8 : détails, 12/16 : éléments groupés, 24/32 : composants, 48/64/96 : sections. |
 | Arrondis | 8 px pour boutons et contrôles ; 12 px pour cartes et cadres médias ; 16 px pour bloc projet phare ; étiquettes à 6 px. Pas d'arrondi systématique en capsule. |
 | Contours | 1 px décoratif #39495A ; 1 px fonctionnel #74889E quand nécessaire pour reconnaître le contrôle. Aucun texte dans la couleur du contour décoratif. |
 | Profondeur | Privilégier les surfaces et contours, ombres discrètes uniquement lorsqu'une séparation supplémentaire est utile. Pas de verre, néon, halo permanent ou dégradé indispensable. |
 | Icônes | Trait simple homogène, 20–24 px, stroke cohérent ; accompagnent les libellés, ne portent pas seules une information indispensable. Bibliothèque à décider au socle, aucune dépendance ajoutée. |
-| Zones interactives | Hauteur/cible de 44 px minimum proposée (y compris menu, liens d'action isolés) ; exceptions pour liens intégrés au texte, espacés et soulignés. |
+| Zones interactives | Hauteur/cible de 44 px minimum (y compris menu, liens d'action isolés) ; exceptions pour liens intégrés au texte, espacés et soulignés. |
 
 ## 2. Grille et responsive
 
@@ -28,15 +28,14 @@ La palette sémantique et l'échelle typographique de 02.3 sont reprises sans mo
 | Gouttières | 16 px | 24 px | 24 px |
 | Espacement entre sections | 48 px | 64 px | 64–96 px (96 pour grandes sections) |
 | Padding carte | 16 px | 24 px | 24 px |
-| Catalogue option A (recommandée) | 1 carte | 2 cartes | 2 cartes |
-| Catalogue option B (compacte) | 1 carte | 2 cartes | 3 cartes |
+| Catalogue option A — grille éditoriale (validée) | 1 carte | 2 cartes | 2 cartes |
 
-Conteneur centré, largeur utile maximale 1248 px (hors marges). Exemples calculés : à 360 px, largeur utile 328 px ; à 768 px, 720 px, cartes 348 px ; à 1440 px, 1248 px, cartes 612 px en A ou 400 px en B (gouttières 24 px). Les colonnes de structure ne sont pas un nombre imposé de cartes. La fiche de lecture limite les paragraphes à environ 65–75 caractères ; médias grands cadres pleine largeur utile lorsque pertinent. Les sections et titres respectent la hiérarchie validée (H1 48/34 px, H2 32/26, H3 24/21, texte 16) avec paliers mobiles/bureau, à éprouver à 360/768/1440 px et zoom. Le projet phare peut occuper toute la largeur, puis cartes de même famille ; pas de carrousel ni filtres dans les catalogues V1. L'option A laisse plus d'espace aux captures et descriptions et garde les catalogues de quelques projets lisibles ; l'ordre manuel reste inchangé.
+Conteneur centré, largeur utile maximale 1248 px (hors marges). Exemples calculés : à 360 px, largeur utile 328 px ; à 768 px, 720 px, cartes 348 px ; à 1440 px, 1248 px, cartes 612 px (gouttières 24 px). Les colonnes de structure ne sont pas un nombre imposé de cartes. La fiche de lecture limite les paragraphes à environ 65–75 caractères ; médias grands cadres pleine largeur utile lorsque pertinent. Les sections et titres respectent la hiérarchie validée (H1 48/34 px, H2 32/26, H3 24/21, texte 16) avec paliers mobiles/bureau, à éprouver à 360/768/1440 px et zoom. Le projet phare peut occuper toute la largeur, puis cartes de même famille ; pas de carrousel ni filtres dans les catalogues V1. L'option A retenue laisse plus d'espace aux captures et descriptions et garde les catalogues de quelques projets lisibles ; l'ordre manuel reste inchangé. L'option B à trois cartes desktop n'est pas retenue.
 
 ## 3. Navigation et structure commune
 
 - En-tête : monogramme BM avec nom accessible « Accueil », destinations Accueil, Jeu vidéo, Web, Parcours, Contact ; mêmes liens sur chaque page et fiche. Le logo peut être accompagné de la signature si la largeur le permet.
-- Bureau : en-tête compact (hauteur indicative 72 px), liens horizontaux ; option recommandée : maintenu en haut au défilement (sticky, non superposé au contenu, arrière-plan opaque) à partir de 1024 px, avec réservation de place et scroll-margin pour ancres/focus. Alternative : en-tête statique sur toutes les tailles.
+- Bureau : en-tête compact (hauteur indicative 72 px), liens horizontaux ; choix validé : maintenu en haut au défilement (sticky, non superposé au contenu, arrière-plan opaque) à partir de 1024 px, avec réservation de place et scroll-margin pour ancres/focus. L'alternative statique sur toutes les tailles n'est pas retenue.
 - Mobile/tablette : en-tête statique (~64 px), bouton « Menu » avec libellé et état aria-expanded, liste de liens verticale dépliable dans le flux. Clavier/Entrée/Espace, Échap referme et rend le focus au bouton ; fermeture après navigation. Aucun piège de focus ni menu disponible uniquement au survol. Si le focus est dans la liste lors de la fermeture, retour au bouton. Repli sous 1024 px (tester à 768).
 - Lien d'évitement « Aller au contenu » visible au focus, premier élément navigable ; landmark header/nav/main/footer et titre principal. Lien exact courant avec aria-current=page, repère visuel cyan + soulignement/trait ; pour fiche transversale, pas de fausse destination courante : contexte explicite et liens vers les catalogues concernés.
 - Pied de page : accès sobres aux destinations pertinentes et liens professionnels uniquement approuvés. Pas d'adresse personnelle, CV public, formulaire ou lien non vérifié. État introuvable : titre clair et lien Accueil, accès aux catalogues via navigation globale.
@@ -59,7 +58,7 @@ Les noms servent à la discussion ; les interfaces et chemins de fichiers seront
 | Parcours | Sections de synthèse et chronologie simple si pertinente, qualification/formation/expérience/projet distincts. |
 | Contact | Liens professionnels publics autorisés, pas de formulaire ni CV téléchargeable. |
 
-### Carte projet : composition recommandée
+### Carte projet : composition validée
 
 Si média disponible : aperçu 16:9 (prévoir ratio stable, poids maîtrisé) → nature et état libellés distinctement → titre H3 si H2 de section, ou niveau sémantique adapté → résumé (2–4 lignes indicatives, sans couper une information essentielle) → technologies utilisées/explicitement envisagées → lien explicite « Voir la fiche [titre] » (titre accessible, texte visible « Voir la fiche » si contexte clair). Sans média : même surface et contenu textuel, pas d'emplacement vide ni image factice en production. Pas de texte sur capture. Cartes alignées par rangée, lien en bas si espace suffisant, sans hauteur rigide ni troncature forcée. Toute information visible sans survol. Le projet phare reprend les mêmes champs, mais augmente l'espace réservé au média et à la description ; même lien, pas de seconde fiche.
 
@@ -73,7 +72,7 @@ Exemples génériques (pas d'attribution de statut à un projet réel) :
 | Outil | Terminé | Schéma ou capture autorisés (périmètre indiqué) |
 | Étude de conception | En pause | Documentation autorisée ; pas de code implémenté revendiqué |
 
-Nature et état sur carte, preuve détaillée sur fiche, éventuellement indication de média disponible si réellement utile et vérifiée. Présentation recommandée : nature étiquette neutre, état libellé + point/icône neutre ou couleur sémantique utilisée avec prudence ; un prototype n'est ni un échec ni une alerte. Si état non vérifié, ne pas inventer : vérifier avant publication ou limiter/différer le contenu avec décision. La couleur succès d'interface n'est pas preuve d'un état réel. Liens vers dépôts privés, démos indisponibles, médias non autorisés : absents, non remplacés par des boutons désactivés.
+Nature et état sur carte, preuve détaillée sur fiche, éventuellement indication de média disponible si réellement utile et vérifiée. Présentation validée : nature étiquette neutre, état libellé + point/icône neutre ou couleur sémantique utilisée avec prudence ; un prototype n'est ni un échec ni une alerte. Si état non vérifié, ne pas inventer : vérifier avant publication ou limiter/différer le contenu avec décision. La couleur succès d'interface n'est pas preuve d'un état réel. Liens vers dépôts privés, démos indisponibles, médias non autorisés : absents, non remplacés par des boutons désactivés.
 
 ## 5. États et mouvement
 
@@ -96,12 +95,14 @@ Transitions 120–180 ms, couleur, fond et contour ; pas de décalage structurel
 - Maquettes 02.5/02.6 : blocs neutres explicitement libellés « emplacement de média, non preuve » si nécessaire ; production, présentation textuelle si aucune preuve visuelle autorisée. Pas de visuels générés présentés comme une réalisation.
 - Les sources privées, le lore détaillé et le CV restent exclus ; preuves et liens à vérifier individuellement avant diffusion.
 
-## 7. Points de validation 02.4
+## 7. Validation des choix (2026-12-28)
+
+Le propriétaire a validé les cinq choix de la session 02.4 :
 
 1. Fondations : échelle 4/8, marges et largeur utile, arrondis modérés, surfaces et contours, cible 44 px.
-2. Catalogues : option A (2 cartes bureau, 2 tablette, 1 mobile) ou B (3/2/1), projet phare plus large dans la même famille.
-3. En-tête : sticky bureau uniquement, statique avec menu dépliable en mobile/tablette (recommandé), ou statique partout ; navigation globale et états accessibles.
-4. Composants : actions, cartes commune et phare, sections/fiches adaptées, distinction nature/état/preuve, parcours et contact.
-5. États, médias, mouvement et accessibilité : règles proposées, contrôles sur maquettes puis interface réelle.
+2. Catalogues : option A — grille éditoriale (2 cartes bureau, 2 tablette, 1 mobile), projet phare plus large dans la même famille.
+3. En-tête : sticky bureau uniquement, statique avec menu dépliable en mobile/tablette ; navigation globale et états accessibles.
+4. Composants et variantes : actions, cartes commune et phare, sections/fiches adaptées, distinction nature/état/preuve, parcours et contact.
+5. États interactifs, animations et médias : règles validées au niveau conception, contrôles sur maquettes puis interface réelle.
 
-Critères de sortie : choix approuvés ; cohérence avec F01–F07, C02–C06 et Q01–Q02 vérifiée par revue documentaire. Les maquettes desktop/mobile (02.5–02.6), vérifications à 360/768/1440, clavier, focus, zoom, licences/fichiers de polices et mesures réelles restent à faire. La grille est une proposition calculée, pas un test de rendu. Aucun build, composant React, Tailwind ni dépendance n'a été ajouté. Après validation, reprendre avec les maquettes desktop.
+Sortie de 02.4 : choix approuvés ; cohérence avec F01–F07, C02–C06 et Q01–Q02 vérifiée par revue documentaire. Les maquettes desktop/mobile (02.5–02.6), vérifications à 360/768/1440, clavier, focus, zoom, licences/fichiers de polices et mesures réelles restent à faire. La grille validée repose sur des largeurs calculées, pas un test de rendu. Aucun build, composant React, Tailwind ni dépendance n'a été ajouté. Prochaine étape : 02.5 — maquettes desktop. La version 0.1.1 est une référence de conception validée, non une charte finale ni une implémentation testée.
