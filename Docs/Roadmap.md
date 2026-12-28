@@ -1,15 +1,15 @@
 # Feuille de route — refonte du portfolio
 
-Version : 0.1.0  
-Statut : proposition de plan de travail à valider  
+Version : 0.1.1  
+Statut : feuille de route initiale validée ; détail des sessions à préciser progressivement  
 Date : 2026-12-28
 
 Les sessions décrivent des livrables et des points de validation, pas des échéances ni des estimations de temps.
 
 | Session | Objectif | Livrable / critère de passage | État |
 | --- | --- | --- | --- |
-| 00 — Initialisation | Auditer, fixer la vision et organiser les travaux | Audit, décisions, documentation, validation du cadre | Documentation préparée ; clôture à valider |
-| 01 — Conception fonctionnelle | Structurer les parcours, les contenus et la navigation | Arborescence et exigences v1 approuvées ; inventaire des contenus autorisés | À faire |
+| 00 — Initialisation | Auditer, fixer la vision et organiser les travaux | Audit, décisions, documentation, validation du cadre | Terminée — clôture validée par le propriétaire |
+| 01 — Conception fonctionnelle | Structurer les parcours, les contenus et la navigation | Arborescence et exigences v1 approuvées ; inventaire des contenus autorisés | Prochaine session |
 | 02 — Design | Définir l'identité et les composants visuels | Maquettes desktop/mobile, palette, typographie, monogramme, états et interactions validés | À faire |
 | 03 — Socle et implémentation | Initialiser React/Vite/Tailwind, configurer routage, composants et pages | Build local reproductible, pages principales et navigation opérationnelles | À faire |
 | 04 — Intégration des réalisations | Présenter les projets et les preuves techniques disponibles | Fiches et médias approuvés, statuts exacts, liens et contenus réels | À faire |
@@ -23,8 +23,8 @@ Les sessions décrivent des livrables et des points de validation, pas des éch�
 - 00.2 : audit statique réalisé.
 - 00.3 : audit bureau initial réalisé, limites documentées.
 - 00.4 : cinq orientations validées ; détails fonctionnels et visuels encore ouverts.
-- 00.5 : documentation structurante rédigée, soumise à validation.
-- 00.6 : valider le cadre documentaire et le point de reprise avant de passer à la conception fonctionnelle.
+- 00.5 : documentation structurante rédigée et cadre initial validé.
+- 00.6 : clôture approuvée par le propriétaire ; point de reprise consigné pour la session 01.
 
 ## Dépendances
 

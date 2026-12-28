@@ -1,7 +1,7 @@
 # AGENTS.md — Portfolio
 
-Version : 0.1.0  
-Statut : cadre de collaboration initial, proposé à validation du propriétaire  
+Version : 0.1.1  
+Statut : cadre de collaboration initial validé lors de la clôture de la session 00  
 Date : 2026-12-28
 
 ## 1. Mission et périmètre

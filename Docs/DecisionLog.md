@@ -16,6 +16,7 @@ Ce registre indexe les décisions actées et les sujets ouverts ; les documents 
 | Monogramme | Modernisation de BM | [Vision v0.1.1](Project-Vision.md) |
 | Langues | Français d'abord, anglais ultérieurement | [Vision v0.1.1](Project-Vision.md) |
 | Mémoire de projet | Documentation et points de reprise versionnés | [Checkpoint](DevelopmentCheckpoint.md) |
+| Cadre initial | Clôture de la session 00 validée par le propriétaire ; lancement de la conception fonctionnelle comme prochaine étape | [Feuille de route](Roadmap.md) et [Checkpoint](DevelopmentCheckpoint.md) |
 
 ## Décisions à instruire et valider
 
@@ -25,6 +26,6 @@ Ce registre indexe les décisions actées et les sujets ouverts ; les documents 
 - Palette, typographie, monogramme définitif, maquettes et interactions.
 - Liste des médias, sources et documents autorisés à paraître.
 - Stratégie GitHub Actions et plan de migration/retour arrière.
-- Validation du cahier des charges, de la feuille de route et des règles de collaboration initiales.
+- Validation détaillée du cahier des charges et de ses critères d'acceptation en session 01 ; le cadre documentaire initial est accepté.
 
 Ajouter un ADR pour toute décision technique structurante, en distinguant proposition, décision et validation effective.

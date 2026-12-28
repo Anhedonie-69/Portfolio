@@ -10,8 +10,8 @@ Commit de référence initial : d1a4297179c4a787b91a51acc4a28c82dc881d28
 - 00.3 — audit fonctionnel et visuel initial : parcours bureau vérifié ; contrôles mobile, accessibilité, performances et liens externes à planifier.
 - Choix technique validé : React + Vite + Tailwind CSS ; conservation de GitHub Pages.
 - 00.4 — vision : cinq orientations validées par le propriétaire, document v0.1.1. Les exigences détaillées et maquettes restent à valider.
-- 00.5 — règles et documentation structurante : première version rédigée ; validation du cadre attendue.
-- 00.6 — clôture de la session : prochaine étape, après relecture du cadre documentaire.
+- 00.5 — règles et documentation structurante : cadre initial rédigé et validé par le propriétaire.
+- 00.6 — clôture : validée par le propriétaire. La session 00 est close.
 
 ## Documents
 - [Audit initial](Portfolio-Audit.md)
@@ -23,7 +23,9 @@ Commit de référence initial : d1a4297179c4a787b91a51acc4a28c82dc881d28
 - [Registre des décisions](DecisionLog.md)
 
 ## Reprise
-Session 00.6 : relire et valider le cadre documentaire initial, puis clôturer la session 00. Démarrer ensuite la session 01 (conception fonctionnelle), notamment les parcours, l'arborescence et l'inventaire des contenus autorisés. Les maquettes, le routage, la structure technique et le déploiement restent à définir et valider avant initialisation React/Vite.
+**Session 01 — conception fonctionnelle, première étape : définir les parcours utilisateurs et l'arborescence des pages.** Ensuite, établir l'inventaire des contenus autorisés, préciser le modèle des fiches projets et valider les exigences détaillées. Les maquettes, le routage, la structure technique et le déploiement restent à définir et valider avant initialisation React/Vite.
+
+La clôture concerne la préproduction documentaire initiale. Les contrôles mobile, accessibilité, performances et liens externes n'ont pas encore été exécutés ; ils restent planifiés. Aucun build React n'a été lancé.
 
 Le dépôt est public : ne pas y consigner de données personnelles supplémentaires, d'éléments privés de projets ni de détails confidentiels. Documenter les décisions techniques et les statuts de validation. Toute publication vers main ou modification du déploiement nécessite une validation explicite du propriétaire.
 

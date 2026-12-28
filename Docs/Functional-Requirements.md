@@ -1,7 +1,7 @@
 # Cahier des charges fonctionnel — Portfolio
 
-Version : 0.1.0  
-Statut : proposition à valider en session de conception fonctionnelle  
+Version : 0.1.1  
+Statut : base documentaire acceptée à la clôture de la session 00 ; exigences détaillées et critères à valider en session 01  
 Date : 2026-12-28
 
 ## 1. Principes
