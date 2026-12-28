@@ -1,7 +1,7 @@
 # Session 02 — Design et identité visuelle
 
-Version : 0.1.2  
-Statut : direction artistique validée (02.1) ; direction du monogramme validée, dessin vectoriel soumis à validation (02.2)  
+Version : 0.1.3  
+Statut : direction artistique validée (02.1) ; déclinaisons et favicon validés, espacement corrigé soumis à validation (02.2)  
 Date : 2026-12-28  
 Référence de départ : 624a9b324eb6302d21d988e6aa84dc84ff14e22f
 
@@ -18,7 +18,7 @@ Ne pas modifier le site, créer le socle React, publier des médias privés ou c
 | Étape | Sujet | Livrable / critère de sortie | État |
 | --- | --- | --- | --- |
 | 02.1 | Direction artistique | Ambiance, langage visuel, hiérarchie et règles de référence approuvés | Terminée — validée par le propriétaire |
-| 02.2 | Monogramme BM | Variantes originales, lisibilité à petite taille et choix de direction | En cours — direction validée, dessin à approuver |
+| 02.2 | Monogramme BM | Variantes originales, lisibilité à petite taille et choix de direction | En cours — déclinaisons et favicon validés, espacement à approuver |
 | 02.3 | Palette et typographies | Couleurs sémantiques, familles, hiérarchie, contrastes et licences vérifiés | À faire |
 | 02.4 | Design system | Espacements, grilles, composants, états focus/hover/actif, médias et interactions | À faire |
 | 02.5 | Maquettes desktop | Accueil, catalogues, fiche fédératrice, fiche individuelle, parcours et contact ; état introuvable | À faire |
@@ -92,9 +92,11 @@ Les variantes sont des pistes à sélectionner puis affiner, non des logos défi
 
 Le propriétaire a choisi la variante C — Emblème ouvert, monochrome clair avec accent cyan facultatif, et l'ensemble des déclinaisons. Les chevrons sont remplacés par deux angles ouverts. Cette décision porte sur la direction, non sur un dessin final déjà validé.
 
-### Proposition vectorielle C — v0.1
+### Proposition vectorielle C — v0.2
 
-Dessin original construit avec des tracés géométriques déterministes, sans dépendance de police pour les initiales. Le B comporte deux contreformes et des angles coupés ; le M conserve ses deux diagonales. Le cadre ouvert est formé de deux angles opposés. Les marques principales ont un plan de construction carré de 128 unités et huit unités de marge interne ; prévoir un espace libre supplémentaire autour du signe lors de sa mise en page. Les couleurs (#F2F4F7, #62D9E8, #111720) sont **provisoires** et pourront être répercutées à l'identique après validation de la palette en 02.3.
+Dessin original construit avec des tracés géométriques déterministes, sans dépendance de police pour les initiales. Le B comporte deux contreformes et des angles coupés ; le M conserve ses deux diagonales. Le cadre ouvert est formé de deux angles opposés. Les marques principales ont un plan de construction carré de 128 unités et au moins huit unités de marge interne ; prévoir un espace libre supplémentaire autour du signe lors de sa mise en page. Les couleurs (#F2F4F7, #62D9E8, #111720) sont **provisoires** et pourront être répercutées à l'identique après validation de la palette en 02.3.
+
+Le propriétaire a validé les déclinaisons et le favicon compact de la v0.1, et demandé de rapprocher les angles opposés des lettres verticalement, conformément à la capture de référence. La v0.2 conserve exactement les tracés BM, les positions horizontales et l'épaisseur des angles. Chaque angle est déplacé de 13 unités vers le centre vertical : le dégagement entre l'intérieur des barres horizontales et les lettres passe de 25 à 12 unités de chaque côté ; la hauteur du signe passe de 112 à 86 unités pour une largeur inchangée de 112 unités. La grille d'export reste carrée. La géométrie corrigée est une proposition à approuver ; les deux sources favicon sont inchangées.
 
 [Planche des déclinaisons](Design/Monogram/bm-preview.svg)
 
@@ -112,16 +114,17 @@ Le favicon utilise des proportions optiquement adaptées : lettres plus grandes 
 ### Contrôles effectués sur les brouillons
 
 - Tous les SVG ont été analysés comme XML ; planche et favicon ont été rendus avec Inkscape. Le favicon accentué a été exporté aux dimensions 16, 24, 32 et 48 px ; la version monochrome à 16 px. Les dimensions ont été vérifiées. La planche a été relue visuellement.
-- Observation : lettres distinctes dans les grandes tailles et silhouette compacte ; à 16 px, les contreformes et l'encadrement sont nécessairement très réduits. Une validation visuelle du propriétaire reste nécessaire, notamment à cette taille.
+- Observation : lettres distinctes dans les grandes tailles et silhouette compacte ; à 16 px, les contreformes et l'encadrement sont nécessairement très réduits. Le propriétaire a depuis validé le favicon compact et les déclinaisons. La correction verticale du signe principal ne touche pas aux favicon.
 - Contrastes calculés à partir des couleurs provisoires : clair sur bleu nuit 16,33:1 ; cyan sur bleu nuit 10,80:1 ; clair sur surface #1A2532 14,07:1 ; cyan sur cette surface 9,31:1. Ces rapports concernent les couleurs seules, pas une validation complète d'accessibilité du site futur.
+- Révision v0.2 : les sept SVG ont été analysés comme XML, la planche corrigée a été rendue à 960 px et relue visuellement. Les deux sources favicon sont conservées sans modification.
 - Aucun test de rendu dans le site, sur appareil réel, de recherche d'antériorité de marque ou de validation de la typographie définitive n'a été exécuté.
 
 Les SVG sont stockés comme **propositions de design** dans `Docs/Design/Monogram/`, non intégrés au site ni utilisés comme favicon actuel. Aucun code du site n'est modifié. La planche rasterisée de contrôle reste un aperçu de travail ; la planche SVG et les sources sont les références versionnées.
 
 ### Validation attendue
 
-Confirmer le dessin géométrique v0.1, le traitement principal monochrome clair, les variantes proposées et l'adaptation compacte du favicon ; demander des retouches si nécessaire. Après approbation, consigner le choix du dessin, clôturer 02.2 et passer à 02.3. Les couleurs exactes et la police du bloc avec nom resteront à confirmer en 02.3.
+Confirmer uniquement l'espacement vertical corrigé du signe principal en v0.2 ; les déclinaisons et le favicon compact sont déjà validés. Demander une retouche si nécessaire. Après approbation, consigner le choix du dessin, clôturer 02.2 et passer à 02.3. Les couleurs exactes et la police du bloc avec nom resteront à confirmer en 02.3.
 
 ## 5. Reprise
 
-02.1 validée. Direction C du monogramme choisie ; dessin vectoriel et déclinaisons v0.1 préparés et contrôlés localement, approbation visuelle du propriétaire attendue. Ne pas clôturer 02.2 ni intégrer les éléments dans le site avant accord. Les tests de la future interface et la palette restent à définir.
+02.1 validée. Direction C du monogramme choisie ; déclinaisons et favicon compact validés. Corrections d'espacement du signe principal en v0.2 à approuver. Ne pas clôturer 02.2 ni intégrer les éléments dans le site avant accord. Les tests de la future interface et la palette restent à définir.

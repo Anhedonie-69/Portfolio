@@ -39,12 +39,14 @@ Ce registre indexe les décisions actées et les sujets ouverts ; les documents 
 | Animation et visuels (02.1) | Animations légères et discrètes ; captures authentiques et schémas | [Session 02](Session-02-Visual-Design.md) |
 | Direction du monogramme (02.2) | Variante C — Emblème ouvert ; monochrome clair avec accent cyan facultatif ; ensemble des déclinaisons | [Session 02](Session-02-Visual-Design.md) |
 
+| Déclinaisons et favicon (02.2) | Déclinaisons et favicon compact validés ; demande de réduction de l'espacement vertical des angles du signe principal, géométrie corrigée à approuver | [Session 02](Session-02-Visual-Design.md) |
+
 ## Décisions à instruire et valider
 
 - Médias et contenu précis des réalisations à vérifier et autoriser ; critères d'acceptation validés mais résultats de tests encore à établir.
 - Choix technique du routage compatible avec la publication statique.
 - Configuration des dépendances, version de Node, structure React et stratégie de tests.
-- Dessin vectoriel v0.1 du monogramme C et déclinaisons à approuver ; palette, typographie, maquettes et états d'interaction.
+- Espacement vertical du monogramme C v0.2 à approuver ; palette, typographie, maquettes et états d'interaction.
 - Liste des médias, sources et documents autorisés à paraître.
 - Stratégie GitHub Actions et plan de migration/retour arrière.
 
