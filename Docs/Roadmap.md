@@ -1,6 +1,6 @@
 # Feuille de route — refonte du portfolio
 
-Version : 0.1.18  
+Version : 0.1.19  
 Statut : feuille de route initiale validée ; détail des sessions à préciser progressivement  
 Date : 2026-12-28
 
@@ -10,7 +10,7 @@ Les sessions décrivent des livrables et des points de validation, pas des éch�
 | --- | --- | --- | --- |
 | 00 — Initialisation | Auditer, fixer la vision et organiser les travaux | Audit, décisions, documentation, validation du cadre | Terminée — clôture validée par le propriétaire |
 | 01 — Conception fonctionnelle | Structurer les parcours, les contenus et la navigation | Arborescence et exigences v1 approuvées ; sélection des contenus et suivi des autorisations | Terminée — clôture validée par le propriétaire |
-| 02 — Design | Définir l'identité et les composants visuels | Maquettes desktop/mobile, palette, typographie, monogramme, états et interactions validés | En cours — prochaine étape 02.5 |
+| 02 — Design | Définir l'identité et les composants visuels | Maquettes desktop/mobile, palette, typographie, monogramme, états et interactions validés | En cours — 02.5 |
 | 03 — Socle et implémentation | Initialiser React/Vite/Tailwind, configurer routage, composants et pages | Build local reproductible, pages principales et navigation opérationnelles | À faire |
 | 04 — Intégration des réalisations | Présenter les projets et les preuves techniques disponibles | Fiches et médias approuvés, statuts exacts, liens et contenus réels | À faire |
 | 05 — Validation | Tester le site, ses parcours et le build de production | Rapport des tests, anomalies, contrôles responsive/accessibilité/performance et liens | À faire |
@@ -32,7 +32,7 @@ Voir [le plan détaillé de conception fonctionnelle](Session-01-Functional-Desi
 
 ## Session 02 — design
 
-Voir [le plan détaillé de la session et les pistes de direction artistique](Session-02-Visual-Design.md). L'étape 02.1 est terminée : direction Studio logiciel, thème sombre et principes visuels validés. L'étape 02.2 est terminée : direction C — Emblème ouvert, monochrome clair avec accent cyan facultatif, déclinaisons, favicon compact, géométrie et espacement corrigé de la [planche vectorielle v0.2](Design/Monogram/bm-preview.svg) validés ; clôture approuvée par le propriétaire. 02.3 terminée au niveau conception : palette B cyan et ambre, Space Grotesk + Inter, hiérarchie et hébergement local validés ; contrastes calculés, intégration et vérifications des fichiers de polices à réaliser. 02.4 terminée au niveau conception : [design system v0.1.1](Design/Design-System.md) validé (fondations, grille éditoriale A, navigation sticky bureau/statique mobile, composants et variantes, états et médias). Prochaine étape : 02.5 — maquettes desktop ; maquettes mobile en 02.6. Tests de rendu et d'intégration à venir.
+Voir [le plan détaillé de la session et les pistes de direction artistique](Session-02-Visual-Design.md). L'étape 02.1 est terminée : direction Studio logiciel, thème sombre et principes visuels validés. L'étape 02.2 est terminée : direction C — Emblème ouvert, monochrome clair avec accent cyan facultatif, déclinaisons, favicon compact, géométrie et espacement corrigé de la [planche vectorielle v0.2](Design/Monogram/bm-preview.svg) validés ; clôture approuvée par le propriétaire. 02.3 terminée au niveau conception : palette B cyan et ambre, Space Grotesk + Inter, hiérarchie et hébergement local validés ; contrastes calculés, intégration et vérifications des fichiers de polices à réaliser. 02.4 terminée au niveau conception : [design system v0.1.1](Design/Design-System.md) validé (fondations, grille éditoriale A, navigation sticky bureau/statique mobile, composants et variantes, états et médias). 02.5 ouverte : [accueil desktop v0.1 proposé](Design/Mockups/Desktop/README.md), planche rendue et relue, validation attendue avant les autres maquettes ; maquettes mobile en 02.6. Tests de rendu et d'intégration à venir.
 
 ## Dépendances
 

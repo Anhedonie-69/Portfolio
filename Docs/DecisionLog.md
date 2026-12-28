@@ -52,7 +52,7 @@ Ce registre indexe les décisions actées et les sujets ouverts ; les documents 
 - Médias et contenu précis des réalisations à vérifier et autoriser ; critères d'acceptation validés mais résultats de tests encore à établir.
 - Choix technique du routage compatible avec la publication statique.
 - Configuration des dépendances, version de Node, structure React et stratégie de tests.
-- Maquettes desktop/mobile à définir et valider selon le design system v0.1.1 ; fichiers de polices exacts, licences associées et rendu final à contrôler.
+- Accueil desktop v0.1 proposé à valider (composition, priorité, sélection et profil/contact) ; autres maquettes desktop/mobile à définir et valider selon le design system v0.1.1 ; fichiers de polices exacts, licences associées et rendu final à contrôler.
 - Liste des médias, sources et documents autorisés à paraître.
 - Stratégie GitHub Actions et plan de migration/retour arrière.
 
