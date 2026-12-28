@@ -40,13 +40,16 @@ Ce registre indexe les décisions actées et les sujets ouverts ; les documents 
 | Direction du monogramme (02.2) | Variante C — Emblème ouvert ; monochrome clair avec accent cyan facultatif ; ensemble des déclinaisons | [Session 02](Session-02-Visual-Design.md) |
 | Déclinaisons et favicon (02.2) | Déclinaisons et favicon compact validés | [Session 02](Session-02-Visual-Design.md) |
 | Géométrie et clôture (02.2) | Monogramme C v0.2 validé, espacement corrigé (25 à 12 unités), clôture explicitement approuvée ; prochaine étape 02.3 | [Session 02](Session-02-Visual-Design.md) et [Checkpoint](DevelopmentCheckpoint.md) |
+| Palette (02.3) | Option B — cyan principal et ambre éditorial ponctuel ; jetons et rôles validés | [Session 02](Session-02-Visual-Design.md) |
+| Typographies et hiérarchie (02.3) | Space Grotesk pour les titres et signature, Inter pour les textes et interfaces ; échelle proposée validée | [Session 02](Session-02-Visual-Design.md) |
+| Gestion des polices (02.3) | Hébergement local, notices de licence ; fichiers exacts et rendu à vérifier lors de l'intégration | [Session 02](Session-02-Visual-Design.md) |
 
 ## Décisions à instruire et valider
 
 - Médias et contenu précis des réalisations à vérifier et autoriser ; critères d'acceptation validés mais résultats de tests encore à établir.
 - Choix technique du routage compatible avec la publication statique.
 - Configuration des dépendances, version de Node, structure React et stratégie de tests.
-- Palette Studio logiciel v0.1 (ambre éditorial facultatif), option typographique, échelle et hébergement des polices proposés en 02.3 à approuver ; maquettes et états d'interaction restent à définir.
+- Design system, maquettes et états d'interaction à définir ; fichiers de polices exacts, licences associées et rendu final à contrôler.
 - Liste des médias, sources et documents autorisés à paraître.
 - Stratégie GitHub Actions et plan de migration/retour arrière.
 

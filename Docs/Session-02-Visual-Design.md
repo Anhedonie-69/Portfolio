@@ -1,7 +1,7 @@
 # Session 02 — Design et identité visuelle
 
-Version : 0.1.5  
-Statut : direction artistique validée (02.1) ; monogramme v0.2, déclinaisons, favicon compact et clôture de l'étape validés (02.2) ; palette et typographies proposées (02.3)  
+Version : 0.1.6  
+Statut : direction artistique validée (02.1) ; monogramme v0.2, déclinaisons, favicon compact et clôture de l'étape validés (02.2) ; palette, typographies, hiérarchie et hébergement local validés (02.3)  
 Date : 2026-12-28  
 Référence de départ : 624a9b324eb6302d21d988e6aa84dc84ff14e22f
 
@@ -19,7 +19,7 @@ Ne pas modifier le site, créer le socle React, publier des médias privés ou c
 | --- | --- | --- | --- |
 | 02.1 | Direction artistique | Ambiance, langage visuel, hiérarchie et règles de référence approuvés | Terminée — validée par le propriétaire |
 | 02.2 | Monogramme BM | Variantes originales, lisibilité à petite taille et choix de direction | Terminée — v0.2 et clôture validées par le propriétaire |
-| 02.3 | Palette et typographies | Couleurs sémantiques, familles, hiérarchie, contrastes et licences vérifiés | En cours — proposition à valider |
+| 02.3 | Palette et typographies | Couleurs sémantiques, familles, hiérarchie, contrastes et licences vérifiés | Terminée — choix de conception validés par le propriétaire ; intégration à faire |
 | 02.4 | Design system | Espacements, grilles, composants, états focus/hover/actif, médias et interactions | À faire |
 | 02.5 | Maquettes desktop | Accueil, catalogues, fiche fédératrice, fiche individuelle, parcours et contact ; état introuvable | À faire |
 | 02.6 | Maquettes mobile | Adaptations des pages et de la navigation ; vérification aux largeurs cibles | À faire |
@@ -57,7 +57,7 @@ Trois interprétations de l'hybride déjà validé. Les codes couleurs sont des 
 - Médias réellement disponibles intégrables sans dépendre d'un arrière-plan spectaculaire.
 - Faisabilité avec le socle validé et sans animations coûteuses ou dépendances superflues (Q03).
 
-Le propriétaire a validé : option C — Studio logiciel ; thème sombre uniquement ; équilibre créatif et professionnel ; animations légères et discrètes ; captures authentiques et schémas. La géométrie du monogramme est validée en 02.2 ; la palette exacte et les typographies sont à valider en 02.3.
+Le propriétaire a validé : option C — Studio logiciel ; thème sombre uniquement ; équilibre créatif et professionnel ; animations légères et discrètes ; captures authentiques et schémas. La géométrie du monogramme est validée en 02.2 ; la palette exacte et les typographies ont été validées en 02.3.
 
 ## 4. Étape 02.2 — Modernisation du monogramme BM
 
@@ -94,7 +94,7 @@ Le propriétaire a choisi la variante C — Emblème ouvert, monochrome clair av
 
 ### Construction vectorielle C — v0.2 validée
 
-Dessin original construit avec des tracés géométriques déterministes, sans dépendance de police pour les initiales. Le B comporte deux contreformes et des angles coupés ; le M conserve ses deux diagonales. Le cadre ouvert est formé de deux angles opposés. Les marques principales ont un plan de construction carré de 128 unités et au moins huit unités de marge interne ; prévoir un espace libre supplémentaire autour du signe lors de sa mise en page. Les couleurs (#F2F4F7, #62D9E8, #111720) sont **provisoires** et pourront être répercutées à l'identique après validation de la palette en 02.3.
+Dessin original construit avec des tracés géométriques déterministes, sans dépendance de police pour les initiales. Le B comporte deux contreformes et des angles coupés ; le M conserve ses deux diagonales. Le cadre ouvert est formé de deux angles opposés. Les marques principales ont un plan de construction carré de 128 unités et au moins huit unités de marge interne ; prévoir un espace libre supplémentaire autour du signe lors de sa mise en page. Les couleurs (#F2F4F7, #62D9E8, #111720) ont été conservées et validées en 02.3 ; les tracés et couleurs des signes n'ont donc pas à être modifiés.
 
 Le propriétaire a validé les déclinaisons et le favicon compact de la v0.1, et demandé de rapprocher les angles opposés des lettres verticalement, conformément à la capture de référence. La v0.2 conserve exactement les tracés BM, les positions horizontales et l'épaisseur des angles. Chaque angle est déplacé de 13 unités vers le centre vertical : le dégagement entre l'intérieur des barres horizontales et les lettres passe de 25 à 12 unités de chaque côté ; la hauteur du signe passe de 112 à 86 unités pour une largeur inchangée de 112 unités. La grille d'export reste carrée. Le propriétaire a explicitement validé cet espacement corrigé en v0.2 et la clôture de l'étape 02.2 le 2026-12-28 ; les deux sources favicon sont inchangées.
 
@@ -107,9 +107,9 @@ Le propriétaire a validé les déclinaisons et le favicon compact de la v0.1, e
 | [bm-open-dark.svg](Design/Monogram/bm-open-dark.svg) | Monochrome foncé pour supports clairs externes |
 | [bm-favicon.svg](Design/Monogram/bm-favicon.svg) | Favicon optimisé, grille 32 unités et fond sombre autonome |
 | [bm-favicon-mono.svg](Design/Monogram/bm-favicon-mono.svg) | Favicon alternatif sans cyan |
-| [bm-lockup.svg](Design/Monogram/bm-lockup.svg) | Essai de signature avec nom, texte éditable et police sans-serif provisoire |
+| [bm-lockup.svg](Design/Monogram/bm-lockup.svg) | Signature avec nom, texte éditable, Space Grotesk avec repli sans-serif (rendu final à vérifier) |
 
-Le favicon utilise des proportions optiquement adaptées : lettres plus grandes relativement au cadre et angles raccourcis. Le bloc avec nom reprend uniquement le nom déjà affiché dans le portfolio public, sans information supplémentaire. Le choix de la police de la signature reste en attente de 02.3.
+Le favicon utilise des proportions optiquement adaptées : lettres plus grandes relativement au cadre et angles raccourcis. Le bloc avec nom reprend uniquement le nom déjà affiché dans le portfolio public, sans information supplémentaire. La famille Space Grotesk a été validée en 02.3 pour la signature ; le rendu effectif et l'ajustement du bloc avec nom restent à contrôler après installation de la police.
 
 ### Contrôles effectués sur les brouillons
 
@@ -119,17 +119,17 @@ Le favicon utilise des proportions optiquement adaptées : lettres plus grandes 
 - Révision v0.2 : les sept SVG ont été analysés comme XML, la planche corrigée a été rendue à 960 px et relue visuellement. Les deux sources favicon sont conservées sans modification.
 - Aucun test de rendu dans le site, sur appareil réel, de recherche d'antériorité de marque ou de validation de la typographie définitive n'a été exécuté.
 
-Les SVG sont stockés comme **références de design à géométrie validée**, avec couleurs et typographie provisoires dans `Docs/Design/Monogram/`, non intégrés au site ni utilisés comme favicon actuel. Aucun code du site n'est modifié. La planche rasterisée de contrôle reste un aperçu de travail ; la planche SVG et les sources sont les références versionnées.
+Les SVG sont stockés comme **références de design à géométrie validée**, avec couleurs validées et famille de signature choisie (rendu effectif à vérifier) dans `Docs/Design/Monogram/`, non intégrés au site ni utilisés comme favicon actuel. Aucun code du site n'est modifié. La planche rasterisée de contrôle reste un aperçu de travail ; la planche SVG et les sources sont les références versionnées.
 
 ### Validation et clôture de 02.2
 
-Le propriétaire valide la géométrie du monogramme C v0.2, y compris son espacement vertical corrigé, ainsi que la clôture de 02.2. Les déclinaisons et le favicon compact ont déjà été approuvés. Les sources SVG demeurent inchangées lors de cette clôture ; la planche conserve son libellé de proposition d'origine. Les couleurs exactes et la police du bloc avec nom restent à confirmer en 02.3. L'intégration et les tests en situation restent à réaliser.
+Le propriétaire valide la géométrie du monogramme C v0.2, y compris son espacement vertical corrigé, ainsi que la clôture de 02.2. Les déclinaisons et le favicon compact ont déjà été approuvés. Les sources SVG demeurent inchangées lors de cette clôture ; la planche conserve son libellé de proposition d'origine. Les couleurs exactes et la famille du bloc avec nom ont depuis été confirmées en 02.3. L'intégration et les tests en situation restent à réaliser.
 
-## 5. Étape 02.3 — Palette et typographies (proposition v0.1)
+## 5. Étape 02.3 — Palette et typographies (choix v0.1 validés)
 
 ### Palette — continuité Studio logiciel
 
-Conserver le socle de la direction C et les trois couleurs déjà utilisées dans les SVG du monogramme. Une seule identité pour les projets jeu vidéo et web ; la différence vient de leur hiérarchie et de leurs médias. Les couleurs ci-dessous sont des jetons de conception proposés, non encore intégrés à Tailwind.
+Conserver le socle de la direction C et les trois couleurs déjà utilisées dans les SVG du monogramme. Une seule identité pour les projets jeu vidéo et web ; la différence vient de leur hiérarchie et de leurs médias. Les couleurs ci-dessous sont des jetons de conception validés, non encore intégrés à Tailwind.
 
 | Jeton | Couleur | Rôle |
 | --- | --- | --- |
@@ -150,7 +150,7 @@ Conserver le socle de la direction C et les trois couleurs déjà utilisées dan
 
 Actions pleines cyan : texte #111720, non blanc ; liens cyan sur surface sombre, soulignement dans les paragraphes. Focus visible cyan sur les surfaces sombres ; sur un contrôle cyan, prévoir un contour sombre séparé du fond sombre par un anneau cyan (à valider en 02.4). Ne pas utiliser la couleur seule pour indiquer un état, une preuve ou la nature d'un projet ; associer libellés, forme et/ou icône. Ne pas traiter un prototype comme un avertissement par défaut. Les contours subtils et différences entre surfaces ne suffisent pas à identifier un contrôle. Les jetons d'état désignent des retours d'interface ; leur usage dans les fiches sera défini en 02.4. L'ambre éditorial est distinct de l'avertissement par son contexte et son libellé, non par la couleur seule.
 
-Deux traitements possibles : palette complète avec ambre éditorial ponctuel (recommandé), ou palette resserrée sans ambre éditorial (cyan seul comme accent de marque ; couleurs d'état conservées). Le cyan n'est pas destiné à colorer toutes les zones de l'interface.
+Traitement retenu par le propriétaire : option B — palette complète avec cyan principal et ambre éditorial ponctuel. La variante sans ambre n'est pas retenue. Le cyan n'est pas destiné à colorer toutes les zones de l'interface.
 
 ### Contrastes calculés
 
@@ -178,15 +178,15 @@ Références : [W3C — contraste minimum (1.4.3)](https://www.w3.org/WAI/WCAG22
 
 | Option | Titres et signature | Lecture, navigation, interface | Intention |
 | --- | --- | --- | --- |
-| A — Studio logiciel (recommandée) | Space Grotesk, 600–700 | Inter, 400–600 | Géométrie technique des titres en écho au BM, lecture neutre des études de cas |
+| A — Studio logiciel (retenue) | Space Grotesk, 600–700 | Inter, 400–600 | Géométrie technique des titres en écho au BM, lecture neutre des études de cas |
 | B — Atelier technique | IBM Plex Sans, 600–700 | IBM Plex Sans, 400–600 | Une famille cohérente au caractère technique et humaniste |
 | C — Sobriété fonctionnelle | Inter, 600–700 | Inter, 400–600 | Neutralité maximale, un seul système de police |
 
-Code et identifiants techniques : pile monospace système (ui-monospace, SFMono-Regular, Consolas, monospace), réservée au code, pas aux métadonnées systématiquement. Le choix de la famille de titres s'appliquerait au libellé du nom de la signature BM, sans retoucher les tracés du monogramme ni le favicon.
+Code et identifiants techniques : pile monospace système (ui-monospace, SFMono-Regular, Consolas, monospace), réservée au code, pas aux métadonnées systématiquement. La famille de titres Space Grotesk s'applique au libellé du nom de la signature BM, sans retoucher les tracés du monogramme ni le favicon.
 
-Les sources des trois familles indiquent une licence SIL Open Font License 1.1 ; les familles candidates couvrent le latin étendu ou proposent une couverture multilingue. Liens vers les sources et spécimens officiels : [Space Grotesk](https://github.com/floriankarsten/space-grotesk/blob/master/README.md), [Inter](https://rsms.me/inter/), [IBM Plex](https://www.ibm.com/design/language/typography/typeface/) et [licence IBM Plex Sans](https://github.com/IBM/plex/blob/master/packages/plex-sans/LICENSE.txt). Avant intégration, choisir les versions exactes, vérifier les fichiers de licence et les glyphes français/anglais (é, è, ê, ç, œ, É, Œ, guillemets, apostrophe), conserver les notices, privilégier les WOFF2 locaux et les graisses nécessaires, avec polices de repli système et font-display: swap. Aucun fichier de police n'a été installé ou rendu à ce stade ; les spécimens des éditeurs servent à comparer les dessins. L'impact réseau, les changements de mise en page et le rendu effectif seront à mesurer.
+Les sources des trois familles indiquent une licence SIL Open Font License 1.1 ; les familles candidates couvrent le latin étendu ou proposent une couverture multilingue. Liens vers les sources et spécimens officiels : [Space Grotesk](https://github.com/floriankarsten/space-grotesk/blob/master/README.md), [Inter](https://rsms.me/inter/), [IBM Plex](https://www.ibm.com/design/language/typography/typeface/) et [licence IBM Plex Sans](https://github.com/IBM/plex/blob/master/packages/plex-sans/LICENSE.txt). Avant intégration, choisir les versions exactes, vérifier les fichiers de licence et les glyphes français/anglais (é, è, ê, ç, œ, É, Œ, guillemets, apostrophe), conserver les notices, privilégier les WOFF2 locaux et les graisses nécessaires, avec polices de repli système et font-display: swap. Aucun fichier de police n'a été installé dans le projet à ce stade ; les spécimens des éditeurs servent à comparer les dessins. L'impact réseau, les changements de mise en page et le rendu effectif seront à mesurer.
 
-### Hiérarchie de texte proposée
+### Hiérarchie de texte validée
 
 Taille en px à racine 16 px (équivalents rem à utiliser en implémentation) ; adaptation fluide ou paliers à fixer en 02.4 et maquettes. Les titres gardent un ordre sémantique H1/H2/H3 indépendant du style.
 
@@ -202,15 +202,15 @@ Taille en px à racine 16 px (équivalents rem à utiliser en implémentation) ;
 
 Limiter les longues lignes à environ 65–75 caractères, ne pas forcer les majuscules ni justifier les paragraphes. Taille et poids ne remplacent pas les états visibles et la structure. Les visuels authentiques restent prioritaires ; aucun exemple de capture de gameplay n'est inventé.
 
-### Validation attendue
+### Validation des choix (2026-12-28)
 
-1. Palette Studio logiciel (couleurs et rôles) ; traitement complet avec accent ambre ponctuel ou resserré sans accent ambre éditorial.
-2. Typographies A, B ou C ; police monospace système pour les extraits techniques ; famille de titres pour la signature.
-3. Échelle typographique proposée, à ajuster aux maquettes.
-4. Stratégie d'hébergement local des polices sélectionnées, notices incluses et vérifications à l'intégration.
+1. Palette Studio logiciel : option B — cyan principal et ambre éditorial ponctuel, jetons et rôles validés.
+2. Typographies : Space Grotesk pour les titres et la signature, Inter pour la lecture et les interfaces ; pile monospace système pour le code.
+3. Hiérarchie typographique validée, à éprouver dans les maquettes.
+4. Hébergement local des polices validé, notices de licence incluses, fichiers exacts et contrôles à l'intégration.
 
-Ces choix ne sont pas encore validés. La validation de 02.3 déclenchera la mise à jour des références de couleur et de la signature si nécessaire, sans changer le dessin BM ou la géométrie favicon. 02.4 traitera le design system, les grilles, composants et états. Aucun code applicatif ni configuration de déploiement n'est modifié.
+Les quatre choix de conception sont validés par le propriétaire ; 02.3 est terminée au niveau conception. Les couleurs du monogramme sont déjà celles de la palette validée. Les sources SVG de la signature et de la planche indiquent désormais Space Grotesk avec repli sans-serif pour le nom ; aucun fichier de police n'est embarqué et aucun changement des tracés ou du favicon n'est effectué. Les deux SVG modifiés ont été contrôlés comme XML, rendus avec Inkscape et relus visuellement avec une version de Space Grotesk présente dans l'environnement de travail. La correspondance exacte de graisse et le rendu final avec les fichiers WOFF2 sélectionnés restent à vérifier après installation dans le projet. La planche indique désormais le statut validé de la géométrie. 02.4 traitera le design system, les grilles, composants et états. Aucun code applicatif ni configuration de déploiement n'est modifié.
 
 ## 6. Reprise
 
-02.1 et 02.2 terminées et validées par le propriétaire. 02.3 en cours : proposition v0.1 documentée, contrastes calculés et licences des familles candidates consultées. Valider les quatre choix avant de clôturer 02.3. Les sources SVG et le site restent inchangés. La géométrie du monogramme C v0.2 et les déclinaisons sont acquises ; les couleurs et la typographie demeurent provisoires. Ne pas intégrer les éléments dans le site avant les validations de design et d'implémentation prévues.
+02.1, 02.2 et 02.3 terminées au niveau conception. Reprendre en 02.4 — design system : espacements, grilles, composants, états focus/hover/actif, médias et interactions. Les choix chromatiques et typographiques validés constituent le socle. Le monogramme C v0.2 et ses déclinaisons restent acquis ; la signature indique la famille retenue mais son rendu avec la police réelle reste à vérifier. Le site reste inchangé. Ne pas intégrer les éléments dans le site avant les validations de design et d'implémentation prévues.
