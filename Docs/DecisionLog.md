@@ -20,10 +20,12 @@ Ce registre indexe les décisions actées et les sujets ouverts ; les documents 
 | Parcours utilisateurs (01.1) | U01–U05 validés | [Session 01](Session-01-Functional-Design.md) |
 | Navigation (01.1) | Option A : accès distincts aux deux domaines, données et composants communs | [Session 01](Session-01-Functional-Design.md) |
 | Présentation du RPG (01.1) | Projet fédérateur et fiches individuelles liées | [Session 01](Session-01-Functional-Design.md) |
+| Arborescence et navigation (01.2) | Plan de site validé ; Accueil, Jeu vidéo, Web, Parcours et Contact ; accès directs et liens contextuels | [Session 01](Session-01-Functional-Design.md) |
+| Contact (01.2) | Page dédiée ; contenus et moyens de contact à valider ultérieurement | [Session 01](Session-01-Functional-Design.md) |
 
 ## Décisions à instruire et valider
 
-- Arborescence proposée en 01.2, libellés, navigation contextuelle et contenu précis des fiches projets.
+- Hiérarchie de l'accueil, accroche, actions et réalisations sélectionnées ; modèle et contenu précis des fiches projets.
 - Choix technique du routage compatible avec la publication statique.
 - Configuration des dépendances, version de Node, structure React et stratégie de tests.
 - Palette, typographie, monogramme définitif, maquettes et interactions.
