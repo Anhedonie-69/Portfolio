@@ -1,7 +1,7 @@
 # Session 01 — Conception fonctionnelle
 
-Version : 0.1.3  
-Statut : parcours, navigation et accueil validés (01.1–01.3) ; catalogues et fiches proposés (01.4)  
+Version : 0.1.4  
+Statut : parcours, navigation, accueil et fiches validés (01.1–01.4) ; parcours professionnel et contact proposés (01.5)  
 Date : 2026-12-28  
 Référence de départ : 6e1a44c612f67275fcc334086d9162f52610de81
 
@@ -18,8 +18,8 @@ Aucun choix de routage, d'architecture React, de palette ou de maquette définit
 | 01.1 | Parcours utilisateurs | Publics, besoins, scénarios prioritaires et critères de réussite définis | Terminée — parcours et principes validés par le propriétaire |
 | 01.2 | Arborescence et navigation | Plan de site, navigation globale et accès directs approuvés | Terminée — validée par le propriétaire |
 | 01.3 | Accueil | Hiérarchie des sections, accroche et appels à l'action | Terminée — validée par le propriétaire |
-| 01.4 | Catalogue et fiches | Modèle des cartes et fiches, états et liens | En cours — proposition ci-dessous |
-| 01.5 | Parcours professionnel et contact | Structure, contenus à publier et modes de contact autorisés | À faire |
+| 01.4 | Catalogue et fiches | Modèle des cartes et fiches, états et liens | Terminée — validée par le propriétaire |
+| 01.5 | Parcours professionnel et contact | Structure et modes de diffusion approuvés | En cours — proposition ci-dessous |
 | 01.6 | Inventaire | Liste des projets, preuves et médias disponibles et autorisés | À faire |
 | 01.7 | Validation et clôture | Cahier des charges consolidé, décisions et checkpoint | À faire |
 
@@ -155,13 +155,13 @@ Présenter le positionnement de développeur logiciel junior, permettre un accè
 
 Le propriétaire a validé la structure de l'accueil, l'accroche option A — technique, la priorité du projet fédérateur, une sélection courte de réalisations et des compétences reliées aux réalisations. La sélection nominative, les médias, les contenus publics détaillés, la composition visuelle et le routage restent à définir.
 
-## 8. Étape 01.4 — Proposition fonctionnelle des catalogues et fiches
+## 8. Étape 01.4 — Modèle fonctionnel des catalogues et fiches validé
 
 ### Catalogues
 
 Deux pages de catalogue, distinctes dans la navigation, utilisent le même modèle de données et de cartes. La page jeu vidéo met le projet fédérateur en premier, puis des réalisations individuelles sélectionnées et ordonnées manuellement par pertinence. La page web met en avant la réalisation principale du domaine, puis les autres projets pertinents. Une réalisation transversale peut figurer dans les deux pages tout en ouvrant la même fiche.
 
-Proposition : grille simple et responsive en première version, sans moteur de recherche, filtre ou tri dynamique imposé tant que le nombre de projets ne le justifie pas (F09 reste une amélioration éventuelle).
+Choix validé : grille simple et responsive en première version, sans moteur de recherche, filtre ou tri dynamique imposé tant que le nombre de projets ne le justifie pas (F09 reste une amélioration éventuelle).
 
 ### Carte de réalisation commune
 
@@ -202,8 +202,46 @@ Une page dédiée présente la vision du projet à haut niveau, ses objectifs te
 - Les médias restent facultatifs lorsqu'ils ne sont pas disponibles ; ne pas rendre de bouton vide, de lien de démonstration factice ou d'état présenté comme vérifié sans preuve.
 - Les cartes et fiches sont accessibles sans survol, avec texte alternatif pertinent et lien explicite ; les vidéos restent contrôlables. Les rechargements et liens directs seront vérifiés sur l'hébergement cible.
 
-À valider : catalogues en grille simple et ordonnancement manuel, cartes communes, tronc commun de fiche avec blocs adaptés, distinction nature/état/preuve, étude de cas fédératrice avec liens vers les fiches, publication des seuls médias et liens vérifiés et autorisés. Le modèle de données technique, le design, les projets précis et leurs contenus restent ouverts ; aucun code n'est ajouté.
+Le propriétaire a validé : catalogues en grille simple et ordonnancement manuel, composant de carte commun, tronc commun de fiche avec blocs adaptés, étude de cas fédératrice avec liens vers les fiches, distinction nature/état/preuve, et publication des seuls médias et liens vérifiés et autorisés. Le modèle de données technique, le design, les projets précis et leurs contenus restent ouverts ; aucun code n'est ajouté.
 
-## 9. Reprise
+## 9. Étape 01.5 — Proposition fonctionnelle du parcours professionnel et du contact
 
-01.1 à 01.3 validées. Confirmer le modèle fonctionnel des catalogues et fiches (01.4), puis détailler le parcours et le contact (01.5). Les projets, preuves et contenus précis feront l'objet d'une validation de diffusion. Ne pas initialiser React à ce stade.
+### Page Parcours
+
+Objectif : compléter les réalisations par un profil professionnel synthétique, compréhensible par un recruteur généraliste et cohérent avec le positionnement junior. La page n'est pas une copie intégrale du CV.
+
+| Ordre | Zone | Rôle proposé |
+| --- | --- | --- |
+| 1 | Profil | Intitulé professionnel validé, présentation courte de la démarche et des deux domaines |
+| 2 | Formation et qualification | Qualification obtenue, formations pertinentes ; intitulés et informations exactes à contrôler avant diffusion |
+| 3 | Compétences | Groupes jeu vidéo et outils, web, conception et qualité logicielle ; exemples reliés aux fiches |
+| 4 | Parcours et expériences | Synthèse des expériences pertinentes et compétences transférables ; distinguer expérience professionnelle, formation et projets personnels |
+| 5 | CV et suite | Accès au CV selon le mode de diffusion retenu, renvoi vers Contact et projets |
+
+Préférer un parcours orienté compétences et réalisations, avec chronologie courte si utile, plutôt qu'une chronologie exhaustive. Ne pas inventer d'expérience professionnelle en studio ni de niveau de maîtrise. Les intitulés, dates et contenus biographiques précis feront l'objet d'une revue privée avant toute diffusion.
+
+### CV
+
+Proposer un CV principal cohérent avec le positionnement de développeur logiciel junior, orienté jeu vidéo et développement web, puis une adaptation ciblée si nécessaire pour les candidatures. Une version courte, lisible, à texte sélectionnable est recommandée ; le contenu et la longueur exacte seront travaillés séparément.
+
+Deux modes de diffusion à arbitrer :
+- A — CV complet réservé aux candidatures, page Parcours publique synthétique ; le CV n'est pas commité dans le dépôt public (recommandé par défaut).
+- B — Version publique distincte, limitée aux informations professionnelles nécessaires, PDF validé et expurgé de toute donnée personnelle ou sensible non nécessaire, après contrôle du contenu et des métadonnées. Le CV complet reste réservé aux candidatures.
+
+Un CV déjà fourni n'est pas automatiquement autorisé à la publication. Ne pas publier de coordonnées personnelles, adresse, informations de naissance ou autres données non nécessaires. Ne pas inclure de lien de téléchargement avant disponibilité et autorisation explicite du fichier public. Toute version de CV doit rester cohérente avec les informations vérifiées du portfolio.
+
+### Page Contact
+
+Page dédiée conforme à 01.2. Proposition : courte invitation professionnelle, liens vers les profils ou canaux professionnels publics existants lorsqu'ils sont appropriés, vérifiés et explicitement autorisés ; lien vers le parcours et accès au CV uniquement selon la décision de diffusion. Aucun formulaire de collecte, service back-end ou suivi analytique en première version. Ne pas afficher d'adresse personnelle, de numéro personnel ou d'autres informations identifiantes non nécessaires. Ne pas ajouter de compte, de lien inventé ou de bouton sans destination. Les coordonnées et liens précis ne sont pas demandés ni consignés dans les documents publics à ce stade.
+
+### Vérifications candidates
+
+- F06 : qualification et parcours décrits avec exactitude ; compétences reliées aux réalisations pertinentes ; distinctions explicites entre apprentissage, expérience et projets.
+- F07 / Q06 : seuls les documents et liens professionnels approuvés sont accessibles ; aucun fichier personnel, donnée superflue ou contenu confidentiel dans le dépôt public.
+- C05 / C06 : accès direct au parcours et au contact depuis la navigation ; mêmes fonctions essentielles au clavier et sur mobile.
+
+À valider : structure de la page Parcours, organisation orientée compétences avec chronologie synthétique, principe d'un CV principal et adaptations ciblées, mode de diffusion du CV, page Contact sans formulaire avec uniquement des canaux professionnels publics approuvés. Les informations individuelles et liens exacts restent à vérifier et autoriser ; aucune nouvelle donnée personnelle n'est ajoutée.
+
+## 10. Reprise
+
+01.1 à 01.4 validées. Confirmer le modèle fonctionnel du parcours professionnel et du contact (01.5), puis établir l'inventaire des réalisations, preuves et contenus autorisés (01.6). Ne pas initialiser React à ce stade.

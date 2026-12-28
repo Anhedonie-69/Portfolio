@@ -24,10 +24,13 @@ Ce registre indexe les décisions actées et les sujets ouverts ; les documents 
 | Contact (01.2) | Page dédiée ; contenus et moyens de contact à valider ultérieurement | [Session 01](Session-01-Functional-Design.md) |
 | Accueil (01.3) | Structure validée, double accès aux domaines et accroche A — technique | [Session 01](Session-01-Functional-Design.md) |
 | Réalisations et compétences à l'accueil (01.3) | Projet fédérateur prioritaire, sélection courte de réalisations, compétences reliées aux réalisations | [Session 01](Session-01-Functional-Design.md) |
+| Catalogues et cartes (01.4) | Grille simple, ordre manuel, composant commun | [Session 01](Session-01-Functional-Design.md) |
+| Fiches projets (01.4) | Structure commune et sections adaptées ; étude de cas fédératrice avec fiches liées | [Session 01](Session-01-Functional-Design.md) |
+| Statuts et preuves (01.4) | Distinction nature, état et preuves ; médias et liens vérifiés et autorisés | [Session 01](Session-01-Functional-Design.md) |
 
 ## Décisions à instruire et valider
 
-- Modèle des catalogues, cartes et fiches proposé en 01.4 ; sélection nominative, médias et contenu précis des réalisations.
+- Structure du parcours professionnel, modes de diffusion du CV et contact proposés en 01.5 ; sélection nominative, médias et contenu précis des réalisations.
 - Choix technique du routage compatible avec la publication statique.
 - Configuration des dépendances, version de Node, structure React et stratégie de tests.
 - Palette, typographie, monogramme définitif, maquettes et interactions.

@@ -18,8 +18,9 @@ Commit de référence initial : d1a4297179c4a787b91a51acc4a28c82dc881d28
 - 01.1 : parcours U01–U05 validés ; navigation option A avec données et composants communs ; projet RPG fédérateur et fiches individuelles liées, validés par le propriétaire. C01–C06 sont les objectifs de vérification, non encore testés.
 - 01.2 : arborescence, navigation principale, accès directs et liens contextuels validés ; page Contact dédiée.
 - 01.3 : structure de l'accueil validée ; accroche A technique ; priorité au projet fédérateur ; sélection courte et compétences reliées aux réalisations.
-- 01.4 : proposition de modèle des catalogues, cartes et fiches consignée ; validation attendue.
-- 01.5 à 01.7 : à faire selon le plan détaillé de la session.
+- 01.4 : catalogues en grille simple et ordre manuel, cartes communes, fiches à structure commune et blocs adaptés, étude de cas fédératrice, distinction nature/état/preuves et publication de médias et liens vérifiés et autorisés validés.
+- 01.5 : proposition de structure du parcours professionnel, modes de diffusion du CV et contact consignée ; validation attendue.
+- 01.6 et 01.7 : à faire selon le plan détaillé de la session.
 
 ## Documents
 - [Audit initial](Portfolio-Audit.md)
@@ -32,7 +33,7 @@ Commit de référence initial : d1a4297179c4a787b91a51acc4a28c82dc881d28
 - [Session 01 — conception fonctionnelle](Session-01-Functional-Design.md)
 
 ## Reprise
-**Session 01.4 — valider le modèle des catalogues, cartes et fiches projets proposé dans Session-01-Functional-Design.md.** Passer ensuite à 01.5, parcours et contact, puis établir l'inventaire des contenus autorisés avant de valider les exigences détaillées. Les maquettes, le routage, la structure technique et le déploiement restent à définir et valider avant initialisation React/Vite.
+**Session 01.5 — valider la structure du parcours professionnel, les modes de diffusion du CV et le contact proposés dans Session-01-Functional-Design.md.** Passer ensuite à 01.6, inventaire des contenus autorisés, avant de valider les exigences détaillées. Les maquettes, le routage, la structure technique et le déploiement restent à définir et valider avant initialisation React/Vite.
 
 La clôture concerne la préproduction documentaire initiale. Les contrôles mobile, accessibilité, performances et liens externes n'ont pas encore été exécutés ; ils restent planifiés. Aucun build React n'a été lancé.
 
