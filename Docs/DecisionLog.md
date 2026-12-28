@@ -30,15 +30,17 @@ Ce registre indexe les décisions actées et les sujets ouverts ; les documents 
 | Parcours professionnel (01.5) | Structure validée, approche hybride : compétences, réalisations et chronologie synthétique | [Session 01](Session-01-Functional-Design.md) |
 | CV (01.5) | CV principal et adaptations ciblées ; option A réservée aux candidatures, sans téléchargement public | [Session 01](Session-01-Functional-Design.md) |
 | Contact (01.5) | Page dédiée sans formulaire ; uniquement liens professionnels publics approuvés | [Session 01](Session-01-Functional-Design.md) |
+| Sélection des réalisations (01.6) | Cinq fiches prioritaires ; quatre projets web complémentaires conservés, Alpine et Cagnotte prioritaires parmi eux | [Session 01](Session-01-Functional-Design.md) |
+| Contenus et confidentialité (01.6) | Captures, schémas et vidéo du prototype à préparer ; présentation sommaire de l'univers, lore privé ; autorisations individuelles requises | [Session 01](Session-01-Functional-Design.md) |
+| Préparation (01.6) | Progressive en parallèle de la refonte ; intégration des seuls contenus approuvés | [Session 01](Session-01-Functional-Design.md) |
 
 ## Décisions à instruire et valider
 
-- Périmètre candidat et plan de collecte proposés en 01.6 ; sélection nominative, médias et contenu précis des réalisations à vérifier et autoriser.
+- Cahier des charges consolidé v0.2.0 et clôture de la session 01 (01.7) à valider ; médias et contenu précis des réalisations à vérifier et autoriser.
 - Choix technique du routage compatible avec la publication statique.
 - Configuration des dépendances, version de Node, structure React et stratégie de tests.
 - Palette, typographie, monogramme définitif, maquettes et interactions.
 - Liste des médias, sources et documents autorisés à paraître.
 - Stratégie GitHub Actions et plan de migration/retour arrière.
-- Validation détaillée du cahier des charges et de ses critères d'acceptation en session 01 ; le cadre documentaire initial est accepté.
 
 Ajouter un ADR pour toute décision technique structurante, en distinguant proposition, décision et validation effective.

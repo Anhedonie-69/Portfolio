@@ -20,8 +20,8 @@ Commit de référence initial : d1a4297179c4a787b91a51acc4a28c82dc881d28
 - 01.3 : structure de l'accueil validée ; accroche A technique ; priorité au projet fédérateur ; sélection courte et compétences reliées aux réalisations.
 - 01.4 : catalogues en grille simple et ordre manuel, cartes communes, fiches à structure commune et blocs adaptés, étude de cas fédératrice, distinction nature/état/preuves et publication de médias et liens vérifiés et autorisés validés.
 - 01.5 : page Parcours validée, approche hybride, CV principal et adaptations ciblées, diffusion réservée aux candidatures (option A), page Contact dédiée sans formulaire.
-- 01.6 : proposition d'inventaire public-compatible et plan de collecte des preuves consignée ; sélection et plan à valider, diffusion des éléments exacts encore en attente.
-- 01.7 : à faire selon le plan détaillé de la session.
+- 01.6 : cinq fiches prioritaires, quatre projets web complémentaires conservés (Alpine et Cagnotte prioritaires), captures, schémas et vidéo du prototype, présentation sommaire de l'univers (lore privé), préparation progressive validés. Autorisations des contenus exacts en attente.
+- 01.7 : cahier des charges consolidé v0.2.0 et contrôle de sortie documentés ; validation et clôture attendues.
 
 ## Documents
 - [Audit initial](Portfolio-Audit.md)
@@ -34,7 +34,7 @@ Commit de référence initial : d1a4297179c4a787b91a51acc4a28c82dc881d28
 - [Session 01 — conception fonctionnelle](Session-01-Functional-Design.md)
 
 ## Reprise
-**Session 01.6 — valider le périmètre candidat et le plan de collecte proposés dans Session-01-Functional-Design.md.** Passer ensuite à 01.7, consolidation et validation des exigences détaillées. Les preuves et autorisations exactes en attente restent à suivre avant intégration. Les maquettes, le routage, la structure technique et le déploiement restent à définir et valider avant initialisation React/Vite.
+**Session 01.7 — relire et valider le cahier des charges Functional-Requirements.md v0.2.0, puis approuver explicitement la clôture de la session 01.** Après accord, promouvoir le cahier des charges en v1.0.0 et préparer la session 02 (design). Les preuves et autorisations exactes en attente restent à suivre avant intégration. Les maquettes, le routage, la structure technique et le déploiement restent à définir et valider avant initialisation React/Vite.
 
 La clôture concerne la préproduction documentaire initiale. Les contrôles mobile, accessibilité, performances et liens externes n'ont pas encore été exécutés ; ils restent planifiés. Aucun build React n'a été lancé.
 

@@ -1,7 +1,7 @@
 # Session 01 — Conception fonctionnelle
 
-Version : 0.1.5  
-Statut : conception fonctionnelle validée jusqu'à 01.5 ; inventaire proposé (01.6)  
+Version : 0.1.6  
+Statut : conception fonctionnelle et inventaire validés jusqu'à 01.6 ; consolidation proposée pour clôture (01.7)  
 Date : 2026-12-28  
 Référence de départ : 6e1a44c612f67275fcc334086d9162f52610de81
 
@@ -20,8 +20,8 @@ Aucun choix de routage, d'architecture React, de palette ou de maquette définit
 | 01.3 | Accueil | Hiérarchie des sections, accroche et appels à l'action | Terminée — validée par le propriétaire |
 | 01.4 | Catalogue et fiches | Modèle des cartes et fiches, états et liens | Terminée — validée par le propriétaire |
 | 01.5 | Parcours professionnel et contact | Structure et modes de diffusion approuvés | Terminée — validée par le propriétaire |
-| 01.6 | Inventaire | Sélection de réalisations et liste de preuves à préparer ; autorisations suivies séparément | En cours — proposition ci-dessous |
-| 01.7 | Validation et clôture | Cahier des charges consolidé, décisions et checkpoint | À faire |
+| 01.6 | Inventaire | Sélection de réalisations et liste de preuves à préparer ; autorisations suivies séparément | Terminée — périmètre et préparation validés |
+| 01.7 | Validation et clôture | Cahier des charges consolidé, décisions et checkpoint | En cours — validation du propriétaire attendue |
 
 ## 3. Étape 01.1 — Parcours utilisateurs validés
 
@@ -81,7 +81,7 @@ Le propriétaire a validé les trois choix suivants :
 - Navigation option A : accès distincts et directs aux domaines jeu vidéo et web (jeu vidéo en premier), avec données et composants communs.
 - Présentation du projet RPG : une étude de cas fédératrice et des fiches individuelles liées, sans duplication des fiches transversales entre domaines.
 
-C01–C06 restent les objectifs de vérification des parcours ; les critères d'acceptation détaillés seront consolidés en 01.7. Le plan fonctionnel est validé en 01.2 ci-dessous ; la structure technique, le routage et le contenu précis ne sont pas encore validés.
+C01–C06 restent les objectifs de vérification des parcours ; les critères d'acceptation détaillés sont proposés dans le cahier des charges consolidé en 01.7. Le plan fonctionnel est validé en 01.2 ci-dessous ; la structure technique, le routage et le contenu précis ne sont pas encore validés.
 
 ## 6. Étape 01.2 — Arborescence et navigation validées
 
@@ -240,13 +240,13 @@ Page dédiée conforme à 01.2, validée sans formulaire : courte invitation pro
 
 Le propriétaire a validé : structure de la page Parcours, organisation hybride, CV principal et adaptations ciblées, diffusion A réservée aux candidatures, page Contact dédiée sans formulaire. Les informations individuelles et liens exacts restent à vérifier et autoriser ; aucune nouvelle donnée personnelle n'est ajoutée.
 
-## 10. Étape 01.6 — Proposition d'inventaire et préparation des contenus
+## 10. Étape 01.6 — Inventaire et préparation des contenus validés
 
-### Périmètre candidat pour la première version
+### Périmètre retenu pour la première version
 
-L'inventaire ci-dessous est fonctionnel et public-compatible : les réalisations non publiques sont désignées par leur rôle, sans noms privés ni détails internes. Les projets déjà affichés dans le catalogue public sont repris de la source existante. Leur sélection et leur contenu final restent à valider.
+L'inventaire ci-dessous est fonctionnel et public-compatible : les réalisations non publiques sont désignées par leur rôle, sans noms privés ni détails internes. Les projets déjà affichés dans le catalogue public sont repris de la source existante. La sélection est validée ; les contenus exacts restent à vérifier et autoriser.
 
-| Élément | Destination candidate | Nature | Priorité |
+| Élément | Destination prévue | Nature | Priorité de présentation |
 | --- | --- | --- | --- |
 | Projet RPG fédérateur | Accueil et jeu vidéo | Étude de cas de synthèse | P1 |
 | Prototype de jeu | Jeu vidéo | Prototype | P1 |
@@ -255,17 +255,17 @@ L'inventaire ci-dessous est fonctionnel et public-compatible : les réalisations
 | Application RPG web | Web et liens depuis l'étude de cas | Application web | P1 |
 | Alpine | Web | Réalisation déjà affichée | P2 |
 | Cagnotte | Web | Réalisation déjà affichée | P2 |
-| Météo | Web | Réalisation déjà affichée | P2 |
-| Drum-Pad | Web | Réalisation déjà affichée | P2 |
+| Météo | Web | Réalisation déjà affichée | P3 |
+| Drum-Pad | Web | Réalisation déjà affichée | P3 |
 
-P1 : noyau candidat prioritaire pour la première version, sous réserve d'une description vérifiable et autorisée. P2 : sélection complémentaire selon qualité, pertinence et disponibilité. Aucun projet privé n'est rendu public par cet inventaire. Les quatre projets existants figurent dans `assets/projects.js` ; leur fonctionnement, leurs liens, droits et contributions ne sont pas revérifiés ici.
+P1 : noyau prioritaire de cinq fiches. P2 : projets web complémentaires à mettre en avant. P3 : autres projets web complémentaires conservés au catalogue. Ces niveaux décrivent la priorité de présentation, pas l'obligation de publier un contenu non vérifié ou non autorisé. Aucun projet privé n'est rendu public par cet inventaire. Les quatre projets existants figurent dans `assets/projects.js` ; leur fonctionnement, leurs liens, droits et contributions ne sont pas revérifiés ici.
 
-### Preuves candidates et collecte
+### Preuves à préparer et collecte
 
 | Élément | Contenus à préparer ou vérifier |
 | --- | --- |
-| Étude fédératrice | Synthèse publique courte, schéma original des réalisations liées, état de chacune, média autorisé si disponible |
-| Prototype | Captures réelles des systèmes représentatifs ; courte démonstration facultative de la boucle de jeu ; état et limites |
+| Étude fédératrice | Synthèse publique courte, schéma original des réalisations liées, état de chacune, présentation sommaire de l'univers ; lore et prologue détaillés conservés en privé |
+| Prototype | Captures réelles des systèmes représentatifs ; courte vidéo de démonstration de la boucle de jeu à préparer ; état et limites |
 | Outil | Captures autorisées si interface disponible ; schéma d'architecture ou de données ; résultats de tests seulement après vérification de leur périmètre et de leur référence |
 | Conception | Schéma ou aperçu documentaire spécialement préparé pour diffusion ; distinguer explicitement conception et implémentation |
 | Application web | Captures réelles, fonctionnalités, architecture et contribution ; URL ou démonstration seulement si accessible et autorisée |
@@ -273,7 +273,7 @@ P1 : noyau candidat prioritaire pour la première version, sous réserve d'une d
 | Parcours professionnel | Informations essentielles vérifiées et compétences reliées aux réalisations ; CV réservé aux candidatures et non publié |
 | Contact et identité | Canaux professionnels publics approuvés ; monogramme et médias d'identité à concevoir en session 02 |
 
-Proposition de priorité : une description vérifiée et au moins une preuve pertinente lorsqu'elle existe pour chaque réalisation prioritaire ; média optionnel si indisponible. Les preuves peuvent être préparées progressivement ; la conception visuelle peut utiliser des emplacements neutres et temporaires sans les présenter comme des captures réelles.
+Objectif de préparation : une description vérifiée et au moins une preuve pertinente lorsqu'elle existe pour chaque réalisation prioritaire ; média optionnel si indisponible. La préparation progressive des preuves en parallèle de la refonte est validée ; la conception visuelle peut utiliser des emplacements neutres et temporaires sans les présenter comme des captures réelles.
 
 ### Suivi des contenus et autorisation
 
@@ -286,15 +286,40 @@ La revue nominative des contenus non publics se fait hors dépôt public. L'auto
 
 Collecter les médias sans publier de données personnelles, de chemins privés, de secrets, de contenus tiers non autorisés ni de détails confidentiels. Pour les captures vidéo : vérifier aussi les notifications, l'audio et les éléments visibles ; prévoir légendes et alternatives adaptées. Aucun média n'a été collecté, importé ni validé pour diffusion lors de cette étape.
 
-### Décisions attendues
+### Décisions validées
 
-- Sélection des réalisations prioritaires et ordre de présentation des projets complémentaires.
-- Type de preuves à préparer, et stratégie de sélection des éléments issus des travaux non publics.
-- Exclusion du CV et des sources privées ; validation ultérieure des contenus précis, sans ouvrir de dépôt privé.
+- Les cinq fiches prioritaires sont retenues ; les quatre projets web existants sont conservés, Alpine et Cagnotte prioritaires parmi eux.
+- Captures, schémas et vidéo du prototype sont à préparer ; les médias précis restent à vérifier et autoriser.
+- Présentation sommaire de l'univers uniquement ; lore détaillé, prologue, CV et sources privées restent hors dépôt public.
 - Préparation progressive des contenus en parallèle du design, intégration en session 04 et contrôle avant publication.
 
 La fin de 01.6 valide le périmètre et la préparation des contenus, pas une autorisation générale de diffusion. Les éléments exacts en attente restent exclus jusqu'à vérification et approbation. Il n'est pas nécessaire de produire toutes les captures avant 01.7 ; les contenus manquants doivent être explicitement suivis.
 
-## 11. Reprise
+## 11. Étape 01.7 — Consolidation et proposition de clôture
 
-01.1 à 01.5 validées. Confirmer le périmètre candidat et le plan de collecte de 01.6 avant de consolider le cahier des charges et clôturer la session 01 (01.7). Les contenus exacts et leurs autorisations restent à vérifier avant intégration. Ne pas initialiser React à ce stade.
+Le [cahier des charges fonctionnel consolidé](Functional-Requirements.md), version 0.2.0, rassemble les décisions 01.1–01.6, les exigences F01–F10, les exigences non fonctionnelles Q01–Q07 et les méthodes d'acceptation associées. Il est soumis à validation explicite du propriétaire avant passage à la version 1.0.0 et clôture de la session.
+
+### Contrôle de sortie
+
+| Livrable | État |
+| --- | --- |
+| Parcours U01–U05 et objectifs C01–C06 | Parcours validés ; critères de réussite à approuver avec le cahier des charges, puis à mesurer |
+| Plan de site, navigation et pages principales | Décisions validées |
+| Modèles de cartes, fiches et étude fédératrice | Décisions validées |
+| Parcours professionnel, contact et CV | Décisions validées ; CV réservé aux candidatures |
+| Sélection et préparation des réalisations | Périmètre validé ; collecte et autorisations précises encore à effectuer |
+| Cahier des charges consolidé | Proposition v0.2.0 à valider |
+| Clôture et passage à la session 02 | Accord du propriétaire attendu |
+
+Les contrôles réalisés à ce stade sont documentaires. Aucun build, test de la future interface, vérification des liens externes ni validation de médias n'a été exécuté. La clôture de la conception fonctionnelle ne signifie ni que le site est développé, ni qu'il est prêt à être publié.
+
+### Conditions de passage à la session 02
+
+- Valider les exigences consolidées et leur cadre d'acceptation ; les tests réels seront menés aux étapes pertinentes.
+- Reporter les choix visuels (monogramme, palette, typographie, maquettes, états responsive et interactions) à la session 02.
+- Reporter les choix techniques détaillés (routage, versions de dépendances, build, stratégie de déploiement) à la préparation de la session 03.
+- Suivre la préparation et l'autorisation des contenus sans bloquer la conception visuelle sur des médias encore absents. Utiliser uniquement des emplacements temporaires neutres dans les maquettes, pas des preuves factices.
+
+## 12. Reprise
+
+01.1 à 01.6 validées. Relire le cahier des charges v0.2.0, recueillir les éventuelles corrections et l'accord de clôture de 01.7. En cas d'accord, promouvoir le cahier des charges en v1.0.0, actualiser la feuille de route et le checkpoint, puis ouvrir la session 02 selon la validation du propriétaire. Ne pas initialiser React ou modifier main à ce stade.
