@@ -1,7 +1,7 @@
 # Maquettes desktop — session 02.5
 
-Version : 0.1.5  
-Statut : accueil desktop v0.1 validé au niveau conception (02.5.1) ; catalogues desktop v0.1 validés au niveau conception (02.5.2) ; étude fédératrice et fiche individuelle v0.1 validées au niveau conception (02.5.3)  
+Version : 0.1.6  
+Statut : accueil desktop v0.1 validé au niveau conception (02.5.1) ; catalogues desktop v0.1 validés au niveau conception (02.5.2) ; étude fédératrice et fiche individuelle v0.1 validées au niveau conception (02.5.3) ; Parcours et Contact v0.1 proposés après validation préliminaire (02.5.4)  
 Date : 2026-12-28
 
 Références : [design system v0.1.1](../../Design-System.md), [conception fonctionnelle 01.3](../../../Session-01-Functional-Design.md), [cahier des charges v1.0.0](../../../Functional-Requirements.md).
@@ -13,7 +13,7 @@ Références : [design system v0.1.1](../../Design-System.md), [conception fonct
 | 02.5.1 — Accueil | v0.1 validée |
 | 02.5.2 — Catalogues Jeu vidéo et Web | v0.1 validées — grille éditoriale commune |
 | 02.5.3 — Étude fédératrice et fiche individuelle | v0.1 validées — structure commune, blocs adaptés et sommaire desktop |
-| Parcours et Contact | À concevoir |
+| 02.5.4 — Parcours et Contact | Orientations validées ; v0.1 à valider |
 | État introuvable | À concevoir |
 
 Ne pas clôturer 02.5 après validation de l'accueil seul. Réutiliser les composants de l'accueil pour les pages suivantes ; conserver les règles validées de la session 02.4.
@@ -139,3 +139,42 @@ Le propriétaire a explicitement validé les cinq choix de la session 02.5.3 :
 5. Preuves, limites, état et navigation de fin de fiche.
 
 Les deux compositions v0.1 sont validées ; les fichiers SVG et HTML restent inchangés. Cette validation porte sur la conception, non l'autorisation de diffusion des contenus exacts, la vérification des preuves, le fonctionnement du sommaire et des liens ou le rendu navigateur. Prochaine étape : 02.5.4 — parcours et contact, puis état introuvable selon le plan.
+
+## 02.5.4 — Parcours et Contact (v0.1)
+
+**Statut : cinq orientations préliminaires validées ; maquettes détaillées v0.1 soumises à validation finale.**
+
+| Maquette | Planche | Prototype HTML autonome |
+| --- | --- | --- |
+| Parcours, 1440 × 1848 | [SVG](parcours-desktop.svg) | [HTML](parcours-desktop.html) |
+| Contact, 1440 × 900 | [SVG](contact-desktop.svg) | [HTML](contact-desktop.html) |
+
+### Orientations préliminaires validées
+
+1. Composition générale de Parcours.
+2. Compétences par groupes, reliées aux réalisations.
+3. Chronologie verticale des formations et expériences.
+4. Composition épurée de Contact.
+5. Navigation contextuelle entre Parcours, Contact et réalisations.
+
+### Parcours
+
+- Introduction : intitulé professionnel et accroche technique validés, deux domaines visibles.
+- Formation et qualification : bloc synthétique avant les compétences selon 01.5 ; intitulé officiel, organisme et période à vérifier en privé. Le CV reste réservé aux candidatures.
+- Quatre groupes (jeu vidéo, web, conception logicielle, méthodes et outils), grille 2 × 2 de 612 px, gouttière 24 px ; liens illustratifs vers le prototype, l'application RPG web, les travaux de conception et l'outil de données. Le détail des compétences et preuves reste à vérifier ; pas de jauge.
+- Chronologie verticale : libellés de nature (formation, projet personnel, expérience professionnelle), période, intitulé et synthèse ; exemples non factuels à ordonner selon les dates vérifiées, sans inventer d'expérience ni d'emploi.
+- Bloc de fin : accès aux deux catalogues (jeu vidéo prioritaire) et à Contact.
+
+### Contact
+
+- Introduction courte et accès à Parcours, panneau de canaux illustratifs (courriel professionnel, profil professionnel, GitHub), accès contextuel à l'accueil et aux deux catalogues.
+- En production, uniquement les canaux effectivement disponibles, vérifiés et explicitement autorisés ; retirer les emplacements non renseignés. Aucune adresse, numéro, URL de profil nouvelle ou information privée dans les sources, aucun formulaire, service de collecte ou accès public au CV.
+- Navigation globale et pied de page communs, état actif conforme au design system.
+
+### Contrôles et limites
+
+Deux SVG analysés comme XML, rendus à leur résolution avec Inkscape et relus visuellement. Deux HTML autonomes analysés avec un parseur HTML ; Chromium est présent sous forme de lanceur mais son exécutable manque, donc aucun rendu navigateur, test de navigation, focus, accessibilité ou responsive revendiqué. Les planches et HTML représentent la même composition sans garantie pixel à pixel. Les liens sont illustratifs, pas des actions fonctionnelles. Les exemples de chronologie, informations exactes et associations de compétences restent à vérifier et autoriser. Aucun code applicatif ni configuration Pages modifié.
+
+### Validation finale attendue
+
+Valider la composition détaillée de Parcours (qualification, compétences, chronologie et navigation) et de Contact (hiérarchie, canaux illustratifs et navigation), sans présumer l'autorisation de diffuser les informations exactes. Ensuite : maquette de l'état introuvable, puis 02.6 — mobile.
