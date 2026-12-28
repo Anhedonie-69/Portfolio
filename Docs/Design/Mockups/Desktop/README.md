@@ -1,24 +1,24 @@
 # Maquettes desktop — session 02.5
 
-Version : 0.1.0  
-Statut : proposition ; accueil v0.1 soumis à validation, autres pages à concevoir  
+Version : 0.1.1  
+Statut : accueil desktop v0.1 validé au niveau conception (02.5.1) ; autres maquettes à concevoir  
 Date : 2026-12-28
 
 Références : [design system v0.1.1](../../Design-System.md), [conception fonctionnelle 01.3](../../../Session-01-Functional-Design.md), [cahier des charges v1.0.0](../../../Functional-Requirements.md).
 
-## Séquence proposée
+## Séquence de conception
 
 | Maquette | État |
 | --- | --- |
-| Accueil | v0.1 à valider |
-| Catalogues Jeu vidéo et Web | À concevoir — grille éditoriale commune |
+| 02.5.1 — Accueil | v0.1 validée |
+| 02.5.2 — Catalogues Jeu vidéo et Web | Prochaine étape — grille éditoriale commune |
 | Étude fédératrice et fiche individuelle | À concevoir — structure commune et blocs adaptés |
 | Parcours et Contact | À concevoir |
 | État introuvable | À concevoir |
 
 Ne pas clôturer 02.5 après validation de l'accueil seul. Réutiliser les composants de l'accueil pour les pages suivantes ; conserver les règles validées de la session 02.4.
 
-## Accueil v0.1
+## Accueil v0.1 — composition validée
 
 - [Planche vectorielle (SVG), 1440 × 2180](accueil-desktop.svg) : référence visuelle fixe, rendue et relue avec Inkscape. Le bandeau supérieur signale la maquette ; il ne fait pas partie du futur site.
 - [Maquette HTML locale](accueil-desktop.html) : document autonome, sans dépendance JavaScript ni chargement distant de polices. Ouvrir dans un navigateur depuis le clone, avec Space Grotesk et Inter installées localement si disponibles ; repli système sinon. Les liens et actions sont illustratifs, pas des routes fonctionnelles. Le HTML traduit la composition avec des dimensions adaptables ; il ne constitue pas un composant React ni une reproduction pixel à pixel de la planche fixe.
@@ -28,7 +28,7 @@ Ne pas clôturer 02.5 après validation de l'accueil seul. Réutiliser les compo
 1. En-tête : BM et signature publique, cinq destinations et repère actif.
 2. Introduction en deux colonnes : titre professionnel exact à gauche, accroche technique validée à droite, deux accès aux domaines (jeu vidéo cyan primaire, web secondaire mais immédiatement visible).
 3. Projet phare dès la première partie de la page : titre éditorial ambre, carte fédératrice sur toute la largeur, texte et action à gauche, emplacement média 16:9 plus large à droite.
-4. Deux cartes sélectionnées (prototype et application RPG web, choix de composition provisoire) : deux colonnes de 612 px sur la grille à 1440 px, jeu vidéo d'abord. La synthèse fédératrice et la carte du prototype donnent la priorité au jeu vidéo ; le web reste visible dans les accès et la sélection. Les autres réalisations sont à présenter dans leurs catalogues. Les intitulés, états, technologies, descriptions, contributions et preuves exacts restent à vérifier et autoriser ; ne pas inventer de technologie ou de statut. Les champs non renseignés ne sont pas publiables en l'état.
+4. Deux cartes sélectionnées (prototype et application RPG web, sélection de composition validée) : deux colonnes de 612 px sur la grille à 1440 px, jeu vidéo d'abord. La synthèse fédératrice et la carte du prototype donnent la priorité au jeu vidéo ; le web reste visible dans les accès et la sélection. Les autres réalisations sont à présenter dans leurs catalogues. Les intitulés, états, technologies, descriptions, contributions et preuves exacts restent à vérifier et autoriser ; ne pas inventer de technologie ou de statut. Les champs non renseignés ne sont pas publiables en l'état.
 5. Profil et compétences en deux colonnes : courte synthèse et lien vers Parcours, groupes de compétences avec liens contextuels, sans pourcentage fictif. Qualification précise, texte et dates à vérifier avant diffusion.
 6. Invitation Contact puis pied de page, sans formulaire, coordonnées personnelles ni CV public.
 
@@ -40,6 +40,13 @@ Confidentialité : le fichier du dépôt public utilise les désignations foncti
 - Dimensions de la planche : 1440 × 2180, largeur utile 1248 et cartes 612 avec gouttière 24 ; XML analysé, rendu raster à 1440 px avec Inkscape et revue visuelle de la planche. Space Grotesk et Inter présentes dans l'environnement de travail en versions locales ; graisses exactes WOFF2 et rendu final à vérifier.
 - Tentative de contrôle de l'HTML dans Chromium/Playwright bloquée par l'absence de l'exécutable Chromium dans l'environnement. Aucun résultat de rendu navigateur, navigation, focus, responsive, zoom, performance ou conformité WCAG n'est revendiqué à partir de cette maquette. La planche SVG n'est pas une capture de navigateur. Tests à reprendre en 02.6 et à l'intégration. Aucun changement de code applicatif, ni de configuration Pages.
 
-### Validation demandée
+### Validation des choix (2026-12-28)
 
-Valider ou retoucher (1) la composition de l'introduction et des accès, (2) la mise en avant du projet fédérateur, (3) le nombre/choix provisoire des cartes sélectionnées, (4) le bloc profil/compétences et le contact. Puis concevoir les catalogues, sans rouvrir les fondations sauf décision motivée.
+Le propriétaire a validé les quatre choix de la session 02.5.1 :
+
+1. Introduction et accès aux deux domaines.
+2. Mise en avant du projet RPG fédérateur comme projet phare.
+3. Deux projets sélectionnés, dans la composition illustrée (prototype de jeu puis application RPG web).
+4. Profil, compétences et contact.
+
+La composition de l'accueil v0.1 est donc validée comme référence pour les autres pages. Les sources SVG et HTML restent inchangées ; les statuts, textes exacts, détails techniques, preuves et médias doivent être vérifiés et autorisés avant diffusion. La validation de la composition n'est pas une validation des contrôles navigateur ou de publication. Prochaine étape : 02.5.2 — concevoir les deux catalogues à partir de la grille éditoriale et des cartes approuvées, sans rouvrir les fondations sauf décision motivée.

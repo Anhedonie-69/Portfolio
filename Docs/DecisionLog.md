@@ -46,13 +46,14 @@ Ce registre indexe les décisions actées et les sujets ouverts ; les documents 
 | Fondations et grille (02.4) | Échelle d'espacement, dimensions et arrondis validés ; option A — grille éditoriale 2/2/1 et projet phare plus large | [Design system](Design/Design-System.md) |
 | Navigation (02.4) | En-tête sticky sur bureau, statique avec menu dépliable sur mobile/tablette | [Design system](Design/Design-System.md) |
 | Composants et états (02.4) | Composants et variantes, états interactifs, animations et médias validés au niveau conception ; vérifications réelles à venir | [Design system](Design/Design-System.md) |
+| Accueil desktop (02.5.1) | Composition v0.1 validée : introduction et accès aux domaines, projet fédérateur phare, deux réalisations sélectionnées (prototype et application RPG web), profil, compétences et contact ; contenus exacts à vérifier et autoriser | [Maquettes desktop](Design/Mockups/Desktop/README.md) |
 
 ## Décisions à instruire et valider
 
 - Médias et contenu précis des réalisations à vérifier et autoriser ; critères d'acceptation validés mais résultats de tests encore à établir.
 - Choix technique du routage compatible avec la publication statique.
 - Configuration des dépendances, version de Node, structure React et stratégie de tests.
-- Accueil desktop v0.1 proposé à valider (composition, priorité, sélection et profil/contact) ; autres maquettes desktop/mobile à définir et valider selon le design system v0.1.1 ; fichiers de polices exacts, licences associées et rendu final à contrôler.
+- Autres maquettes desktop/mobile à définir et valider (catalogues en 02.5.2) selon le design system v0.1.1 ; fichiers de polices exacts, licences associées et rendu final à contrôler.
 - Liste des médias, sources et documents autorisés à paraître.
 - Stratégie GitHub Actions et plan de migration/retour arrière.
 

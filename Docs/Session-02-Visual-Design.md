@@ -1,7 +1,7 @@
 # Session 02 — Design et identité visuelle
 
-Version : 0.1.9  
-Statut : direction artistique validée (02.1) ; monogramme v0.2, déclinaisons, favicon compact et clôture de l'étape validés (02.2) ; palette, typographies, hiérarchie et hébergement local validés (02.3) ; design system validé au niveau conception (02.4) ; accueil desktop v0.1 proposé (02.5)  
+Version : 0.1.10  
+Statut : direction artistique validée (02.1) ; monogramme v0.2, déclinaisons, favicon compact et clôture de l'étape validés (02.2) ; palette, typographies, hiérarchie et hébergement local validés (02.3) ; design system validé au niveau conception (02.4) ; accueil desktop v0.1 validé au niveau conception (02.5.1), autres maquettes à concevoir (02.5)  
 Date : 2026-12-28  
 Référence de départ : 624a9b324eb6302d21d988e6aa84dc84ff14e22f
 
@@ -21,7 +21,7 @@ Ne pas modifier le site, créer le socle React, publier des médias privés ou c
 | 02.2 | Monogramme BM | Variantes originales, lisibilité à petite taille et choix de direction | Terminée — v0.2 et clôture validées par le propriétaire |
 | 02.3 | Palette et typographies | Couleurs sémantiques, familles, hiérarchie, contrastes et licences vérifiés | Terminée — choix de conception validés par le propriétaire ; intégration à faire |
 | 02.4 | Design system | Espacements, grilles, composants, états focus/hover/actif, médias et interactions | Terminée — choix de conception validés par le propriétaire |
-| 02.5 | Maquettes desktop | Accueil, catalogues, fiche fédératrice, fiche individuelle, parcours et contact ; état introuvable | En cours — accueil v0.1 à valider |
+| 02.5 | Maquettes desktop | Accueil, catalogues, fiche fédératrice, fiche individuelle, parcours et contact ; état introuvable | En cours — accueil v0.1 validé, catalogues à concevoir |
 | 02.6 | Maquettes mobile | Adaptations des pages et de la navigation ; vérification aux largeurs cibles | À faire |
 | 02.7 | Validation et clôture | Charte et maquettes approuvées, contrôles documentés et point de reprise pour le socle | À faire |
 
@@ -217,8 +217,8 @@ La [spécification Design system v0.1.1](Design/Design-System.md) est validée a
 
 ## 7. Étape 02.5 — Maquettes desktop
 
-Voir [les maquettes desktop et le suivi](Design/Mockups/Desktop/README.md). Accueil v0.1 proposé à 1440 px : [planche SVG](Design/Mockups/Desktop/accueil-desktop.svg) et [maquette HTML](Design/Mockups/Desktop/accueil-desktop.html). La planche a été rendue et relue visuellement ; rendu HTML navigateur non testé (exécutable indisponible). Désignations génériques et cadres de média neutres ; aucun contenu exact privé ni preuve fictive. L'accueil doit être approuvé avant les autres maquettes.
+Voir [les maquettes desktop et le suivi](Design/Mockups/Desktop/README.md). Accueil v0.1 validé au niveau conception à 1440 px : [planche SVG](Design/Mockups/Desktop/accueil-desktop.svg) et [maquette HTML](Design/Mockups/Desktop/accueil-desktop.html). La planche a été rendue et relue visuellement ; rendu HTML navigateur non testé (exécutable indisponible). Désignations génériques et cadres de média neutres ; aucun contenu exact privé ni preuve fictive. Le propriétaire a validé l'introduction et les deux accès, la mise en avant du projet fédérateur, la sélection de deux réalisations, le profil/compétences et le contact (02.5.1). Les sources de la maquette restent inchangées ; la validation porte sur la composition, non les contenus exacts ou l'intégration. Prochaine étape : 02.5.2 — catalogues Jeu vidéo et Web.
 
 ## 8. Reprise
 
-02.1 à 02.4 terminées au niveau conception. 02.5 ouverte : valider ou retoucher l'accueil desktop v0.1, puis concevoir les catalogues Jeu vidéo et Web, étude fédératrice, fiche individuelle type, parcours, contact et état introuvable. Soumettre les maquettes à validation ; médias temporaires neutres uniquement lorsque les contenus autorisés manquent. Les choix chromatiques et typographiques validés constituent le socle. Le monogramme C v0.2 et ses déclinaisons restent acquis ; la signature indique la famille retenue mais son rendu avec la police réelle reste à vérifier. Le site reste inchangé. Ne pas intégrer les éléments dans le site avant les validations de design et d'implémentation prévues.
+02.1 à 02.4 terminées au niveau conception. 02.5 en cours : 02.5.1 — accueil desktop v0.1 validé. Reprendre en 02.5.2 — concevoir les catalogues Jeu vidéo et Web sur la base de la grille et des cartes communes, puis l'étude fédératrice, la fiche individuelle type, le parcours, le contact et l'état introuvable. Soumettre les maquettes à validation ; médias temporaires neutres uniquement lorsque les contenus autorisés manquent. Les choix chromatiques et typographiques validés constituent le socle. Le monogramme C v0.2 et ses déclinaisons restent acquis ; la signature indique la famille retenue mais son rendu avec la police réelle reste à vérifier. Le site reste inchangé. Ne pas intégrer les éléments dans le site avant les validations de design et d'implémentation prévues.
