@@ -1,8 +1,8 @@
 # Maquettes mobiles — session 02.6
 
-Version : 0.1.4  
+Version : 0.1.5  
 Date : 2026-12-29  
-Statut : 02.6.1 et 02.6.2 terminées au niveau conception ; 02.6.3 orientations validées, deux catalogues mobiles v0.1 réalisés, validation finale attendue.
+Statut : 02.6.1 et 02.6.2 terminées au niveau conception ; 02.6.3 terminée au niveau conception ; deux catalogues mobiles v0.1 validés sans modification.
 
 Références : [maquettes desktop validées](../Desktop/README.md), [design system v0.1.1](../../Design-System.md), [session 02](../../../Session-02-Visual-Design.md).
 
@@ -12,7 +12,7 @@ Références : [maquettes desktop validées](../Desktop/README.md), [design syst
 | --- | --- | --- |
 | 02.6.1 | Fondations et composants communs | v0.1 validée sans modification |
 | 02.6.2 | Accueil | v0.1 validée sans modification |
-| 02.6.3 | Catalogues Jeu vidéo et Web | v0.1 réalisées, à valider |
+| 02.6.3 | Catalogues Jeu vidéo et Web | v0.1 validées sans modification |
 | 02.6.4 | Étude fédératrice et fiche individuelle | À faire |
 | 02.6.5 | Parcours et Contact | À faire |
 | 02.6.6 | Page introuvable | À faire |
@@ -94,6 +94,6 @@ Le propriétaire valide explicitement les six points : introduction et accès au
 - Chromium Playwright indisponible (binaire absent) ; aucun contrôle de rendu HTML, dimensions calculées, débordements, navigation réelle, clavier natif, zoom, tactile, accessibilité ou performance revendiqué. À compléter en 02.6.7 et à l’intégration.
 - Désignations génériques publiques reprises et médias neutres explicitement libellés, aucune preuve ni contribution nouvelle affirmée. Technologies existantes à vérifier ; aucun lien externe, média non autorisé, contenu privé ou changement de code applicatif / déploiement.
 
-### Validation finale attendue — 02.6.3
+### Validation finale — 02.6.3
 
-Valider les deux compositions, les ordres, la carte transversale, l’adaptation des cartes et la cohérence de navigation et d’espacement. Après accord, 02.6.4 — étude fédératrice et fiche individuelle.
+Le propriétaire valide explicitement les six points : maquette mobile du catalogue Jeu vidéo, maquette mobile du catalogue Web, présentation et ordre des projets, adaptation des cartes et de la grille, application RPG web transversale, navigation et cohérence visuelle. Aucune modification demandée. Les quatre sources SVG et HTML restent inchangées. Aucun nouvel essai HTML n’est rapporté pour cette étape ; les contrôles de rendu navigateur, responsive, clavier et accessibilité restent à effectuer. Prochaine étape : 02.6.4 — étude fédératrice et fiche individuelle.
