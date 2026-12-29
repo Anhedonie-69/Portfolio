@@ -1,7 +1,7 @@
 # Session 02 — Design et identité visuelle
 
-Version : 0.1.34  
-Statut : 02.1–02.6 terminées au niveau conception ; huit compositions desktop, huit compositions mobiles et composants communs validés ; clôture 02.6 actée ; 02.7 synthèse produite, validation finale attendue  
+Version : 0.1.35  
+Statut : session 02 clôturée au niveau conception ; étapes 02.1–02.7, huit compositions desktop, huit compositions mobiles, composants communs et Design-Handoff validés par le propriétaire  
 Date : 2026-12-29  
 Référence de départ : 624a9b324eb6302d21d988e6aa84dc84ff14e22f
 
@@ -9,7 +9,7 @@ Référence de départ : 624a9b324eb6302d21d988e6aa84dc84ff14e22f
 
 Développer une identité visuelle originale, professionnelle et adaptée aux deux domaines, à partir de la [vision validée](Project-Vision.md) et du [cahier des charges v1.0.0](Functional-Requirements.md). Le cahier des charges et les décisions de la [session 01](Session-01-Functional-Design.md) priment sur les hypothèses fonctionnelles historiques de la vision.
 
-Le jeu vidéo est prioritaire, le web reste visible. La direction générale hybride tech moderne et studio créatif ainsi que la modernisation du monogramme BM sont déjà approuvées. Le design détaillé reste à valider. Le portfolio ne doit ni imiter l'identité d'un studio existant, ni devenir une interface de jeu ou un tableau de bord au détriment de la lecture.
+Le jeu vidéo est prioritaire, le web reste visible. La direction générale hybride tech moderne et studio créatif ainsi que la modernisation du monogramme BM sont déjà approuvées. Le design détaillé est validé au niveau conception. Le portfolio ne doit ni imiter l'identité d'un studio existant, ni devenir une interface de jeu ou un tableau de bord au détriment de la lecture.
 
 Ne pas modifier le site, créer le socle React, publier des médias privés ou changer l'hébergement pendant cette session. Les visuels temporaires servant à explorer une composition sont identifiés comme tels ; ils ne sont pas des captures ou des preuves.
 
@@ -23,7 +23,7 @@ Ne pas modifier le site, créer le socle React, publier des médias privés ou c
 | 02.4 | Design system | Espacements, grilles, composants, états focus/hover/actif, médias et interactions | Terminée — choix de conception validés par le propriétaire |
 | 02.5 | Maquettes desktop | Accueil, catalogues, fiche fédératrice, fiche individuelle, parcours et contact ; état introuvable | Terminée au niveau conception — huit compositions v0.1 validées |
 | 02.6 | Maquettes mobile | Adaptations des pages et de la navigation ; vérification aux largeurs cibles | Terminée au niveau conception — clôture validée par le propriétaire ; contrôles complémentaires reportés à l’intégration |
-| 02.7 | Validation et clôture | Charte et maquettes approuvées, contrôles documentés et point de reprise pour le socle | En cours — Design-Handoff v0.1.0 produit, validation finale attendue |
+| 02.7 | Validation et clôture | Charte et maquettes approuvées, contrôles documentés et point de reprise pour le socle | Terminée — Design-Handoff v0.1.1 et clôture validés |
 
 ## 3. Étape 02.1 — Direction artistique validée
 
@@ -255,6 +255,8 @@ Voir [les maquettes desktop et le suivi](Design/Mockups/Desktop/README.md). Accu
 
 ## 10. Étape 02.7 — Transmission et validation générale
 
-Les six orientations préliminaires 02.7 sont validées par le propriétaire : consolidation de l’identité et conservation du design system, des seize compositions et composants v0.1 sans modification ; création du document de transmission ; maintien des points A01–A05 et report des contrôles complémentaires ; préparation de la session 03. Le Design-Handoff v0.1.0 rassemble les références, jetons, conventions, inventaire, exigences d’intégration, résultats et limites, et décisions techniques ouvertes. Les 41 fichiers de référence (sept SVG de monogramme, 32 SVG/HTML des seize compositions et deux sources de composants mobiles) ont été vérifiés présents au commit de référence, sans modification ni nouveau test de rendu. Aucun code applicatif, dépendance, route, paramètre de déploiement ou contenu privé ajouté. Validation finale du document et clôture de la session 02 attendues.
+Les six orientations préliminaires 02.7 sont validées par le propriétaire : consolidation de l’identité et conservation du design system, des seize compositions et composants v0.1 sans modification ; création du document de transmission ; maintien des points A01–A05 et report des contrôles complémentaires ; préparation de la session 03. Le Design-Handoff v0.1.0 rassemble les références, jetons, conventions, inventaire, exigences d’intégration, résultats et limites, et décisions techniques ouvertes. Les 41 fichiers de référence (sept SVG de monogramme, 32 SVG/HTML des seize compositions et deux sources de composants mobiles) ont été vérifiés présents au commit de référence, sans modification ni nouveau test de rendu. Aucun code applicatif, dépendance, route, paramètre de déploiement ou contenu privé ajouté. Validation finale du document et clôture de la session 02 reçues le 2026-12-29 (voir décision de clôture ci-dessous).
 
-Voir [Design-Handoff.md](Design/Design-Handoff.md). Les documents de conception et les sources SVG/HTML sont inchangés ; le rapport de contrôle v0.1.2 reste la référence pour les résultats et limites. Après validation explicite du propriétaire, clôturer 02 puis ouvrir 03 afin de déterminer le socle détaillé avant d’initialiser l’application.
+Voir [Design-Handoff.md](Design/Design-Handoff.md). Les documents de conception et les sources SVG/HTML sont inchangés ; le rapport de contrôle v0.1.2 reste la référence pour les résultats et limites. La validation explicite du propriétaire est reçue ; 02 est clôturée, 03 reste à ouvrir afin de déterminer le socle détaillé avant d’initialiser l’application.
+
+**Validation finale 02.7 et clôture de la session 02 — 2026-12-29 :** Le propriétaire valide explicitement les six points : synthèse de l’identité visuelle et références graphiques ; conservation du design system et des seize compositions ; document Design-Handoff.md ; transfert des points de vigilance A01–A05 et des contrôles complémentaires ; point de reprise et décisions ouvertes pour la session 03 ; clôture générale de la session 02. Aucune remarque ni modification demandée. La session 02 est officiellement clôturée au niveau conception. Le Design-Handoff v0.1.1 consigne cette validation ; ses prescriptions techniques et visuelles sont inchangées. Les seize compositions, composants communs et autres sources graphiques restent inchangés. Aucun nouveau contrôle de rendu ou essai navigateur, build, code applicatif, dépendance, route ni paramètre de déploiement n’est ajouté. Les limites du rapport de contrôle v0.1.2 et les points A01–A05 restent applicables à l’intégration. Prochaine session : 03 — socle et implémentation ; ouverture et décisions structurantes à valider avant initialisation.

@@ -1,8 +1,8 @@
 # Design-Handoff — Studio logiciel
 
-Version : 0.1.0  
+Version : 0.1.1  
 Date : 2026-12-29  
-Statut : synthèse produite sur orientations 02.7 approuvées ; validation finale et clôture de la session 02 attendues  
+Statut : document validé par le propriétaire le 2026-12-29 ; session 02 clôturée au niveau conception  
 Branche : `feature/portfolio-redesign`  
 Référence examinée : `1bba1345ea847591a452b33f989b0838061d51a3`
 
@@ -186,4 +186,6 @@ L’ordre détaillé de la session 03 sera proposé et validé à son ouverture.
 
 Les six choix préliminaires ont été validés par le propriétaire : consolidation de l’identité visuelle sans modification ; conservation du design system et conventions ; conservation des seize compositions et composants ; création du présent document ; transfert des points de vigilance et des contrôles ; préparation du point de reprise de la session 03.
 
-Vérification de cette synthèse : consultation des documents approuvés et vérification de la présence des 41 fichiers sources référencés au commit de référence (7 monogrammes/planche, 32 SVG/HTML des compositions, 2 sources des composants). Aucun nouveau test de rendu, aucune modification des maquettes ou du code. Soumettre la synthèse et la clôture définitive de la session 02 à la validation explicite du propriétaire avant ouverture de la session 03.
+Vérification de cette synthèse : consultation des documents approuvés et vérification de la présence des 41 fichiers sources référencés au commit de référence (7 monogrammes/planche, 32 SVG/HTML des compositions, 2 sources des composants). Aucun nouveau test de rendu, aucune modification des maquettes ou du code. La synthèse et la clôture définitive de la session 02 ont reçu la validation explicite du propriétaire ; la session 03 reste à ouvrir.
+
+**Validation finale 02.7 et clôture de la session 02 — 2026-12-29 :** Le propriétaire valide explicitement les six points : synthèse de l’identité visuelle et références graphiques ; conservation du design system et des seize compositions ; document Design-Handoff.md ; transfert des points de vigilance A01–A05 et des contrôles complémentaires ; point de reprise et décisions ouvertes pour la session 03 ; clôture générale de la session 02. Aucune remarque ni modification demandée. La session 02 est officiellement clôturée au niveau conception. Le Design-Handoff v0.1.1 consigne cette validation ; ses prescriptions techniques et visuelles sont inchangées. Les seize compositions, composants communs et autres sources graphiques restent inchangés. Aucun nouveau contrôle de rendu ou essai navigateur, build, code applicatif, dépendance, route ni paramètre de déploiement n’est ajouté. Les limites du rapport de contrôle v0.1.2 et les points A01–A05 restent applicables à l’intégration. Prochaine session : 03 — socle et implémentation ; ouverture et décisions structurantes à valider avant initialisation.
