@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="1146" viewBox="0 0 360 1146" role="img" aria-labelledby="title desc"><title id="title">Contact — maquette mobile v0.1</title><desc id="desc">Maquette fixe à 360 pixels. Informations à vérifier, liens locaux illustratifs.</desc><rect width="360" height="1146" fill="#111720"/>
+<rect x="0" y="0" width="360" height="44" rx="0" fill="#223142"/>
+<text x="180" y="18" font-family="Inter, sans-serif" font-size="13" fill="#B5BFCE" font-weight="400" text-anchor="middle">Maquette Contact mobile v0.1</text>
+<text x="180" y="34" font-family="Inter, sans-serif" font-size="12" fill="#B5BFCE" font-weight="400" text-anchor="middle">Informations à vérifier</text>
+<g transform="translate(16 56) scale(.3125)"><path fill="#62D9E8" d="M8 21H44V29H16V57H8Z M120 107H84V99H112V71H120Z"/><path fill="#F2F4F7" fill-rule="evenodd" d="M22 41H46L60 53V59L54 64L60 69V75L48 87H22Z M32 50V60H44L50 56V54L45 50Z M32 68V78H45L50 73V72L45 68Z"/><path fill="#F2F4F7" d="M66 41H76L86 55L96 41H106V87H96V58L86 72L76 58V87H66Z"/></g>
+<text x="64" y="82" font-family="Space Grotesk, sans-serif" font-size="16" fill="#F2F4F7" font-weight="600" text-anchor="start">Bruno Martignat</text>
+<rect x="252" y="54" width="92" height="44" rx="8" fill="#111720" stroke="#74889E"/>
+<path d="M265 70L280 70" stroke="#F2F4F7" stroke-width="1.8" fill="none"/>
+<path d="M265 76L280 76" stroke="#F2F4F7" stroke-width="1.8" fill="none"/>
+<path d="M265 82L280 82" stroke="#F2F4F7" stroke-width="1.8" fill="none"/>
+<text x="288" y="81" font-family="Inter, sans-serif" font-size="15" fill="#F2F4F7" font-weight="600" text-anchor="start">Menu</text>
+<path d="M0 108L360 108" stroke="#39495A" stroke-width="1" fill="none"/>
+<text x="16" y="174" font-family="Space Grotesk, sans-serif" font-size="34" fill="#F2F4F7" font-weight="700" text-anchor="start">Contact</text>
+<text x="16" y="215" font-family="Inter, sans-serif" font-size="17" fill="#B5BFCE" font-weight="400" text-anchor="start">Pour échanger autour de mon parcours,</text>
+<text x="16" y="242" font-family="Inter, sans-serif" font-size="17" fill="#B5BFCE" font-weight="400" text-anchor="start">de mes réalisations ou d’une</text>
+<text x="16" y="269" font-family="Inter, sans-serif" font-size="17" fill="#B5BFCE" font-weight="400" text-anchor="start">opportunité professionnelle.</text>
+<text x="16" y="321.5" font-family="Inter, sans-serif" font-size="15" fill="#62D9E8" font-weight="600" text-anchor="start">Consulter mon parcours →</text>
+<rect x="16" y="371" width="328" height="366" rx="12" fill="#1A2532" stroke="#39495A"/>
+<text x="33" y="414" font-family="Space Grotesk, sans-serif" font-size="26" fill="#F2F4F7" font-weight="600" text-anchor="start">Me contacter</text>
+<path d="M33 436L327 436" stroke="#39495A" stroke-width="1" fill="none"/>
+<rect x="33" y="452" width="40" height="40" rx="8" fill="#223142"/>
+<g transform="translate(41 460)" stroke="#62D9E8" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g>
+<text x="85" y="470" font-family="Space Grotesk, sans-serif" font-size="18" fill="#F2F4F7" font-weight="600" text-anchor="start">Courriel professionnel</text>
+<text x="85" y="492" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Adresse professionnelle à vérifier et</text>
+<text x="85" y="513" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">autoriser.</text>
+<path d="M33 536L327 536" stroke="#39495A" stroke-width="1" fill="none"/>
+<rect x="33" y="552" width="40" height="40" rx="8" fill="#223142"/>
+<g transform="translate(41 560)" stroke="#62D9E8" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3"/><path d="M5 20v-2a7 7 0 0 1 14 0v2"/></g>
+<text x="85" y="570" font-family="Space Grotesk, sans-serif" font-size="18" fill="#F2F4F7" font-weight="600" text-anchor="start">Profil professionnel</text>
+<text x="85" y="592" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Lien vers un profil public à vérifier</text>
+<text x="85" y="613" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">et autoriser.</text>
+<path d="M33 636L327 636" stroke="#39495A" stroke-width="1" fill="none"/>
+<rect x="33" y="652" width="40" height="40" rx="8" fill="#223142"/>
+<g transform="translate(41 660)" stroke="#62D9E8" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-14-4 16"/></g>
+<text x="85" y="670" font-family="Space Grotesk, sans-serif" font-size="18" fill="#F2F4F7" font-weight="600" text-anchor="start">GitHub</text>
+<text x="85" y="692" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Accès aux réalisations et dépôts</text>
+<text x="85" y="713" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">publics approuvés.</text>
+<text x="16" y="795.5" font-family="Inter, sans-serif" font-size="15" fill="#62D9E8" font-weight="600" text-anchor="start">← Retour à l’accueil</text>
+<text x="16" y="843.5" font-family="Inter, sans-serif" font-size="15" fill="#62D9E8" font-weight="600" text-anchor="start">Découvrir les projets jeu vidéo →</text>
+<text x="16" y="891.5" font-family="Inter, sans-serif" font-size="15" fill="#62D9E8" font-weight="600" text-anchor="start">Découvrir les projets web →</text>
+<path d="M0 961L360 961" stroke="#39495A" stroke-width="1" fill="none"/>
+<g transform="translate(16 985) scale(.3125)"><path fill="#62D9E8" d="M8 21H44V29H16V57H8Z M120 107H84V99H112V71H120Z"/><path fill="#F2F4F7" fill-rule="evenodd" d="M22 41H46L60 53V59L54 64L60 69V75L48 87H22Z M32 50V60H44L50 56V54L45 50Z M32 68V78H45L50 73V72L45 68Z"/><path fill="#F2F4F7" d="M66 41H76L86 55L96 41H106V87H96V58L86 72L76 58V87H66Z"/></g>
+<text x="64" y="1011" font-family="Space Grotesk, sans-serif" font-size="16" fill="#F2F4F7" font-weight="600" text-anchor="start">Bruno Martignat</text>
+<text x="16" y="1060" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Jeu vidéo</text>
+<text x="188" y="1060" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Web</text>
+<text x="16" y="1104" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Parcours</text>
+<text x="188" y="1104" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Contact</text>
+</svg>

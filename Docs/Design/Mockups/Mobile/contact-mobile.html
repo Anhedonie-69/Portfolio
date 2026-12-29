@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact mobile — Session 02.6.5 v0.1</title>
+<style>
+:root{color-scheme:dark;--bg:#111720;--surface:#1A2532;--raised:#223142;--text:#F2F4F7;--muted:#B5BFCE;--cyan:#62D9E8;--hover:#8BE7F1;--amber:#DBAC70;--border:#39495A;--control:#74889E;--head:"Space Grotesk",system-ui,sans-serif;--body:"Inter",system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.65 var(--body)}
+[hidden]{display:none!important}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:var(--head);letter-spacing:-.025em;overflow-wrap:anywhere}
+h1{font-size:2.125rem;line-height:1.15;font-weight:700}h2{font-size:1.625rem;line-height:1.25;font-weight:600}h3{font-size:1.3125rem;line-height:1.3;font-weight:600}
+a{color:var(--cyan);text-underline-offset:4px}a:hover{color:var(--hover)}a,button{transition:background-color 150ms,color 150ms,border-color 150ms}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.wrap{width:min(calc(100% - 32px),1248px);margin-inline:auto}
+.skip{position:absolute;left:16px;top:8px;z-index:10;background:var(--bg);padding:12px 16px;transform:translateY(-200%)}.skip:focus{transform:none}
+.preview-note{padding:8px 16px;background:var(--raised);border-bottom:1px solid var(--border);font-size:.875rem;line-height:1.5;color:var(--muted);text-align:center}
+.site-header{position:static;background:var(--bg);border-bottom:1px solid var(--border)}
+.header-row{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:8px;min-width:0;min-height:44px;color:var(--text);font:600 1rem/1.25 var(--head);text-decoration:none}
+.brand svg{flex:none;width:40px;height:40px}
+.brand span{overflow-wrap:anywhere}
+.menu-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;flex:none;min-height:44px;min-width:44px;padding:8px 12px;color:var(--text);background:transparent;border:1px solid var(--control);border-radius:8px;font:600 .9375rem/1.4 var(--body);cursor:pointer}
+.menu-toggle:hover{background:var(--raised)}
+.menu-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.site-nav{display:grid;gap:4px;padding-block:0 12px}
+.site-nav a{display:flex;align-items:center;min-height:44px;padding:8px 12px;text-decoration:none;color:var(--muted);font-weight:600;border-left:2px solid transparent;border-radius:4px}
+.site-nav a:hover,.site-nav a[aria-current="page"]{background:var(--surface);color:var(--cyan)}
+.site-nav a[aria-current="page"]{border-left-color:var(--cyan);text-decoration:underline}
+main{padding-block:32px 48px}
+.intro{font-size:1.0625rem;line-height:1.6;color:var(--muted);margin-top:16px;max-width:65ch}
+section{margin-top:48px;scroll-margin-top:16px}
+section>h2{margin-bottom:16px}
+.actions{display:flex;flex-direction:column;gap:12px}
+.action{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:12px 16px;border:1px solid var(--control);border-radius:8px;text-align:center;text-decoration:none;font-size:.9375rem;font-weight:600;line-height:1.4}
+.primary{border-color:var(--cyan);background:var(--cyan);color:var(--bg)}
+.primary:hover{background:var(--hover);color:var(--bg)}
+.secondary{color:var(--text)}.secondary:hover{background:var(--raised);color:var(--text)}
+.project-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.project{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:16px;min-width:0}
+.media{aspect-ratio:16/9;border:1px dashed var(--control);border-radius:12px;background:var(--bg);display:grid;place-content:center;text-align:center;padding:12px;gap:4px}
+.media svg{width:28px;height:28px;stroke:var(--muted);fill:none;stroke-width:1.5;justify-self:center}
+.media strong{font-size:1rem;font-weight:600;line-height:1.4}
+.media small{font-size:.875rem;color:var(--muted);line-height:1.5}
+.meta,.tech{display:flex;align-items:center;flex-wrap:wrap;gap:8px;color:var(--muted);font-size:.875rem;line-height:1.5}
+.tag,.tech span{border:1px solid var(--border);border-radius:6px;padding:4px 8px}
+.tag{background:var(--raised)}.project p{color:var(--muted)}
+.card-link{display:flex;align-items:center;min-height:44px;gap:8px;border-top:1px solid var(--border);padding-top:8px;margin-top:auto;font-size:.9375rem;font-weight:600;text-decoration:none}
+.card-link:hover{text-decoration:underline}
+.footer-links{padding:0;margin:0;list-style:none}
+.site-footer{border-top:1px solid var(--border);padding-block:24px;color:var(--muted)}
+.site-footer .brand{margin-bottom:8px}
+.footer-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+.footer-links a{display:flex;align-items:center;min-height:44px;color:var(--muted);font-size:.875rem;text-decoration:none}
+.footer-links a:hover{color:var(--cyan);text-decoration:underline}
+@media(min-width:768px){.wrap{width:min(calc(100% - 48px),1248px)}section{margin-top:64px}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.project{padding:24px}.actions{flex-direction:row;flex-wrap:wrap}.site-footer .footer-links{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:1024px){.wrap{width:min(calc(100% - 64px),1248px)}.site-header{position:sticky;top:0;z-index:5}.header-layout{display:flex;align-items:center;justify-content:space-between;gap:24px}.header-row{min-height:72px}.menu-toggle{display:none}.site-nav,.site-nav[hidden]{display:flex!important;padding:0;gap:16px}.site-nav a{border-left:0;border-bottom:2px solid transparent;padding-inline:4px;border-radius:0}.site-nav a[aria-current="page"]{border-bottom-color:var(--cyan);background:transparent}h1{font-size:3rem}h2{font-size:2rem}h3{font-size:1.5rem}.intro{font-size:1.125rem}section,.detail{scroll-margin-top:88px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+/* Accueil : composition mobile d'abord. */
+.hero .actions{margin-top:24px}
+.hero .intro{margin-top:16px}
+.warm{color:var(--amber)}
+.feature{border-radius:16px}
+.feature-copy,.profile{display:flex;flex-direction:column;gap:16px;min-width:0}
+.profile p,.skill p,.contact p{color:var(--muted)}
+.skill-list{margin-top:24px;border-top:1px solid var(--border)}
+.skill{display:grid;gap:4px;padding-block:16px;border-bottom:1px solid var(--border)}
+.skill h3{font-size:1.3125rem;line-height:1.3}
+.skill p{font-size:.9375rem}
+.skill a{display:flex;align-items:center;min-height:44px;gap:8px;font-size:.9375rem;font-weight:600;line-height:1.4;overflow-wrap:anywhere}
+.contact{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:24px 16px;display:flex;flex-direction:column;gap:24px}
+.contact h2{margin-bottom:8px}
+[tabindex="-1"]{scroll-margin-block-start:16px}
+@media(min-width:768px){.hero .intro{margin-top:0}.hero{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:center}.profile-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.skill-list{margin-top:0}.contact{padding:24px;flex-direction:row;align-items:center;justify-content:space-between}.contact .action{flex:none}}
+@media(min-width:1024px){.feature{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:center;gap:32px}.feature .media{grid-column:2;grid-row:1}.feature-copy{grid-column:1;grid-row:1}.hero{gap:48px}.profile-grid{gap:48px}[tabindex="-1"]{scroll-margin-block-start:88px}}
+
+/* Parcours et Contact — composition mobile d'abord. */
+.page-intro .role{font:600 1.125rem/1.4 var(--head);color:var(--cyan);margin-top:8px}
+.page-intro .intro{margin-top:16px}
+.qualification,.next,.contact-panel{border:1px solid var(--border);border-radius:12px;background:var(--surface);padding:16px}
+.qualification{display:grid;gap:16px}.qualification .tag{display:inline-block;font-size:.875rem;line-height:1.5;color:var(--muted);max-width:100%;overflow-wrap:anywhere}
+.qualification h3{margin-top:12px}.qualification p,.section-sub,.timeline p,.next p,.channel p{color:var(--muted)}
+.section-sub{margin-bottom:16px}
+.skillcard .card-link{overflow-wrap:anywhere;flex-wrap:wrap}
+.timeline{list-style:none;padding:0 0 0 24px;margin:0;position:relative}
+.timeline::before{content:"";position:absolute;left:5px;top:10px;bottom:16px;border-left:1px solid var(--control)}
+.timeline li{position:relative;display:grid;gap:8px;padding:0 0 24px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;width:11px;height:11px;border-radius:50%;background:var(--cyan);left:-24px;top:6px;border:2px solid var(--bg)}
+.timeline-meta .kind{font-size:.875rem;font-weight:600;color:var(--cyan)}
+.timeline-meta p{font-size:.875rem;line-height:1.5}
+.next{display:flex;flex-direction:column;gap:24px;padding:24px 16px}
+.next h2{margin-bottom:8px}
+.context-link{display:flex;align-items:center;min-height:44px;font-size:.9375rem;font-weight:600;line-height:1.4;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:4px;padding-block:8px}
+.contact-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+.contact-layout .context-link{margin-top:16px}
+.contact-panel{margin:0}.contact-panel h2{margin-bottom:16px}
+.channel{display:grid;grid-template-columns:40px minmax(0,1fr);align-items:start;gap:12px;padding:16px 0;border-top:1px solid var(--border)}
+.channel:last-child{padding-bottom:0}
+.glyph{width:40px;height:40px;border-radius:8px;background:var(--raised);display:grid;place-items:center}
+.glyph svg{width:22px;height:22px;fill:none;stroke:var(--cyan);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.channel h3{font-size:1.125rem;line-height:1.3;margin-bottom:4px}.channel p{font-size:.875rem;line-height:1.5}
+.contact-closing{margin-top:32px;display:grid;gap:4px}
+@media(min-width:768px){.page-intro,.contact-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:24px}.page-intro .intro{margin-top:0}.qualification,.contact-panel{padding:24px}.next{padding:24px}.contact-closing{display:flex;flex-wrap:wrap;gap:16px}}
+@media(min-width:1024px){.page-intro,.contact-layout{gap:48px}.qualification{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:24px}.next{flex-direction:row;align-items:center;justify-content:space-between}.next .actions{flex:none}.contact-page{padding-block:64px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="preview-note">Maquette Contact v0.1 · liens locaux illustratifs, informations à vérifier</div>
+<header class="site-header">
+<div class="wrap header-layout">
+  <div class="header-row">
+    <a class="brand" href="accueil-mobile.html" aria-label="Accueil">
+      <svg viewBox="0 0 128 128" aria-hidden="true"><path fill="#62D9E8" d="M8 21H44V29H16V57H8Z M120 107H84V99H112V71H120Z"/><path fill="#F2F4F7" fill-rule="evenodd" d="M22 41H46L60 53V59L54 64L60 69V75L48 87H22Z M32 50V60H44L50 56V54L45 50Z M32 68V78H45L50 73V72L45 68Z"/><path fill="#F2F4F7" d="M66 41H76L86 55L96 41H106V87H96V58L86 72L76 58V87H66Z"/></svg>
+      <span>Bruno Martignat</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path id="menu-icon" d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label">Menu</span>
+    </button>
+  </div>
+  <nav class="site-nav" id="navigation" aria-label="Navigation principale" hidden>
+    <a href="accueil-mobile.html">Accueil</a>
+    <a href="catalogue-jeu-video-mobile.html">Jeu vidéo</a>
+    <a href="catalogue-web-mobile.html">Web</a>
+    <a href="parcours-mobile.html">Parcours</a>
+    <a href="#contact" aria-current="page">Contact</a>
+  </nav>
+</div>
+</header>
+<main id="contenu" class="wrap contact-page" tabindex="-1">
+  <div id="contact" class="contact-layout" tabindex="-1">
+    <div><h1>Contact</h1><p class="intro">Pour échanger autour de mon parcours, de mes réalisations ou d’une opportunité professionnelle.</p><a class="context-link" href="parcours-mobile.html">Consulter mon parcours <span aria-hidden="true">→</span></a></div>
+    <section class="contact-panel" aria-labelledby="canaux"><h2 id="canaux">Me contacter</h2><div class="channel"><div class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div><div><h3>Courriel professionnel</h3><p>Adresse professionnelle à vérifier et autoriser.</p></div></div><div class="channel"><div class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M5 20v-2a7 7 0 0 1 14 0v2"/></svg></div><div><h3>Profil professionnel</h3><p>Lien vers un profil public à vérifier et autoriser.</p></div></div><div class="channel"><div class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-14-4 16"/></svg></div><div><h3>GitHub</h3><p>Accès aux réalisations et dépôts publics approuvés.</p></div></div></section>
+  </div>
+  <nav class="contact-closing" aria-label="Navigation contextuelle">
+    <a class="context-link" href="accueil-mobile.html">← Retour à l’accueil</a>
+    <a class="context-link" href="catalogue-jeu-video-mobile.html">Découvrir les projets jeu vidéo →</a>
+    <a class="context-link" href="catalogue-web-mobile.html">Découvrir les projets web →</a>
+  </nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="brand" href="accueil-mobile.html" aria-label="Accueil">
+      <svg viewBox="0 0 128 128" aria-hidden="true"><path fill="#62D9E8" d="M8 21H44V29H16V57H8Z M120 107H84V99H112V71H120Z"/><path fill="#F2F4F7" fill-rule="evenodd" d="M22 41H46L60 53V59L54 64L60 69V75L48 87H22Z M32 50V60H44L50 56V54L45 50Z M32 68V78H45L50 73V72L45 68Z"/><path fill="#F2F4F7" d="M66 41H76L86 55L96 41H106V87H96V58L86 72L76 58V87H66Z"/></svg><span>Bruno Martignat</span>
+    </a>
+    <nav aria-label="Navigation de pied de page"><ul class="footer-links">
+      <li><a href="catalogue-jeu-video-mobile.html">Jeu vidéo</a></li><li><a href="catalogue-web-mobile.html">Web</a></li>
+      <li><a href="parcours-mobile.html">Parcours</a></li><li><a href="#contact">Contact</a></li>
+    </ul></nav>
+  </div>
+</footer>
+<script>
+(() => {
+  const button = document.querySelector('.menu-toggle');
+  const nav = document.getElementById('navigation');
+  const label = document.getElementById('menu-label');
+  const icon = document.getElementById('menu-icon');
+  const desktop = matchMedia('(min-width:1024px)');
+  const expanded = () => button.getAttribute('aria-expanded') === 'true';
+  function setOpen(open, returnFocus = false) {
+    button.setAttribute('aria-expanded', String(open));
+    label.textContent = open ? 'Fermer' : 'Menu';
+    icon.setAttribute('d', open ? 'M6 6l12 12M18 6 6 18' : 'M4 6h16M4 12h16M4 18h16');
+    nav.hidden = !desktop.matches && !open;
+    if (returnFocus && !desktop.matches) button.focus();
+  }
+  button.addEventListener('click', () => setOpen(!expanded()));
+  document.querySelector('.site-header').addEventListener('keydown', event => {
+    if (event.key === 'Escape' && expanded() && !desktop.matches) {
+      event.preventDefault(); setOpen(false, true);
+    }
+  });
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', event => {
+      if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      const target = document.getElementById(link.hash.slice(1));
+      if (!target) return;
+      // These are anchors in a single sample document, not simulated route changes.
+      if (expanded() && !desktop.matches) setOpen(false);
+      // A focused destination avoids leaving keyboard focus on a now-hidden link.
+      target.focus({preventScroll:true});
+    });
+  });
+  desktop.addEventListener('change', () => {
+    const focusInMenu = nav.contains(document.activeElement);
+    const focusOnToggle = document.activeElement === button;
+    setOpen(false, focusInMenu && !desktop.matches);
+    if (desktop.matches && focusOnToggle) nav.querySelector('a').focus();
+  });
+  setOpen(false);
+})();
+</script>
+</body>
+</html>

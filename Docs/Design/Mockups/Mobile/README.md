@@ -1,8 +1,8 @@
 # Maquettes mobiles — session 02.6
 
-Version : 0.1.7  
+Version : 0.1.8  
 Date : 2026-12-29  
-Statut : 02.6.1 à 02.6.3 terminées au niveau conception ; 02.6.4 terminée au niveau conception ; étude et fiche mobiles v0.1 validées sans modification.
+Statut : 02.6.1 à 02.6.4 validées au niveau conception ; 02.6.5 orientations validées, Parcours et Contact v0.1 produits, validation finale attendue.
 
 Références : [maquettes desktop validées](../Desktop/README.md), [design system v0.1.1](../../Design-System.md), [session 02](../../../Session-02-Visual-Design.md).
 
@@ -14,7 +14,7 @@ Références : [maquettes desktop validées](../Desktop/README.md), [design syst
 | 02.6.2 | Accueil | v0.1 validée sans modification |
 | 02.6.3 | Catalogues Jeu vidéo et Web | v0.1 validées sans modification |
 | 02.6.4 | Étude fédératrice et fiche individuelle | v0.1 validées sans modification |
-| 02.6.5 | Parcours et Contact | À faire |
+| 02.6.5 | Parcours et Contact | v0.1 produites — validation finale attendue |
 | 02.6.6 | Page introuvable | À faire |
 | 02.6.7 | Contrôles et clôture des maquettes mobiles | À faire |
 
@@ -124,3 +124,28 @@ Le propriétaire valide explicitement les six points : maquette mobile du catalo
 ### Validation finale — 02.6.4
 
 Le propriétaire valide explicitement les six points : étude fédératrice mobile, fiche individuelle mobile, métadonnées et sommaire intégré, schéma vertical et blocs techniques, preuves, limites et perspectives, navigation contextuelle et cohérence visuelle. Aucune modification demandée. Les quatre sources SVG et HTML restent inchangées. Aucun nouvel essai HTML n’est rapporté pour cette étape ; les contrôles de rendu navigateur, responsive, clavier et accessibilité restent à effectuer. Prochaine étape : 02.6.5 — Parcours et Contact.
+
+## 02.6.5 — Parcours et Contact mobiles v0.1
+
+- [Parcours — planche SVG](parcours-mobile.svg) (360 × 3040 px) et [prototype HTML](parcours-mobile.html).
+- [Contact — planche SVG](contact-mobile.svg) (360 × 1146 px) et [prototype HTML](contact-mobile.html).
+
+### Orientations validées et composition
+
+1. Introduction et qualification : positionnement développeur logiciel junior, qualification en développement web dans un panneau distinct ; intitulé officiel, organisme et période à confirmer. Aucun CV public.
+2. Compétences : quatre groupes (jeu vidéo, web, conception logicielle, méthodes et outils), cartes en colonne unique à 360 px, liens locaux vers les réalisations illustratives. Deux colonnes préparées à partir de 768 px.
+3. Chronologie : trois catégories à renseigner (formation, projet personnel, expérience professionnelle), repères et ligne verticale. Il ne s’agit pas d’une chronologie factuelle ; périodes et ordre définitif à vérifier.
+4. Contact : introduction courte, trois canaux indicatifs (courriel, profil professionnel, GitHub), sans formulaire, données de contact supplémentaires ni lien externe. Les blocs de canaux sont non interactifs et n'affichent pas de flèche de lien, par choix de conception pour ne pas simuler une action indisponible.
+5. Navigation contextuelle et composants : en-tête, pied de page et script du menu communs ; accès locaux aux deux catalogues, parcours, contact, accueil, étude et fiche illustrative. Les autres prototypes validés ne sont pas modifiés ; ce n’est pas le routage final.
+6. Rythme et adaptation : marge de 16 px, cartes espacées de 16 px et grandes sections de 48 px ; pile mobile, compositions adaptées par CSS aux largeurs supérieures et contrôles complémentaires prévus.
+
+### Contrôles et limites
+
+- SVG analysés comme XML, rendus à 360 px avec Inkscape, relus visuellement. Les planches ne sont pas des captures du HTML ; hauteurs dépendantes du contenu et des polices finales.
+- HTML analysés : un H1 chacun, identifiants uniques, état courant dans la navigation, liens locaux et ancres résolus, quatre groupes de compétences, trois catégories de chronologie, trois canaux non interactifs, aucun formulaire. Syntaxe JS et logique du menu vérifiées sur DOM simulé ; script identique à l’accueil mobile.
+- Chromium Playwright indisponible (binaire absent) : aucun rendu HTML, test réel clavier/focus/tactile, ni vérification multi-largeurs, contrastes, zoom et débordements revendiqués. Contrôles à compléter en 02.6.7 et à l’intégration.
+- Contenus de référence génériques, aucun CV, coordonnées, dates factuelles, sources privées ni changements applicatifs ajoutés. Polices locales préférées si disponibles, repli système ; aucune dépendance réseau ajoutée.
+
+### État de validation
+
+Les six choix préliminaires sont explicitement validés. Les deux maquettes v0.1 sont soumises à validation finale ; étape suivante après validation : 02.6.6 — page introuvable.
