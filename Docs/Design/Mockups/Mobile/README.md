@@ -1,8 +1,8 @@
 # Maquettes mobiles — session 02.6
 
-Version : 0.1.5  
+Version : 0.1.6  
 Date : 2026-12-29  
-Statut : 02.6.1 et 02.6.2 terminées au niveau conception ; 02.6.3 terminée au niveau conception ; deux catalogues mobiles v0.1 validés sans modification.
+Statut : 02.6.1 à 02.6.3 terminées au niveau conception ; 02.6.4 orientations validées, étude et fiche mobiles v0.1 réalisées, validation finale attendue.
 
 Références : [maquettes desktop validées](../Desktop/README.md), [design system v0.1.1](../../Design-System.md), [session 02](../../../Session-02-Visual-Design.md).
 
@@ -13,7 +13,7 @@ Références : [maquettes desktop validées](../Desktop/README.md), [design syst
 | 02.6.1 | Fondations et composants communs | v0.1 validée sans modification |
 | 02.6.2 | Accueil | v0.1 validée sans modification |
 | 02.6.3 | Catalogues Jeu vidéo et Web | v0.1 validées sans modification |
-| 02.6.4 | Étude fédératrice et fiche individuelle | À faire |
+| 02.6.4 | Étude fédératrice et fiche individuelle | v0.1 réalisées, à valider |
 | 02.6.5 | Parcours et Contact | À faire |
 | 02.6.6 | Page introuvable | À faire |
 | 02.6.7 | Contrôles et clôture des maquettes mobiles | À faire |
@@ -97,3 +97,30 @@ Le propriétaire valide explicitement les six points : introduction et accès au
 ### Validation finale — 02.6.3
 
 Le propriétaire valide explicitement les six points : maquette mobile du catalogue Jeu vidéo, maquette mobile du catalogue Web, présentation et ordre des projets, adaptation des cartes et de la grille, application RPG web transversale, navigation et cohérence visuelle. Aucune modification demandée. Les quatre sources SVG et HTML restent inchangées. Aucun nouvel essai HTML n’est rapporté pour cette étape ; les contrôles de rendu navigateur, responsive, clavier et accessibilité restent à effectuer. Prochaine étape : 02.6.4 — étude fédératrice et fiche individuelle.
+
+## 02.6.4 — Étude fédératrice et fiche individuelle mobiles v0.1
+
+| Page | Planche SVG (360 px) | Prototype HTML autonome |
+| --- | --- | --- |
+| Étude fédératrice | [360 × 3553](etude-federatrice-mobile.svg) | [HTML](etude-federatrice-mobile.html) |
+| Fiche individuelle type | [360 × 3731](fiche-individuelle-mobile.svg) | [HTML](fiche-individuelle-mobile.html) |
+
+### Six orientations validées par le propriétaire
+
+1. Étude fédératrice : retour vers le catalogue, nature/état, titre et synthèse, action vers les réalisations puis média 16:9 neutre. Hiérarchie de page distincte de celle d’une carte catalogue.
+2. Vision et objectifs, axes de travail, quatre cartes textuelles (prototype, outil de données, travaux de conception, application RPG web), démarche et preuves, état et perspectives. Pas de duplication des médias ni de la fiche de l’application transversale.
+3. Fiche type prototype : retours contextuels, introduction, métadonnées nature/état/technologies, sommaire entièrement visible inséré avant les cinq sections. Sommaire statique en mobile/tablette, latéral sticky préparé par CSS à partir de 1024 px.
+4. Présentation des systèmes : boucle conceptuelle Exploration → Combat → Progression et retour vers l’exploration, orientation verticale lisible sans défilement horizontal. Légende indiquant qu’il ne s’agit pas d’une preuve d’implémentation. Blocs et questions techniques adaptés au prototype ; adapter à chaque projet à l’intégration.
+5. Preuves, limites et perspectives : emplacement 16:9 pour une future vidéo autorisée, légende et périmètre à vérifier ; pas d’allégation de qualité, performance ou couverture complète. Contribution et état à confirmer.
+6. Navigation contextuelle et rythme : liens de retour, liens du sommaire vers les sections, marge 16 px et grandes sections espacées de 48 px ; carte et panneau rembourrés de 16 px. Accès locaux entre l’étude et la fiche prototype et retours vers les catalogues/accueil. Les trois autres liens individuels illustrent leurs destinations en renvoyant aux titres locaux ; les prototypes précédemment validés restent inchangés. Ces liens ne sont pas un routage du futur site.
+
+### Contrôles et limites
+
+- Deux SVG analysés comme XML, rendus à 360 × 3553 et 360 × 3731 px avec Inkscape et relus visuellement. Les hauteurs dépendent du contenu, des médias et polices finaux. Les planches ne sont pas des captures de navigateur.
+- Deux HTML analysés : un H1 chacun, identifiants uniques, quatre cartes liées, cinq ancres de sommaire vers des sections focalisables, liens locaux résolus, aucun faux état de page courante, schéma SVG avec titre et description, figure avec légende. En-tête/pied de page issus de l’accueil mobile, liens adaptés ; script du menu identique. Syntaxe JS vérifiée et logique du menu testée sur DOM simulé pour les deux pages.
+- Chromium Playwright indisponible (binaire absent) ; aucun rendu HTML, ni comportement réel du sommaire, focus, clavier, débordements, zoom, tactile, accessibilité/performance revendiqué. À compléter en 02.6.7 et à l’intégration.
+- Textes et désignations génériques repris des compositions desktop publiques, preuves et médias neutres à préparer ; pas de lore détaillé, source privée, nouveau statut affirmé, média inventé ni changement de code applicatif / déploiement. La fiche de prototype est un exemple de structure, non un bilan technique vérifié. Les huit fiches individuelles et l’étude fédératrice restent prévues, sans duplication de l’application RPG web.
+
+### Validation finale attendue — 02.6.4
+
+Valider les deux compositions, le sommaire intégré, le schéma vertical, les blocs techniques et preuves, la navigation et la cohérence de lecture. Après accord, 02.6.5 — Parcours et Contact.
