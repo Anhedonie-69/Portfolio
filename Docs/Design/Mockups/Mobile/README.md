@@ -1,8 +1,8 @@
 # Maquettes mobiles — session 02.6
 
-Version : 0.1.3  
+Version : 0.1.4  
 Date : 2026-12-29  
-Statut : 02.6.1 terminée au niveau conception ; 02.6.2 terminée au niveau conception ; accueil mobile v0.1 validé sans modification.
+Statut : 02.6.1 et 02.6.2 terminées au niveau conception ; 02.6.3 orientations validées, deux catalogues mobiles v0.1 réalisés, validation finale attendue.
 
 Références : [maquettes desktop validées](../Desktop/README.md), [design system v0.1.1](../../Design-System.md), [session 02](../../../Session-02-Visual-Design.md).
 
@@ -12,7 +12,7 @@ Références : [maquettes desktop validées](../Desktop/README.md), [design syst
 | --- | --- | --- |
 | 02.6.1 | Fondations et composants communs | v0.1 validée sans modification |
 | 02.6.2 | Accueil | v0.1 validée sans modification |
-| 02.6.3 | Catalogues Jeu vidéo et Web | À faire |
+| 02.6.3 | Catalogues Jeu vidéo et Web | v0.1 réalisées, à valider |
 | 02.6.4 | Étude fédératrice et fiche individuelle | À faire |
 | 02.6.5 | Parcours et Contact | À faire |
 | 02.6.6 | Page introuvable | À faire |
@@ -70,3 +70,30 @@ Le propriétaire valide explicitement les six points : en-tête mobile fermé et
 ### Validation finale — 02.6.2
 
 Le propriétaire valide explicitement les six points : introduction et accès aux domaines, composition du projet phare, réalisations sélectionnées, profil et compétences, contact et pied de page, cohérence visuelle et rythme vertical. Aucune modification demandée. Les sources SVG et HTML restent inchangées. Aucun nouvel essai HTML n’est rapporté pour cette étape ; les contrôles de rendu navigateur, responsive, clavier et accessibilité restent à effectuer. Prochaine étape : 02.6.3 — catalogues Jeu vidéo et Web.
+
+## 02.6.3 — Catalogues mobiles v0.1
+
+| Catalogue | Planche SVG (360 px) | Prototype HTML autonome |
+| --- | --- | --- |
+| Jeu vidéo | [360 × 3189](catalogue-jeu-video-mobile.svg) | [HTML](catalogue-jeu-video-mobile.html) |
+| Web | [360 × 3040](catalogue-web-mobile.svg) | [HTML](catalogue-web-mobile.html) |
+
+### Six orientations validées par le propriétaire
+
+1. Structure commune : introduction reprise du desktop, projet phare, quatre autres cartes, en-tête et pied de page communs.
+2. Jeu vidéo : projet RPG fédérateur, puis prototype, outil de conception de données, travaux de conception technique et application RPG web.
+3. Web : application RPG web principale, puis Alpine, Cagnotte, Météo, Drum-Pad ; technologies déclarées reprises des maquettes desktop publiques, à revérifier.
+4. Cartes : même composant, média supérieur 16:9 si disponible, nature et état distincts, description, technologies pertinentes et lien de fiche. Une colonne mobile, deux dès 768 px ; marges 16 px, cartes espacées de 16 px, étiquettes flexibles, pas de filtre, tri dynamique ni carrousel. Sans média autorisé, carte textuelle en production.
+5. Application RPG web transversale : carte standard marquée « Transversal · Web » côté Jeu vidéo et carte principale côté Web, une seule fiche et une source de données à l’intégration ; neuf fiches prévues au total, sans duplication. Les liens de fiche des prototypes renvoient à leur titre local, non à une fiche réelle.
+6. Navigation et rythme : menu commun statique en mobile, destination courante exacte, pied de page compact, sections à 48 px ; navigation entre les deux catalogues HTML et l’accueil mobile du même dossier, Parcours/Contact pointent vers leurs sections illustratives sur l’accueil. Les liens de démonstration ne sont pas les routes du futur site.
+
+### Contrôles et limites
+
+- Deux SVG analysés comme XML, rendus à 360 × 3189 et 360 × 3040 px avec Inkscape et relus visuellement. Les hauteurs dépendent des contenus et polices finaux. Les planches ne sont pas des captures de navigateur.
+- Deux HTML analysés : titres, identifiants uniques, ordre des cinq cartes par catalogue égal aux références desktop, repère de page courant, résolution des ancres et liens de fichiers locaux ; aucun chargement réseau. CSS des composants communs repris de l’accueil mobile, menu et pied de page adaptés pour les destinations. Script JS identique au prototype 02.6.1 ; syntaxe vérifiée et logique du menu testée isolément sur DOM simulé pour les deux pages (ouverture, fermeture, Échap, restitution du focus et basculement de largeur).
+- Chromium Playwright indisponible (binaire absent) ; aucun contrôle de rendu HTML, dimensions calculées, débordements, navigation réelle, clavier natif, zoom, tactile, accessibilité ou performance revendiqué. À compléter en 02.6.7 et à l’intégration.
+- Désignations génériques publiques reprises et médias neutres explicitement libellés, aucune preuve ni contribution nouvelle affirmée. Technologies existantes à vérifier ; aucun lien externe, média non autorisé, contenu privé ou changement de code applicatif / déploiement.
+
+### Validation finale attendue — 02.6.3
+
+Valider les deux compositions, les ordres, la carte transversale, l’adaptation des cartes et la cohérence de navigation et d’espacement. Après accord, 02.6.4 — étude fédératrice et fiche individuelle.

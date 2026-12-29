@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="3040" viewBox="0 0 360 3040" role="img" aria-labelledby="title desc"><title id="title">Développement web — catalogue mobile v0.1</title><desc id="desc">Maquette fixe à 360 pixels : introduction, projet principal et quatre cartes en colonne, pied de page. Contenus et médias à vérifier.</desc><rect width="360" height="3040" fill="#111720"/>
+<rect x="0" y="0" width="360" height="44" rx="0" fill="#223142"/>
+<text x="180" y="18" font-family="Inter, sans-serif" font-size="13" fill="#B5BFCE" font-weight="400" text-anchor="middle">Maquette catalogue mobile v0.1</text>
+<text x="180" y="34" font-family="Inter, sans-serif" font-size="12" fill="#B5BFCE" font-weight="400" text-anchor="middle">Contenus et médias à vérifier</text>
+<g transform="translate(16 56) scale(.3125)"><path fill="#62D9E8" d="M8 21H44V29H16V57H8Z M120 107H84V99H112V71H120Z"/><path fill="#F2F4F7" fill-rule="evenodd" d="M22 41H46L60 53V59L54 64L60 69V75L48 87H22Z M32 50V60H44L50 56V54L45 50Z M32 68V78H45L50 73V72L45 68Z"/><path fill="#F2F4F7" d="M66 41H76L86 55L96 41H106V87H96V58L86 72L76 58V87H66Z"/></g>
+<text x="64" y="82" font-family="Space Grotesk, sans-serif" font-size="16" fill="#F2F4F7" font-weight="600" text-anchor="start">Bruno Martignat</text>
+<rect x="252" y="54" width="92" height="44" rx="8" fill="#111720" stroke="#74889E"/>
+<path d="M265 70L280 70" stroke="#F2F4F7" stroke-width="1.8" fill="none"/>
+<path d="M265 76L280 76" stroke="#F2F4F7" stroke-width="1.8" fill="none"/>
+<path d="M265 82L280 82" stroke="#F2F4F7" stroke-width="1.8" fill="none"/>
+<text x="288" y="81" font-family="Inter, sans-serif" font-size="15" fill="#F2F4F7" font-weight="600" text-anchor="start">Menu</text>
+<path d="M0 108L360 108" stroke="#39495A" stroke-width="1" fill="none"/>
+<text x="16" y="174" font-family="Space Grotesk, sans-serif" font-size="34" fill="#F2F4F7" font-weight="700" text-anchor="start">Développement</text>
+<text x="16" y="216" font-family="Space Grotesk, sans-serif" font-size="34" fill="#F2F4F7" font-weight="700" text-anchor="start">web</text>
+<text x="16" y="257" font-family="Inter, sans-serif" font-size="17" fill="#B5BFCE" font-weight="400" text-anchor="start">Applications, interfaces et réalisations</text>
+<text x="16" y="284" font-family="Inter, sans-serif" font-size="17" fill="#B5BFCE" font-weight="400" text-anchor="start">web. Du projet RPG aux autres projets</text>
+<text x="16" y="311" font-family="Inter, sans-serif" font-size="17" fill="#B5BFCE" font-weight="400" text-anchor="start">de développement.</text>
+<text x="16" y="395" font-family="Space Grotesk, sans-serif" font-size="26" fill="#DBAC70" font-weight="600" text-anchor="start">Projet web principal</text>
+<rect x="16" y="417" width="328" height="513.375" rx="16" fill="#1A2532" stroke="#39495A"/>
+<rect x="33" y="434" width="294" height="165.375" rx="12" fill="#111720" stroke="#74889E" stroke-dasharray="5 5"/>
+<g transform="translate(164.0 473.1875)" stroke="#B5BFCE" stroke-width="1.5" fill="none"><rect x="3" y="5" width="26" height="22" rx="3"/><circle cx="11" cy="12" r="2"/><path d="m5 23 8-7 5 5 5-7 5 6"/></g>
+<text x="180.0" y="527.1875" font-family="Inter, sans-serif" font-size="16" fill="#F2F4F7" font-weight="600" text-anchor="middle">Capture de l’application</text>
+<text x="180.0" y="552.1875" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="middle">Média à préparer · non preuve</text>
+<rect x="33" y="615.375" width="122" height="30" rx="6" fill="#223142" stroke="#39495A"/>
+<text x="41" y="635.375" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Application web</text>
+<text x="163" y="635.375" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">État à confirmer</text>
+<text x="33" y="682.375" font-family="Space Grotesk, sans-serif" font-size="21" fill="#F2F4F7" font-weight="600" text-anchor="start">Application RPG web</text>
+<text x="33" y="719.375" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="400" text-anchor="start">Présentation du développement web</text>
+<text x="33" y="745.375" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="400" text-anchor="start">associé au projet RPG et des choix de</text>
+<text x="33" y="771.375" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="400" text-anchor="start">conception à détailler dans la fiche.</text>
+<text x="33" y="813.375" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="400" text-anchor="start">Une même fiche projet, accessible</text>
+<text x="33" y="839.375" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="400" text-anchor="start">depuis les deux domaines.</text>
+<rect x="33" y="865.375" width="294" height="48" rx="8" fill="#62D9E8" stroke="#62D9E8"/>
+<text x="180.0" y="895.375" font-family="Inter, sans-serif" font-size="15" fill="#111720" font-weight="600" text-anchor="middle">Voir la fiche →</text>
+<text x="16" y="1004.375" font-family="Space Grotesk, sans-serif" font-size="26" fill="#F2F4F7" font-weight="600" text-anchor="start">Autres réalisations web</text>
+<rect x="16" y="1026.375" width="328" height="433.375" rx="12" fill="#1A2532" stroke="#39495A"/>
+<rect x="33" y="1043.375" width="294" height="165.375" rx="12" fill="#111720" stroke="#74889E" stroke-dasharray="5 5"/>
+<g transform="translate(164.0 1082.5625)" stroke="#B5BFCE" stroke-width="1.5" fill="none"><rect x="3" y="5" width="26" height="22" rx="3"/><circle cx="11" cy="12" r="2"/><path d="m5 23 8-7 5 5 5-7 5 6"/></g>
+<text x="180.0" y="1136.5625" font-family="Inter, sans-serif" font-size="16" fill="#F2F4F7" font-weight="600" text-anchor="middle">Capture du configurateur</text>
+<text x="180.0" y="1161.5625" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="middle">Média à préparer · non preuve</text>
+<rect x="33" y="1224.75" width="122" height="30" rx="6" fill="#223142" stroke="#39495A"/>
+<text x="41" y="1244.75" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Application web</text>
+<text x="163" y="1244.75" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">État à confirmer</text>
+<text x="33" y="1291.75" font-family="Space Grotesk, sans-serif" font-size="21" fill="#F2F4F7" font-weight="600" text-anchor="start">Alpine</text>
+<text x="33" y="1328.75" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="400" text-anchor="start">Configurateur de véhicule automobile.</text>
+<rect x="33" y="1354.75" width="56" height="28" rx="6" fill="#1A2532" stroke="#39495A"/>
+<text x="41" y="1373.75" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">HTML</text>
+<rect x="97" y="1354.75" width="44" height="28" rx="6" fill="#1A2532" stroke="#39495A"/>
+<text x="105" y="1373.75" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">CSS</text>
+<rect x="149" y="1354.75" width="54" height="28" rx="6" fill="#1A2532" stroke="#39495A"/>
+<text x="157" y="1373.75" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">React</text>
+<rect x="211" y="1354.75" width="70" height="28" rx="6" fill="#1A2532" stroke="#39495A"/>
+<text x="219" y="1373.75" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Tailwind</text>
+<path d="M33 1398.75L327 1398.75" stroke="#39495A" stroke-width="1" fill="none"/>
+<text x="33" y="1427.75" font-family="Inter, sans-serif" font-size="15" fill="#62D9E8" font-weight="600" text-anchor="start">Voir la fiche →</text>
+<rect x="16" y="1475.75" width="328" height="433.375" rx="12" fill="#1A2532" stroke="#39495A"/>
+<rect x="33" y="1492.75" width="294" height="165.375" rx="12" fill="#111720" stroke="#74889E" stroke-dasharray="5 5"/>
+<g transform="translate(164.0 1531.9375)" stroke="#B5BFCE" stroke-width="1.5" fill="none"><rect x="3" y="5" width="26" height="22" rx="3"/><circle cx="11" cy="12" r="2"/><path d="m5 23 8-7 5 5 5-7 5 6"/></g>
+<text x="180.0" y="1585.9375" font-family="Inter, sans-serif" font-size="16" fill="#F2F4F7" font-weight="600" text-anchor="middle">Capture de l’application</text>
+<text x="180.0" y="1610.9375" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="middle">Média à préparer · non preuve</text>
+<rect x="33" y="1674.125" width="122" height="30" rx="6" fill="#223142" stroke="#39495A"/>
+<text x="41" y="1694.125" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Application web</text>
+<text x="163" y="1694.125" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">État à confirmer</text>
+<text x="33" y="1741.125" font-family="Space Grotesk, sans-serif" font-size="21" fill="#F2F4F7" font-weight="600" text-anchor="start">Cagnotte</text>
+<text x="33" y="1778.125" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="400" text-anchor="start">Application de cagnotte en ligne.</text>
+<rect x="33" y="1804.125" width="44" height="28" rx="6" fill="#1A2532" stroke="#39495A"/>
+<text x="41" y="1823.125" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">PHP</text>
+<rect x="85" y="1804.125" width="74" height="28" rx="6" fill="#1A2532" stroke="#39495A"/>
+<text x="93" y="1823.125" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Symfony</text>
+<rect x="167" y="1804.125" width="64" height="28" rx="6" fill="#1A2532" stroke="#39495A"/>
+<text x="175" y="1823.125" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">MySQL</text>
+<path d="M33 1848.125L327 1848.125" stroke="#39495A" stroke-width="1" fill="none"/>
+<text x="33" y="1877.125" font-family="Inter, sans-serif" font-size="15" fill="#62D9E8" font-weight="600" text-anchor="start">Voir la fiche →</text>
+<rect x="16" y="1925.125" width="328" height="433.375" rx="12" fill="#1A2532" stroke="#39495A"/>
+<rect x="33" y="1942.125" width="294" height="165.375" rx="12" fill="#111720" stroke="#74889E" stroke-dasharray="5 5"/>
+<g transform="translate(164.0 1981.3125)" stroke="#B5BFCE" stroke-width="1.5" fill="none"><rect x="3" y="5" width="26" height="22" rx="3"/><circle cx="11" cy="12" r="2"/><path d="m5 23 8-7 5 5 5-7 5 6"/></g>
+<text x="180.0" y="2035.3125" font-family="Inter, sans-serif" font-size="16" fill="#F2F4F7" font-weight="600" text-anchor="middle">Capture de l’application météo</text>
+<text x="180.0" y="2060.3125" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="middle">Média à préparer · non preuve</text>
+<rect x="33" y="2123.5" width="122" height="30" rx="6" fill="#223142" stroke="#39495A"/>
+<text x="41" y="2143.5" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Application web</text>
+<text x="163" y="2143.5" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">État à confirmer</text>
+<text x="33" y="2190.5" font-family="Space Grotesk, sans-serif" font-size="21" fill="#F2F4F7" font-weight="600" text-anchor="start">Météo</text>
+<text x="33" y="2227.5" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="400" text-anchor="start">Application utilisant une API météo.</text>
+<rect x="33" y="2253.5" width="54" height="28" rx="6" fill="#1A2532" stroke="#39495A"/>
+<text x="41" y="2272.5" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">React</text>
+<rect x="95" y="2253.5" width="38" height="28" rx="6" fill="#1A2532" stroke="#39495A"/>
+<text x="103" y="2272.5" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">API</text>
+<path d="M33 2297.5L327 2297.5" stroke="#39495A" stroke-width="1" fill="none"/>
+<text x="33" y="2326.5" font-family="Inter, sans-serif" font-size="15" fill="#62D9E8" font-weight="600" text-anchor="start">Voir la fiche →</text>
+<rect x="16" y="2374.5" width="328" height="433.375" rx="12" fill="#1A2532" stroke="#39495A"/>
+<rect x="33" y="2391.5" width="294" height="165.375" rx="12" fill="#111720" stroke="#74889E" stroke-dasharray="5 5"/>
+<g transform="translate(164.0 2430.6875)" stroke="#B5BFCE" stroke-width="1.5" fill="none"><rect x="3" y="5" width="26" height="22" rx="3"/><circle cx="11" cy="12" r="2"/><path d="m5 23 8-7 5 5 5-7 5 6"/></g>
+<text x="180.0" y="2484.6875" font-family="Inter, sans-serif" font-size="16" fill="#F2F4F7" font-weight="600" text-anchor="middle">Capture de la boîte à rythme</text>
+<text x="180.0" y="2509.6875" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="middle">Média à préparer · non preuve</text>
+<rect x="33" y="2572.875" width="122" height="30" rx="6" fill="#223142" stroke="#39495A"/>
+<text x="41" y="2592.875" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Application web</text>
+<text x="163" y="2592.875" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">État à confirmer</text>
+<text x="33" y="2639.875" font-family="Space Grotesk, sans-serif" font-size="21" fill="#F2F4F7" font-weight="600" text-anchor="start">Drum-Pad</text>
+<text x="33" y="2676.875" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="400" text-anchor="start">Boîte à rythme réalisée en JavaScript.</text>
+<rect x="33" y="2702.875" width="56" height="28" rx="6" fill="#1A2532" stroke="#39495A"/>
+<text x="41" y="2721.875" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">HTML</text>
+<rect x="97" y="2702.875" width="44" height="28" rx="6" fill="#1A2532" stroke="#39495A"/>
+<text x="105" y="2721.875" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">CSS</text>
+<rect x="149" y="2702.875" width="86" height="28" rx="6" fill="#1A2532" stroke="#39495A"/>
+<text x="157" y="2721.875" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">JavaScript</text>
+<path d="M33 2746.875L327 2746.875" stroke="#39495A" stroke-width="1" fill="none"/>
+<text x="33" y="2775.875" font-family="Inter, sans-serif" font-size="15" fill="#62D9E8" font-weight="600" text-anchor="start">Voir la fiche →</text>
+<path d="M0 2855.875L360 2855.875" stroke="#39495A" stroke-width="1" fill="none"/>
+<g transform="translate(16 2879.875) scale(.3125)"><path fill="#62D9E8" d="M8 21H44V29H16V57H8Z M120 107H84V99H112V71H120Z"/><path fill="#F2F4F7" fill-rule="evenodd" d="M22 41H46L60 53V59L54 64L60 69V75L48 87H22Z M32 50V60H44L50 56V54L45 50Z M32 68V78H45L50 73V72L45 68Z"/><path fill="#F2F4F7" d="M66 41H76L86 55L96 41H106V87H96V58L86 72L76 58V87H66Z"/></g>
+<text x="64" y="2905.875" font-family="Space Grotesk, sans-serif" font-size="16" fill="#F2F4F7" font-weight="600" text-anchor="start">Bruno Martignat</text>
+<text x="16" y="2954.875" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Jeu vidéo</text>
+<text x="188" y="2954.875" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Web</text>
+<text x="16" y="2998.875" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Parcours</text>
+<text x="188" y="2998.875" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Contact</text>
+</svg>

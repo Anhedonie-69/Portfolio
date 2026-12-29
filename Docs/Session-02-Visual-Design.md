@@ -1,7 +1,7 @@
 # Session 02 — Design et identité visuelle
 
-Version : 0.1.22  
-Statut : 02.1–02.5 terminées au niveau conception ; 02.6.1 terminée au niveau conception ; composants v0.1 validés ; 02.6.2 terminée au niveau conception ; accueil mobile v0.1 validé, 02.6.3 à commencer  
+Version : 0.1.23  
+Statut : 02.1–02.5 terminées au niveau conception ; 02.6.1 terminée au niveau conception ; composants v0.1 validés ; 02.6.2 terminée au niveau conception ; accueil mobile v0.1 validé ; 02.6.3 orientations validées, catalogues mobiles v0.1 réalisés, validation finale attendue  
 Date : 2026-12-29  
 Référence de départ : 624a9b324eb6302d21d988e6aa84dc84ff14e22f
 
@@ -22,7 +22,7 @@ Ne pas modifier le site, créer le socle React, publier des médias privés ou c
 | 02.3 | Palette et typographies | Couleurs sémantiques, familles, hiérarchie, contrastes et licences vérifiés | Terminée — choix de conception validés par le propriétaire ; intégration à faire |
 | 02.4 | Design system | Espacements, grilles, composants, états focus/hover/actif, médias et interactions | Terminée — choix de conception validés par le propriétaire |
 | 02.5 | Maquettes desktop | Accueil, catalogues, fiche fédératrice, fiche individuelle, parcours et contact ; état introuvable | Terminée au niveau conception — huit compositions v0.1 validées |
-| 02.6 | Maquettes mobile | Adaptations des pages et de la navigation ; vérification aux largeurs cibles | En cours — 02.6.2 validée, 02.6.3 à commencer |
+| 02.6 | Maquettes mobile | Adaptations des pages et de la navigation ; vérification aux largeurs cibles | En cours — 02.6.3, validation finale attendue |
 | 02.7 | Validation et clôture | Charte et maquettes approuvées, contrôles documentés et point de reprise pour le socle | À faire |
 
 ## 3. Étape 02.1 — Direction artistique validée
@@ -238,3 +238,5 @@ Voir [les maquettes desktop et le suivi](Design/Mockups/Desktop/README.md). Accu
 02.6.1 : les sept orientations préliminaires sont validées par le propriétaire ; composants communs v0.1 (planche SVG et prototype HTML autonome) validés sans modification : en-tête, actions, carte, sommaire, pied de page et cohérence générale. Référence 360 px, contrôles complémentaires 320/390/768 px ; navigation statique dans le flux, cartes en colonne, sommaire intégré, pied de page compact, échelle et marges validées. SVG rendu et relu ; HTML et JS analysés, ancres locales contrôlées et logique du menu vérifiée sur DOM simulé. Rendu HTML et interactions navigateur non contrôlés par l'assistant (Chromium indisponible). Essai local du prototype HTML rapporté concluant par le propriétaire ; navigateur, dimensions et couverture exacte des essais non précisés. Les contrôles exhaustifs multi-largeurs, clavier, focus, contraste et accessibilité restent à effectuer. Aucun code du site modifié. Voir les [Maquettes mobiles](Design/Mockups/Mobile/README.md) pour les sept sous-étapes, les valeurs détaillées et les sources. Prochaine étape : 02.6.2 — accueil mobile. La session 02.6 reste ouverte ; les vérifications responsive et accessibilité sont à poursuivre.
 
 02.6.2 : les six orientations préliminaires sont validées par le propriétaire ; accueil mobile v0.1 validé sans modification sur les six points de composition. Introduction et deux actions empilées, projet phare avec média supérieur, deux cartes en colonne (prototype puis application RPG web), profil et trois groupes de compétences liés, contact et pied de page, rythme vertical de 48 px. Planche SVG 360 × 3566 rendue et relue ; HTML autonome à ancres illustratives, en-tête, pied de page et script du menu réutilisés à l’identique. Structure, ancres et logique isolée vérifiées ; aucun rendu navigateur effectué (Chromium indisponible). Désignations génériques et médias neutres, aucun contenu privé ni changement du site. Voir [Maquettes mobiles](Design/Mockups/Mobile/README.md). Prochaine étape : 02.6.3 — catalogues.
+
+02.6.3 : les six orientations préliminaires sont validées par le propriétaire ; deux catalogues mobiles v0.1 réalisés, validation finale attendue. Introduction et projet phare, quatre cartes complémentaires dans l’ordre desktop approuvé, grille 1 colonne mobile / 2 tablette, application RPG web transversale sans nouvelle fiche, navigation et rythme communs. SVG 360 × 3189 (Jeu vidéo) et 360 × 3040 (Web) rendus et relus ; deux HTML autonomes avec navigation locale inter-maquettes et ancres de fiche illustratives. Structure, ordre, liens locaux et logique isolée du menu vérifiés ; rendu navigateur non effectué (Chromium indisponible). Désignations génériques, médias neutres, technologies déclarées à revérifier ; aucun changement du site. Voir [Maquettes mobiles](Design/Mockups/Mobile/README.md). Après validation finale, 02.6.4.

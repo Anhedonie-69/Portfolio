@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeu vidéo — Session 02.6.3 v0.1</title>
+<style>
+:root{color-scheme:dark;--bg:#111720;--surface:#1A2532;--raised:#223142;--text:#F2F4F7;--muted:#B5BFCE;--cyan:#62D9E8;--hover:#8BE7F1;--amber:#DBAC70;--border:#39495A;--control:#74889E;--head:"Space Grotesk",system-ui,sans-serif;--body:"Inter",system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.65 var(--body)}
+[hidden]{display:none!important}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:var(--head);letter-spacing:-.025em;overflow-wrap:anywhere}
+h1{font-size:2.125rem;line-height:1.15;font-weight:700}h2{font-size:1.625rem;line-height:1.25;font-weight:600}h3{font-size:1.3125rem;line-height:1.3;font-weight:600}
+a{color:var(--cyan);text-underline-offset:4px}a:hover{color:var(--hover)}a,button{transition:background-color 150ms,color 150ms,border-color 150ms}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.wrap{width:min(calc(100% - 32px),1248px);margin-inline:auto}
+.skip{position:absolute;left:16px;top:8px;z-index:10;background:var(--bg);padding:12px 16px;transform:translateY(-200%)}.skip:focus{transform:none}
+.preview-note{padding:8px 16px;background:var(--raised);border-bottom:1px solid var(--border);font-size:.875rem;line-height:1.5;color:var(--muted);text-align:center}
+.site-header{position:static;background:var(--bg);border-bottom:1px solid var(--border)}
+.header-row{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:8px;min-width:0;min-height:44px;color:var(--text);font:600 1rem/1.25 var(--head);text-decoration:none}
+.brand svg{flex:none;width:40px;height:40px}
+.brand span{overflow-wrap:anywhere}
+.menu-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;flex:none;min-height:44px;min-width:44px;padding:8px 12px;color:var(--text);background:transparent;border:1px solid var(--control);border-radius:8px;font:600 .9375rem/1.4 var(--body);cursor:pointer}
+.menu-toggle:hover{background:var(--raised)}
+.menu-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.site-nav{display:grid;gap:4px;padding-block:0 12px}
+.site-nav a{display:flex;align-items:center;min-height:44px;padding:8px 12px;text-decoration:none;color:var(--muted);font-weight:600;border-left:2px solid transparent;border-radius:4px}
+.site-nav a:hover,.site-nav a[aria-current="page"]{background:var(--surface);color:var(--cyan)}
+.site-nav a[aria-current="page"]{border-left-color:var(--cyan);text-decoration:underline}
+main{padding-block:32px 48px}
+.intro{font-size:1.0625rem;line-height:1.6;color:var(--muted);margin-top:16px;max-width:65ch}
+section{margin-top:48px;scroll-margin-top:16px}
+section>h2{margin-bottom:16px}
+.actions{display:flex;flex-direction:column;gap:12px}
+.action{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:12px 16px;border:1px solid var(--control);border-radius:8px;text-align:center;text-decoration:none;font-size:.9375rem;font-weight:600;line-height:1.4}
+.primary{border-color:var(--cyan);background:var(--cyan);color:var(--bg)}
+.primary:hover{background:var(--hover);color:var(--bg)}
+.secondary{color:var(--text)}.secondary:hover{background:var(--raised);color:var(--text)}
+.project-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.project{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:16px;min-width:0}
+.media{aspect-ratio:16/9;border:1px dashed var(--control);border-radius:12px;background:var(--bg);display:grid;place-content:center;text-align:center;padding:12px;gap:4px}
+.media svg{width:28px;height:28px;stroke:var(--muted);fill:none;stroke-width:1.5;justify-self:center}
+.media strong{font-size:1rem;font-weight:600;line-height:1.4}
+.media small{font-size:.875rem;color:var(--muted);line-height:1.5}
+.meta,.tech{display:flex;align-items:center;flex-wrap:wrap;gap:8px;color:var(--muted);font-size:.875rem;line-height:1.5}
+.tag,.tech span{border:1px solid var(--border);border-radius:6px;padding:4px 8px}
+.tag{background:var(--raised)}.project p{color:var(--muted)}
+.card-link{display:flex;align-items:center;min-height:44px;gap:8px;border-top:1px solid var(--border);padding-top:8px;margin-top:auto;font-size:.9375rem;font-weight:600;text-decoration:none}
+.card-link:hover{text-decoration:underline}
+.footer-links{padding:0;margin:0;list-style:none}
+.site-footer{border-top:1px solid var(--border);padding-block:24px;color:var(--muted)}
+.site-footer .brand{margin-bottom:8px}
+.footer-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+.footer-links a{display:flex;align-items:center;min-height:44px;color:var(--muted);font-size:.875rem;text-decoration:none}
+.footer-links a:hover{color:var(--cyan);text-decoration:underline}
+@media(min-width:768px){.wrap{width:min(calc(100% - 48px),1248px)}section{margin-top:64px}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.project{padding:24px}.actions{flex-direction:row;flex-wrap:wrap}.site-footer .footer-links{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:1024px){.wrap{width:min(calc(100% - 64px),1248px)}.site-header{position:sticky;top:0;z-index:5}.header-layout{display:flex;align-items:center;justify-content:space-between;gap:24px}.header-row{min-height:72px}.menu-toggle{display:none}.site-nav,.site-nav[hidden]{display:flex!important;padding:0;gap:16px}.site-nav a{border-left:0;border-bottom:2px solid transparent;padding-inline:4px;border-radius:0}.site-nav a[aria-current="page"]{border-bottom-color:var(--cyan);background:transparent}h1{font-size:3rem}h2{font-size:2rem}h3{font-size:1.5rem}.intro{font-size:1.125rem}section,.detail{scroll-margin-top:88px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+/* Accueil : composition mobile d'abord. */
+.hero .actions{margin-top:24px}
+.hero .intro{margin-top:16px}
+.warm{color:var(--amber)}
+.feature{border-radius:16px}
+.feature-copy,.profile{display:flex;flex-direction:column;gap:16px;min-width:0}
+.profile p,.skill p,.contact p{color:var(--muted)}
+.skill-list{margin-top:24px;border-top:1px solid var(--border)}
+.skill{display:grid;gap:4px;padding-block:16px;border-bottom:1px solid var(--border)}
+.skill h3{font-size:1.3125rem;line-height:1.3}
+.skill p{font-size:.9375rem}
+.skill a{display:flex;align-items:center;min-height:44px;gap:8px;font-size:.9375rem;font-weight:600;line-height:1.4;overflow-wrap:anywhere}
+.contact{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:24px 16px;display:flex;flex-direction:column;gap:24px}
+.contact h2{margin-bottom:8px}
+[tabindex="-1"]{scroll-margin-block-start:16px}
+@media(min-width:768px){.hero .intro{margin-top:0}.hero{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:center}.profile-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.skill-list{margin-top:0}.contact{padding:24px;flex-direction:row;align-items:center;justify-content:space-between}.contact .action{flex:none}}
+@media(min-width:1024px){.feature{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:center;gap:32px}.feature .media{grid-column:2;grid-row:1}.feature-copy{grid-column:1;grid-row:1}.hero{gap:48px}.profile-grid{gap:48px}[tabindex="-1"]{scroll-margin-block-start:88px}}
+.meta .context{flex-basis:100%;color:var(--muted)}
+.media strong{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="preview-note">Maquette catalogue v0.1 · liens locaux illustratifs, contenus et médias à vérifier</div>
+<header class="site-header">
+<div class="wrap header-layout">
+  <div class="header-row">
+    <a class="brand" href="accueil-mobile.html" aria-label="Accueil">
+      <svg viewBox="0 0 128 128" aria-hidden="true"><path fill="#62D9E8" d="M8 21H44V29H16V57H8Z M120 107H84V99H112V71H120Z"/><path fill="#F2F4F7" fill-rule="evenodd" d="M22 41H46L60 53V59L54 64L60 69V75L48 87H22Z M32 50V60H44L50 56V54L45 50Z M32 68V78H45L50 73V72L45 68Z"/><path fill="#F2F4F7" d="M66 41H76L86 55L96 41H106V87H96V58L86 72L76 58V87H66Z"/></svg>
+      <span>Bruno Martignat</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path id="menu-icon" d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label">Menu</span>
+    </button>
+  </div>
+  <nav class="site-nav" id="navigation" aria-label="Navigation principale" hidden>
+    <a href="accueil-mobile.html">Accueil</a>
+    <a href="#catalogue" aria-current="page">Jeu vidéo</a>
+    <a href="catalogue-web-mobile.html">Web</a>
+    <a href="accueil-mobile.html#parcours">Parcours</a>
+    <a href="accueil-mobile.html#contact">Contact</a>
+  </nav>
+</div>
+</header>
+<main id="contenu" class="wrap" tabindex="-1">
+  <div id="catalogue" class="hero" tabindex="-1">
+    <h1>Jeu vidéo</h1>
+    <p class="intro">Systèmes de jeu, prototypes et outils de conception. Découvrir les réalisations et leur rôle dans le projet RPG.</p>
+  </div>
+  <section aria-labelledby="feature-title">
+    <h2 id="feature-title" class="warm">Projet phare</h2>
+    <article class="project feature"><figure class="media"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="3"/><circle cx="11" cy="12" r="2"/><path d="m5 23 8-7 5 5 5-7 5 6"/></svg><strong>Média du projet</strong><small>Média à préparer · non preuve</small></figure><div class="feature-copy"><div class="meta"><span class="tag">Projet fédérateur</span><span>État à confirmer</span></div><h3 id="fiche-1" tabindex="-1">Projet RPG fédérateur</h3><p>Un projet de jeu de rôle qui réunit la conception de systèmes de jeu, un prototype, des outils de développement et une application web.</p><p>Une étude de cas pour expliquer les choix techniques et relier les réalisations.</p><a class="action primary" href="#fiche-1" aria-label="Découvrir l’étude de cas — Projet RPG fédérateur (destination illustrative)">Découvrir l’étude de cas <span aria-hidden="true">→</span></a></div></article>
+  </section>
+  <section aria-labelledby="catalog-title">
+    <h2 id="catalog-title">Réalisations liées</h2>
+    <div class="project-grid">
+      <article class="project"><figure class="media"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="3"/><circle cx="11" cy="12" r="2"/><path d="m5 23 8-7 5 5 5-7 5 6"/></svg><strong>Capture du prototype</strong><small>Média à préparer · non preuve</small></figure><div class="meta"><span class="tag">Prototype</span><span>État à confirmer</span></div><h3 id="fiche-2" tabindex="-1">Prototype de jeu</h3><p>Exploration, combat au tour par tour et progression : présentation des systèmes et de leurs limites.</p><a class="card-link" href="#fiche-2" aria-label="Voir la fiche — Prototype de jeu (destination illustrative)">Voir la fiche <span aria-hidden="true">→</span></a></article><article class="project"><figure class="media"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="3"/><circle cx="11" cy="12" r="2"/><path d="m5 23 8-7 5 5 5-7 5 6"/></svg><strong>Capture de l’outil</strong><small>Média à préparer · non preuve</small></figure><div class="meta"><span class="tag">Outil logiciel</span><span>État à confirmer</span></div><h3 id="fiche-3" tabindex="-1">Outil de conception de données</h3><p>Outil associé au projet RPG : périmètre, données et choix de conception à détailler dans la fiche.</p><a class="card-link" href="#fiche-3" aria-label="Voir la fiche — Outil de conception de données (destination illustrative)">Voir la fiche <span aria-hidden="true">→</span></a></article><article class="project"><figure class="media"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="3"/><circle cx="11" cy="12" r="2"/><path d="m5 23 8-7 5 5 5-7 5 6"/></svg><strong>Aperçu de conception à préparer</strong><small>Média à préparer · non preuve</small></figure><div class="meta"><span class="tag">Étude de conception</span><span>État à confirmer</span></div><h3 id="fiche-4" tabindex="-1">Travaux de conception technique</h3><p>Documentation des systèmes et des décisions ; distinguer la conception du code réalisé.</p><a class="card-link" href="#fiche-4" aria-label="Voir la fiche — Travaux de conception technique (destination illustrative)">Voir la fiche <span aria-hidden="true">→</span></a></article><article class="project"><figure class="media"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="3"/><circle cx="11" cy="12" r="2"/><path d="m5 23 8-7 5 5 5-7 5 6"/></svg><strong>Capture de l’application</strong><small>Média à préparer · non preuve</small></figure><div class="meta"><span class="tag">Application web</span><span>État à confirmer</span><span class="context">Transversal · Web</span></div><h3 id="fiche-5" tabindex="-1">Application RPG web</h3><p>Présentation du développement web associé au projet et des choix de conception à détailler dans la fiche.</p><a class="card-link" href="#fiche-5" aria-label="Voir la fiche — Application RPG web (destination illustrative)">Voir la fiche <span aria-hidden="true">→</span></a></article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="brand" href="accueil-mobile.html" aria-label="Accueil">
+      <svg viewBox="0 0 128 128" aria-hidden="true"><path fill="#62D9E8" d="M8 21H44V29H16V57H8Z M120 107H84V99H112V71H120Z"/><path fill="#F2F4F7" fill-rule="evenodd" d="M22 41H46L60 53V59L54 64L60 69V75L48 87H22Z M32 50V60H44L50 56V54L45 50Z M32 68V78H45L50 73V72L45 68Z"/><path fill="#F2F4F7" d="M66 41H76L86 55L96 41H106V87H96V58L86 72L76 58V87H66Z"/></svg><span>Bruno Martignat</span>
+    </a>
+    <nav aria-label="Navigation de pied de page"><ul class="footer-links">
+      <li><a href="#catalogue">Jeu vidéo</a></li><li><a href="catalogue-web-mobile.html">Web</a></li>
+      <li><a href="accueil-mobile.html#parcours">Parcours</a></li><li><a href="accueil-mobile.html#contact">Contact</a></li>
+    </ul></nav>
+  </div>
+</footer>
+<script>
+(() => {
+  const button = document.querySelector('.menu-toggle');
+  const nav = document.getElementById('navigation');
+  const label = document.getElementById('menu-label');
+  const icon = document.getElementById('menu-icon');
+  const desktop = matchMedia('(min-width:1024px)');
+  const expanded = () => button.getAttribute('aria-expanded') === 'true';
+  function setOpen(open, returnFocus = false) {
+    button.setAttribute('aria-expanded', String(open));
+    label.textContent = open ? 'Fermer' : 'Menu';
+    icon.setAttribute('d', open ? 'M6 6l12 12M18 6 6 18' : 'M4 6h16M4 12h16M4 18h16');
+    nav.hidden = !desktop.matches && !open;
+    if (returnFocus && !desktop.matches) button.focus();
+  }
+  button.addEventListener('click', () => setOpen(!expanded()));
+  document.querySelector('.site-header').addEventListener('keydown', event => {
+    if (event.key === 'Escape' && expanded() && !desktop.matches) {
+      event.preventDefault(); setOpen(false, true);
+    }
+  });
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', event => {
+      if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      const target = document.getElementById(link.hash.slice(1));
+      if (!target) return;
+      // These are anchors in a single sample document, not simulated route changes.
+      if (expanded() && !desktop.matches) setOpen(false);
+      // A focused destination avoids leaving keyboard focus on a now-hidden link.
+      target.focus({preventScroll:true});
+    });
+  });
+  desktop.addEventListener('change', () => {
+    const focusInMenu = nav.contains(document.activeElement);
+    const focusOnToggle = document.activeElement === button;
+    setOpen(false, focusInMenu && !desktop.matches);
+    if (desktop.matches && focusOnToggle) nav.querySelector('a').focus();
+  });
+  setOpen(false);
+})();
+</script>
+</body>
+</html>
