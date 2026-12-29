@@ -1,7 +1,7 @@
 # Session 03 — Socle et implémentation
 
-Version : 0.1.1  
-Statut : plan approuvé ; Node actualisé, TypeScript strict et familles technologiques validés ; gestionnaire de paquets et versions exactes à instruire  
+Version : 0.1.2  
+Statut : plan et choix structurants 03.1 approuvés ; npm et approche mixte validés ; validation finale de 03.1 attendue, versions exactes à confirmer avant initialisation  
 Date : 2026-12-29  
 Référence de départ : ac4535960170998c07106d8fecc62560c3c8a7a8
 
@@ -17,7 +17,7 @@ Les maquettes guident l'implémentation ; le contenu définitif, les médias et 
 
 | Étape | Objet | Livrable / critère de passage | État |
 | --- | --- | --- | --- |
-| 03.1 | Environnement et choix technologiques | Environnement rapporté, langage et versions/dépendances validés, politique de reproductibilité | En cours — choix principaux validés ; gestionnaire et versions exactes ouverts |
+| 03.1 | Environnement et choix technologiques | Environnement rapporté, langage et familles technologiques validés, gestionnaire et politique de reproductibilité, validation de l’étape | Choix structurants validés — validation finale attendue ; versions exactes à vérifier avant 03.4 |
 | 03.2 | Architecture de l’application | Arborescence, composants, données, conventions et stratégie de tests approuvés | À faire |
 | 03.3 | Routage et compatibilité GitHub Pages | Stratégie de routes et accès directs/rechargements/404, base et compilation validées | À faire |
 | 03.4 | Initialisation du projet | Configuration React/Vite/Tailwind validée et premier build reproductible | À faire |
@@ -39,7 +39,7 @@ Le propriétaire rapporte : branche feature/portfolio-redesign, sortie vide de g
 | HEAD | ac45359 | Rapporté et vérifié côté GitHub |
 | État de travail | sortie git status --short vide | Rapporté |
 | Node.js | 24.11.0 → 24.24.0 | Mise à jour LTS rapportée et ligne 24 validée |
-| npm | 11.6.1 → 11.21.3 | Disponible selon le retour local ; gestionnaire de projet non décidé |
+| npm | 11.6.1 → 11.21.3 | Disponible selon le retour local ; gestionnaire de projet validé |
 | Git | Fonctionnement des commandes rapporté | Version exacte à communiquer si nécessaire |
 
 Les chemins locaux ne sont pas publiés. Aucun accès indépendant au poste, installation, test de compilation ou audit complet de dépendances n'a été effectué.
@@ -69,17 +69,17 @@ Références officielles consultées le 2026-12-29 :
 
 ## 5. Décisions complémentaires 03.1
 
-Le propriétaire valide Node.js 24 LTS actualisée, TypeScript strict, les familles React 19/Vite 8/Tailwind CSS 4 ainsi que la politique de reproductibilité, de qualité et de limitation des dépendances. Il demande d'étudier un autre choix de gestionnaire de paquets ; aucun gestionnaire de projet n'est encore retenu.
+Le propriétaire valide Node.js 24 LTS actualisée, TypeScript strict, les familles React 19/Vite 8/Tailwind CSS 4 ainsi que la politique de reproductibilité, de qualité et de limitation des dépendances. Il a demandé initialement d'étudier un autre choix de gestionnaire de paquets ; après comparaison, npm est validé.
 
 Après mise à jour locale, le propriétaire rapporte Node.js v24.24.0 et npm 11.21.3 (fourni par l'installation de Node). Informations rapportées, non vérifiées indépendamment sur le poste ; aucun gestionnaire alternatif ni dépendance applicative installé par l'assistant.
 
 | Sujet | État actuel |
 | --- | --- |
 | Node | 24 LTS validée ; 24.24.0 rapportée |
-| Gestionnaire | Ouvert ; npm 11.21.3 disponible mais non retenu comme gestionnaire du projet |
+| Gestionnaire | npm validé ; 11.21.3 rapporté et retenu comme référence initiale |
 | Langage | TypeScript en mode strict validé |
 | Socle cible | React 19, Vite 8, Tailwind CSS 4 validés ; versions précises et compatibilités à vérifier |
-| Reproductibilité | Versionner le manifeste et un unique fichier de verrouillage ; installation figée selon le gestionnaire choisi ; versions directes à confirmer avant initialisation |
+| Reproductibilité | Versionner le manifeste et un unique fichier de verrouillage ; installation figée avec npm ci ; versions directes à confirmer avant initialisation |
 | Qualité | ESLint adapté au langage, contrôle statique TypeScript en plus de la compilation, dépendances limitées ; tests et formatage à détailler en 03.2 |
 
 ### Comparaison des gestionnaires — proposition
@@ -90,16 +90,26 @@ Après mise à jour locale, le propriétaire rapporte Node.js v24.24.0 et npm 11
 | pnpm | pnpm-lock.yaml ; pnpm install --frozen-lockfile | Stockage partagé adressé par contenu et accès aux dépendances directes plus strict par défaut ; intéressant pour plusieurs projets, nécessite un outil supplémentaire et un paramétrage cohérent du poste et de la CI. |
 | Yarn moderne | yarn.lock ; yarn install --immutable | Installations reproductibles et choix de stratégie de résolution ; Plug'n'Play peut nécessiter un réglage des outils. Plus de notions pour ce projet unique ; retenir une version stable uniquement si choisi. |
 
-Recommandation proposée : npm 11.21.3 pour limiter la charge d'apprentissage et l'outillage d'un portfolio unique ; pnpm est une alternative pertinente si l'apprentissage de ce gestionnaire est explicitement souhaité. Pas de mesure comparative de vitesse ni installation exécutée. Le choix reste au propriétaire ; un seul gestionnaire et un seul fichier de verrouillage dans le projet.
+Recommandation proposée : npm 11.21.3 pour limiter la charge d'apprentissage et l'outillage d'un portfolio unique ; pnpm est une alternative pertinente si l'apprentissage de ce gestionnaire est explicitement souhaité. Pas de mesure comparative de vitesse ni installation exécutée. Le propriétaire a ensuite validé l'option A — npm ; un seul gestionnaire et un seul fichier de verrouillage dans le projet.
 
 Références : [npm ci](https://docs.npmjs.com/cli/v11/commands/npm-ci/), [pnpm — motivation](https://pnpm.io/motivation), [pnpm install](https://pnpm.io/cli/install), [Yarn — modes de résolution](https://yarnpkg.com/concepts/node-linkers), [Yarn install](https://yarnpkg.com/cli/install). Les pages Yarn consultées signalent une documentation de préversion ; vérifier la documentation de la version stable et la compatibilité effective si ce choix est retenu.
 
 ## 6. Accompagnement pédagogique
 
-Le propriétaire demande à travailler et/ou étudier le code parallèlement au développement. L'accompagnement pédagogique devient une règle de collaboration : à chaque lot, expliquer objectif, fichiers, mécanismes TypeScript/React et décisions ; proposer une lecture guidée ou un exercice ciblé, laisser au propriétaire le temps d'expérimenter et poser ses questions ; distinguer code proposé, travail personnel, contrôles et validation. Le format précis peut être adapté selon le lot et les préférences du propriétaire. Ne pas déclarer une maîtrise ou un test personnel sans retour.
+Le propriétaire demande à travailler et/ou étudier le code parallèlement au développement. L'accompagnement pédagogique devient une règle de collaboration : à chaque lot, expliquer objectif, fichiers, mécanismes TypeScript/React et décisions ; proposer une lecture guidée ou un exercice ciblé, laisser au propriétaire le temps d'expérimenter et poser ses questions ; distinguer code proposé, travail personnel, contrôles et validation. Le format précis peut être adapté selon le lot ; le propriétaire a retenu l'approche mixte (code expliqué et travail personnel suivi d'une revue). Ne pas déclarer une maîtrise ou un test personnel sans retour.
 
 Progression proposée, sans modifier l'ordre du plan : 03.2 — types, interfaces, unions, séparation présentation/données ; 03.3 — routes et paramètres typés ; 03.4 — scripts, manifestes, configuration stricte et diagnostics ; 03.5–03.6 — CSS, props, événements, hooks et accessibilité ; 03.7 — données, rendu conditionnel et composition ; 03.8 — test, débogage et lecture de résultats. Pour un lot, privilégier une explication puis un petit travail autonome adapté ; examiner les changements non publiés avant toute modification distante pour éviter les conflits.
 
-## 7. Point de reprise
+## 7. Choix complémentaires et préparation de la validation finale
 
-03.1 reste en cours : comparer npm, pnpm et Yarn, faire confirmer le gestionnaire, puis déterminer et vérifier les versions exactes stables et leurs contraintes de compatibilité avant initialisation. Fichier de verrouillage et commande d'installation figée dépendront du gestionnaire retenu. Aucun code applicatif, build ou déploiement. L'architecture, le routage et la stratégie de préservation du site existant doivent être validés avant 03.4. Clôturer 03.1 après décision finale explicite du propriétaire.
+Le propriétaire valide explicitement l'option A — npm comme gestionnaire de paquets et l'option B — approche mixte d'apprentissage (alternance de code expliqué, lectures guidées et travail personnel suivi d'une revue). Aucune remarque.
+
+La version npm 11.21.3 rapportée avec Node.js 24.24.0 constitue la référence d'environnement initiale. Un seul gestionnaire et un seul fichier de verrouillage : package.json et package-lock.json versionnés, npm ci pour reproduire une installation existante, node_modules non versionné. Versions directes exactes, moteurs Node et peerDependencies à confirmer et faire valider avant initialisation 03.4, après décisions 03.2–03.3 (routeur, tests, configuration). Consultation partielle du registre npm : métadonnées de react, tailwindcss et typescript obtenues, accès incomplet pour react-dom, plugins Vite et métadonnées détaillées de Vite ; aucun ensemble complet de versions ou compatibilités validé. Vérification préliminaire documentée, pas de mesure de compatibilité effective ni installation. Utiliser npm view pour vérifier les métadonnées et contrôler ensuite l'installation et le build dans le cadre prévu.
+
+Exemple de commande informative (sans installation) : `npm view vite@latest version engines peerDependencies --json`. Avant 03.4, consulter les métadonnées des versions candidates de React et React DOM, Vite et plugin React, Tailwind et plugin Tailwind, TypeScript, types React et outillage retenu, routeur et outils de test. Vérifier la concordance des versions React/React DOM, les contraintes de Node, la compatibilité des plugins avec Vite et de l'analyse statique avec TypeScript. Relever les versions retenues, les faire valider puis seulement initialiser et vérifier le verrouillage. Les tags latest et les familles de versions sont des informations de sélection, pas un verrouillage effectif. Référence : [npm view](https://docs.npmjs.com/cli/v11/commands/npm-view/) et [npm ci](https://docs.npmjs.com/cli/v11/commands/npm-ci/).
+
+L'approche mixte est retenue pour toute l'implémentation : conception commune, lot de code fourni et expliqué ou exercice ciblé confié au propriétaire, lecture/pratique, revue et contrôles, puis sauvegarde après validation. Alterner selon le lot et laisser le temps à la pratique, sans prétendre à une maîtrise acquise ni écraser un changement local non publié.
+
+## 8. Point de reprise
+
+Les choix structurants de 03.1 sont consolidés et la validation finale de l'étape est attendue. La sélection des versions exactes est une obligation préalable à 03.4, non une autorisation d'initialiser. Les décisions d'architecture, de routage, de tests et de préservation des sources existantes restent ouvertes pour 03.2–03.3. Aucun code applicatif, dépendance, build, modification de main ou déploiement. Après validation finale de 03.1, ouvrir 03.2 — architecture de l’application.
