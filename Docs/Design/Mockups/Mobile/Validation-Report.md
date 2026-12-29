@@ -1,8 +1,8 @@
 # Rapport de contrôle — Maquettes mobiles (02.6.7)
 
-Version : 0.1.0  
+Version : 0.1.1  
 Date : 2026-12-29  
-Statut : audit statique réalisé ; essais locaux guidés et validation finale attendus  
+Statut : audit statique réalisé ; sept cas locaux rapportés réussis sous Firefox ; validation finale attendue  
 Référence examinée : `5b48f34d8d7768606cb77737d3fa206aea8b5ae2` — `feature/portfolio-redesign`
 
 Références : [suivi des maquettes mobiles](README.md), [design system](../../Design-System.md), [maquettes desktop](../Desktop/README.md), [cahier des charges](../../../Functional-Requirements.md) (F02, Q01, Q02, C06).
@@ -13,7 +13,7 @@ Les six choix préliminaires sont validés : huit compositions mobiles et compos
 
 L'audit porte sur les neuf prototypes HTML et leurs neuf planches SVG v0.1. Les huit HTML desktop préalablement approuvés servent de référence pour la structure des contenus, pas de recette exhaustive desktop. Le propriétaire a approuvé les compositions, non un rendu ou un comportement réel vérifié à toutes les tailles. Aucun fichier de maquette n'est modifié.
 
-Les résultats portent exclusivement sur la version de référence. « Réussi (statique) » ne signifie pas « réussi en navigateur ». Les cas planifiés mais non réalisés demeurent « non testé » ; les résultats d'essais du propriétaire seront consignés avec navigateur, largeur, action, résultat et éventuelle anomalie.
+Les résultats portent exclusivement sur la version de référence. « Réussi (statique) » ne signifie pas « réussi en navigateur ». Les cas planifiés mais non réalisés demeurent « non testé ». Les résultats rapportés par le propriétaire figurent en section 7 ; ils ne sont pas des mesures indépendantes exécutées par l’assistant et n’établissent pas une couverture exhaustive.
 
 ## 2. Contrôles réellement effectués
 
@@ -31,7 +31,7 @@ Environnement d'analyse : sources GitHub lues à la référence indiquée, copie
 | S08 | Responsive | Règles CSS de conteneur 16/24/32 px, grille 1 → 2 colonnes, palier 768 px, menu horizontal sticky à 1024 px, max 1248 px ; largeurs calculées ci-dessous | Réussi (déclarations et calcul) |
 | S09 | Accessibilité nominale | Lien d'évitement vers main focalisable, 77 occurrences d'ancres internes à cibles focalisables, contour focus et réduction du mouvement déclarés ; SVG de diagramme nommé, icônes décoratives masquées ; contrastes calculés ci-dessous | Réussi (analyse ciblée, pas de conformité globale) |
 | S10 | Dépendances et confidentialité | Aucun chargement distant de script, feuille de style, image ou iframe constaté, aucun média réel ajouté. Contact indicatif non interactif, CV non public | Réussi (statique) |
-| B01 | Rendu HTML et interactions réelles | Playwright Chromium : binaire absent ; tentative via Chromium système : lanceur présent mais binaire absent. Aucun navigateur opérationnel pour ces prototypes locaux dans l'environnement de travail. | Non testé |
+| B01 | Rendu HTML et interactions réelles par l’assistant | Playwright Chromium : binaire absent ; tentative via Chromium système : lanceur présent mais binaire absent. Aucun navigateur opérationnel pour ces prototypes locaux dans l'environnement de travail. | Non testé par l’assistant ; résultats locaux Firefox en section 7 |
 
 ### Inventaire détaillé
 
@@ -65,7 +65,7 @@ Rapport de luminance relative sRGB (couleurs opaques), arrondi à deux décimale
 
 Texte sombre sur bouton cyan : 10,80:1 ; sur cyan de survol #8BE7F1 : 12,68:1. Texte clair sur cyan : 1,51:1, à proscrire. Le contour décoratif est réservé à la séparation visuelle non essentielle et ne satisfait pas le seuil fonctionnel. Le focus cyan nécessite la vérification réelle de son contraste, de son dégagement, de l'écrêtage et de l'obstruction par le header sticky.
 
-## 4. Matrice responsive et essais en attente
+## 4. Matrice responsive de référence et couverture
 
 | Largeur de fenêtre | Marge par côté (nominale) | Conteneur calculé | Grille catalogues | Header |
 | ---: | ---: | ---: | --- | --- |
@@ -78,7 +78,7 @@ Texte sombre sur bouton cyan : 10,80:1 ; sur cyan de survol #8BE7F1 : 12,68:1. T
 
 Calcul à partir des CSS, sans mesure de scrollbar, zoom, police rendue ni overflow réel. La grille ne concerne que les catalogues ; fiches/sections suivent leurs compositions spécifiques.
 
-Matrice des essais locaux : toutes les cellules sont « non testé » à la date du rapport, y compris les cellules prioritaires marquées P. Le test minimal couvre les neuf prototypes à 360 px et des cas ciblés à chaque autre largeur (22 cellules P). Les autres cellules sont complémentaires et restent non testées jusqu'à exécution. Le total de la matrice est 54 combinaisons (9 × 6).
+Matrice de planification des essais locaux : les 22 cellules prioritaires P couvrent les neuf prototypes à 360 px et des cas ciblés aux autres largeurs. Le total théorique est 54 combinaisons (9 × 6). Après retour du propriétaire, quatre dimensions sont déclarées globalement (voir section 7), sans association explicite entre chaque fichier et chaque dimension. La matrice demeure donc non renseignée cellule par cellule ; elle ne doit pas être interprétée comme une matrice de résultats ni comme 54 essais exécutés.
 
 | Prototype | 320 | 360 | 390 | 768 | 1024 | 1440 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -92,7 +92,7 @@ Matrice des essais locaux : toutes les cellules sont « non testé » à la date
 | Contact | P | P | P | — | — | — |
 | 404 | P | P | — | — | — | P |
 
-P = priorité ; — = complément. Aucune cellule n'est déclarée réussie. Le passage par 360 px peut être une revue rapide de chaque page ; les interactions approfondies sont mutualisées sur les cas suivants.
+P = priorité ; — = complément. Aucune cellule individuelle n'est déclarée réussie faute de ventilation. Le retour agrégé des sept cas est consigné séparément.
 
 ## 5. Écarts constatés et points à traiter
 
@@ -101,7 +101,7 @@ P = priorité ; — = complément. Aucune cellule n'est déclarée réussie. Le 
 | A01 | Importante pour le parcours réel | L'accueil et les premières maquettes emploient des ancres illustratives ; plusieurs menus renvoient à une section de l'accueil au lieu des pages Parcours/Contact créées plus tard. Liens résolus mais pas un parcours inter-pages homogène. | Préserver les sources v0.1 ; unifier les routes et destinations via les composants communs durant la session 03. Ne pas présenter ces ancres comme navigation finale. | Limite connue à traiter |
 | A02 | Mineure (amélioration d'usage) | Plusieurs liens « Voir la fiche » sont identiques dans accueil, catalogues, étude et spécimen. Le contexte de carte les distingue visuellement mais une liste de liens isolée pourrait être ambiguë. | Associer un nom accessible contextualisé au projet à l'intégration, sans modifier inutilement le libellé visuel. | À prévoir ; comportement lecteur d'écran non testé |
 | A03 | Importante pour fidélité finale | Les prototypes utilisent les familles locales si installées, sinon repli système ; pas de `@font-face` embarqué. | Héberger les véritables fichiers de police autorisés dans le futur site et vérifier repli, licences et métriques. | Limite volontaire des prototypes |
-| A04 | Importante pour le contrôle | Chromium indisponible : débordements, focus et interaction réelle non vérifiés. | Essais locaux guidés ci-dessous puis recette du site intégré ; consigner les résultats et éventuels écarts. | Non testé |
+| A04 | Importante pour le contrôle | Chromium indisponible : absence de vérification navigateur indépendante par l’assistant. | Sept cas locaux Firefox rapportés réussis ; compléter les dimensions exactes non rapportées et les contrôles détaillés lors de la recette du site intégré, sous réserve de validation finale. | Partiellement documenté par le retour local ; couverture exhaustive non établie |
 | A05 | Importante pour diffusion | Emplacements neutres de médias, désignations/qualifications et canaux de contact indicatifs ; le CV n'est pas public. | Remplacer uniquement avec les contenus et preuves vérifiés et autorisés lors de l'intégration ; ne pas inventer de preuves ni données. | Limite volontaire |
 
 Aucun défaut bloquant constaté **dans le périmètre exécuté**. Les priorités et échéances proposées sont à confirmer par le propriétaire ; aucune correction des maquettes validées n'est effectuée ici.
@@ -115,13 +115,13 @@ Aucun défaut bloquant constaté **dans le périmètre exécuté**. Les priorit�
 
 | Cas prioritaire | Fichier / configuration | Manipulation | Résultat attendu | Résultat local |
 | --- | --- | --- | --- | --- |
-| L01 — Menu | composants-mobile.html, 320/360/1024 px | Tab jusqu'au lien d'évitement et menu ; Entrée/Espace pour ouvrir ; Tab dans le menu ; Escape ; sélectionner une ancre. Redimensionner de mobile à desktop puis inversement. | Menu dans le flux sans recouvrir, focus visible, retour bouton lors d'Escape, fermeture et cible atteinte, bascule correctement ; cinq destinations au palier desktop | Non testé |
-| L02 — Accueil | accueil-mobile.html, 360/1440 px | Lire la page entière, utiliser les deux actions, le projet phare et le footer. | Actions visibles, ancre illustrative locale atteinte, aucun chevauchement ni débordement | Non testé |
-| L03 — Catalogues | catalogue-jeu-video-mobile.html à 360/768 px ; catalogue-web-mobile.html à 360/390 px | Parcourir les cinq cartes, boutons et étiquettes ; navigation entre catalogues. | Une colonne mobile, deux selon le palier tablette prévu ; ordre préservé, médias et libellés non rognés, liens locaux atteints | Non testé |
-| L04 — Étude et fiche | etude-federatrice-mobile.html à 360 px ; fiche-individuelle-mobile.html à 320/360/768/1024 px | Passer de l'étude au prototype, cliquer les cinq lignes du sommaire, Tab et retour ; inspecter schéma et preuve. | Liens directs lorsqu'illustrés, sections atteintes, focus non masqué, sommaire dans le flux sous 1024 puis latéral, schéma sans débordement | Non testé |
-| L05 — Parcours et contact | parcours-mobile.html à 360/768 px ; contact-mobile.html à 320/360/390 px | Lire chronologie et compétences, activer les liens contextuels, revenir à l'accueil. | Contenu lisible, liens locaux, canaux Contact indicatifs non cliquables (comportement attendu), pas de formulaire | Non testé |
-| L06 — 404 | 404-mobile.html à 320/360/1440 px | Lire message, activer retour accueil puis liens secondaires ; vérifier menu sans page active. | Panneau sans hauteur fixe imposée, actions visibles, destinations correctes, pas de redirection automatique | Non testé |
-| L07 — Zoom et tactile | composants et fiche, largeur 360 px ; zoom navigateur normal puis 200 % hors émulation si nécessaire. Sur appareil tactile si disponible | Augmenter zoom, naviguer au clavier, toucher boutons et liens ; si possible activer préférence réduction du mouvement. | Contenus et cibles restent accessibles ; aucun focus obstrué, aucun déplacement/animation essentiel ; noter le dispositif et les limites de l'essai | Non testé |
+| L01 — Menu | composants-mobile.html, 320/360/1024 px | Tab jusqu'au lien d'évitement et menu ; Entrée/Espace pour ouvrir ; Tab dans le menu ; Escape ; sélectionner une ancre. Redimensionner de mobile à desktop puis inversement. | Menu dans le flux sans recouvrir, focus visible, retour bouton lors d'Escape, fermeture et cible atteinte, bascule correctement ; cinq destinations au palier desktop | Réussi (rapporté par le propriétaire ; couverture détaillée non précisée) |
+| L02 — Accueil | accueil-mobile.html, 360/1440 px | Lire la page entière, utiliser les deux actions, le projet phare et le footer. | Actions visibles, ancre illustrative locale atteinte, aucun chevauchement ni débordement | Réussi (rapporté par le propriétaire ; couverture détaillée non précisée) |
+| L03 — Catalogues | catalogue-jeu-video-mobile.html à 360/768 px ; catalogue-web-mobile.html à 360/390 px | Parcourir les cinq cartes, boutons et étiquettes ; navigation entre catalogues. | Une colonne mobile, deux selon le palier tablette prévu ; ordre préservé, médias et libellés non rognés, liens locaux atteints | Réussi (rapporté par le propriétaire ; couverture détaillée non précisée) |
+| L04 — Étude et fiche | etude-federatrice-mobile.html à 360 px ; fiche-individuelle-mobile.html à 320/360/768/1024 px | Passer de l'étude au prototype, cliquer les cinq lignes du sommaire, Tab et retour ; inspecter schéma et preuve. | Liens directs lorsqu'illustrés, sections atteintes, focus non masqué, sommaire dans le flux sous 1024 puis latéral, schéma sans débordement | Réussi (rapporté par le propriétaire ; couverture détaillée non précisée) |
+| L05 — Parcours et contact | parcours-mobile.html à 360/768 px ; contact-mobile.html à 320/360/390 px | Lire chronologie et compétences, activer les liens contextuels, revenir à l'accueil. | Contenu lisible, liens locaux, canaux Contact indicatifs non cliquables (comportement attendu), pas de formulaire | Réussi (rapporté par le propriétaire ; couverture détaillée non précisée) |
+| L06 — 404 | 404-mobile.html à 320/360/1440 px | Lire message, activer retour accueil puis liens secondaires ; vérifier menu sans page active. | Panneau sans hauteur fixe imposée, actions visibles, destinations correctes, pas de redirection automatique | Réussi (rapporté par le propriétaire ; couverture détaillée non précisée) |
+| L07 — Zoom et tactile | composants et fiche, largeur 360 px ; zoom navigateur normal puis 200 % hors émulation si nécessaire. Sur appareil tactile si disponible | Augmenter zoom, naviguer au clavier, toucher boutons et liens ; si possible activer préférence réduction du mouvement. | Contenus et cibles restent accessibles ; aucun focus obstrué, aucun déplacement/animation essentiel ; noter le dispositif et les limites de l'essai | Réussi (rapporté par le propriétaire ; couverture détaillée non précisée) |
 
 Ne pas cocher « réussi » pour un comportement non exécuté (notamment lecteur d'écran, tactile réel, zoom ou réduction du mouvement). Les ancres illustratives peuvent renvoyer dans le même document ; A01 explique cette limite connue.
 
@@ -134,8 +134,33 @@ Ne pas cocher « réussi » pour un comportement non exécuté (notamment lecteu
 - Anomalies : fichier, largeur, action, résultat attendu/observé.
 - Tactile réel / lecteur d'écran / réduction du mouvement : résultats ou non testés.
 
-## 7. Clôture et reprise
+## 7. Résultats des essais locaux rapportés
 
-Audit statique terminé ; résultats locaux attendus. Après retour, consigner essais observés, écarts, décisions de traitement et contrôles reportés explicitement. La clôture de 02.6 ne constitue ni une recette du site intégré ni une certification d'accessibilité. Le routage, la gestion réelle de la 404, les médias, les polices embarquées, le build, les performances et les tests d'intégration restent à réaliser aux sessions 03–05.
+Retour explicite du propriétaire : navigateur Firefox ; aucune remarque.
+
+| Dimensions déclarées (largeur × hauteur, px) | Lecture vis-à-vis de la matrice |
+| --- | --- |
+| 320 × 480 | Largeur de référence 320 |
+| 834 × 1210 | Largeur tablette complémentaire, différente de 768 |
+| 393 × 851 | Largeur mobile complémentaire, proche mais différente de 390 |
+| 360 × 768 | Largeur de référence 360 (768 est la hauteur) |
+
+| Cas | Résultat rapporté |
+| --- | --- |
+| L01 — Menu mobile et clavier | Réussi |
+| L02 — Accueil | Réussi |
+| L03 — Catalogues et grille | Réussi |
+| L04 — Étude fédératrice, fiche et sommaire | Réussi |
+| L05 — Parcours et Contact | Réussi |
+| L06 — Page 404 | Réussi |
+| L07 — Zoom, focus et tactile | Réussi |
+
+Bilan : 7/7 cas déclarés réussis, aucune anomalie signalée. Les dimensions sont rapportées globalement, sans ventilation par fichier, cas ni manipulation ; la version du navigateur, le système, le niveau de zoom, le type d’essai tactile et les contrôles spécifiques de lecteur d’écran/réduction du mouvement ne sont pas précisés. Les largeurs exactes 390, 768, 1024 et 1440 px, dont les paliers desktop, ne sont pas explicitement rapportées ; ne pas assimiler 360 × 768 à un essai à 768 px de largeur. Le résultat L07 est enregistré comme déclaré, sans attribuer de réussite séparée à un sous-test non décrit. Aucun nouvel essai navigateur indépendant par l’assistant. Aucun changement des maquettes.
+
+## 8. Clôture et reprise
+
+Audit statique terminé et résultats locaux reçus. Aucun nouvel écart signalé ; aucun défaut bloquant constaté dans le périmètre statique. Proposition soumise au propriétaire : conserver les compositions v0.1 sans modification ; accepter le bilan des essais déclarés et reporter explicitement les vérifications complémentaires non documentées (largeurs exactes restantes, transition desktop, zoom/focus détaillés, tactile et technologies d’assistance, contraste en situation réelle) à l’intégration et à la recette. Conserver les points A01–A05 en suivi, avec les échéances proposées. Ces décisions de clôture restent à valider.
+
+La clôture de 02.6 ne constitue ni une recette du site intégré ni une certification d'accessibilité. Le routage, la gestion réelle de la 404, les médias, les polices embarquées, le build, les performances et les tests d'intégration restent à réaliser aux sessions 03–05.
 
 Prochaine étape après validation explicite du propriétaire : 02.7 — validation et clôture de la conception visuelle.
