@@ -1,8 +1,8 @@
 # Maquettes mobiles — session 02.6
 
-Version : 0.1.1  
+Version : 0.1.2  
 Date : 2026-12-29  
-Statut : 02.6.1 terminée au niveau conception ; composants v0.1 validés sans modification.
+Statut : 02.6.1 terminée au niveau conception ; 02.6.2 orientations validées, accueil mobile v0.1 réalisé, validation finale attendue.
 
 Références : [maquettes desktop validées](../Desktop/README.md), [design system v0.1.1](../../Design-System.md), [session 02](../../../Session-02-Visual-Design.md).
 
@@ -11,7 +11,7 @@ Références : [maquettes desktop validées](../Desktop/README.md), [design syst
 | Étape | Livraison | État |
 | --- | --- | --- |
 | 02.6.1 | Fondations et composants communs | v0.1 validée sans modification |
-| 02.6.2 | Accueil | À faire |
+| 02.6.2 | Accueil | v0.1 réalisée, à valider |
 | 02.6.3 | Catalogues Jeu vidéo et Web | À faire |
 | 02.6.4 | Étude fédératrice et fiche individuelle | À faire |
 | 02.6.5 | Parcours et Contact | À faire |
@@ -45,3 +45,28 @@ Les exemples sont explicitement illustratifs, pas des preuves réelles ni des do
 ### Validation finale — 02.6.1
 
 Le propriétaire valide explicitement les six points : en-tête mobile fermé et déplié, actions et hiérarchie des boutons, carte projet, sommaire intégré, pied de page compact et cohérence visuelle générale. Aucune modification demandée. Essai local du prototype HTML rapporté concluant par le propriétaire ; navigateur, dimensions et couverture exacte des essais non précisés. Les contrôles exhaustifs multi-largeurs, clavier, focus, contraste et accessibilité restent à effectuer. Les deux sources SVG et HTML restent inchangées. Prochaine étape : 02.6.2 — accueil mobile. La validation de conception ne vaut pas recette de la future interface.
+
+## 02.6.2 — Accueil mobile v0.1
+
+- [Planche vectorielle SVG](accueil-mobile.svg) : composition complète à 360 × 3566 px, menu fermé dans la planche fixe.
+- [Prototype HTML autonome](accueil-mobile.html) : menu dépliable fonctionnel au niveau du prototype, sans chargement réseau, ancres locales illustratives et non les routes réelles du portfolio ; certains accès de fiche renvoient à leur titre dans la même page, pour représenter la destination sans inventer une autre page. Les polices sont locales si disponibles, sinon repli système. La planche n’est pas une capture de navigateur ni une équivalence pixel à pixel du HTML.
+
+### Six orientations validées par le propriétaire
+
+1. Introduction : intitulé professionnel et accroche desktop préservés, jeu vidéo primaire puis web secondaire, actions empilées pleine largeur.
+2. Projet phare : média neutre 16:9 au-dessus de la nature, de l'état, du titre, du texte et du lien vers l'étude de cas ; ambre éditorial réservé au titre de section.
+3. Réalisations : prototype de jeu puis application RPG web ; une colonne mobile, deux à 768 px, pas de carrousel.
+4. Profil et compétences : synthèse et lien vers Parcours, suivis des trois groupes (systèmes de jeu, outils/conception et développement web), avec liens contextuels, sans accordéons.
+5. Contact : invitation professionnelle et action dominante, pied de page commun compact. Ni formulaire, ni CV ni nouvelles coordonnées.
+6. Rythme : sections espacées de 48 px en mobile, marges de 16 px, cartes rembourrées de 16 px, éléments non tronqués et défilement dans le flux. Repli à 320/390 px et adaptation tablette préparés par CSS, sans validation de rendu.
+
+### Contrôles et limites
+
+- SVG analysé en XML, rendu Inkscape à 360 × 3566 px et relu visuellement. La hauteur est indicative et dépend des vrais contenus, polices et médias.
+- HTML analysé : identifiants uniques, ancres locales vers des éléments focalisables, un H1, trois cartes et trois groupes de compétences ; en-tête, pied de page et JavaScript communs identiques au prototype 02.6.1. Syntaxe JS valide et vérification isolée de la logique du menu dans un DOM simulé (ouverture, fermeture, Échap, restitution du focus et basculement de largeur).
+- Tentative de lancement Chromium Playwright : binaire absent ; aucun contrôle de rendu HTML, clavier réel, focus visible, dimensions, zoom, tactile ou performance revendiqué. Tests à mener lors de la validation mobile et de l'intégration.
+- Reprise des textes et désignations génériques du desktop public, sans nouveau nom non autorisé, média inventé, preuve, statut affirmé ou donnée privée. Les emplacements de médias, libellés de travail et ancres de démonstration sont à retirer/remplacer lors de l'intégration. Aucun changement de code applicatif ni de déploiement.
+
+### Validation finale attendue — 02.6.2
+
+Valider la composition complète, la lisibilité et la hiérarchie des six zones, ou préciser les ajustements. Après accord, 02.6.3 — catalogues Jeu vidéo et Web.
