@@ -1,7 +1,7 @@
 # Session 02 — Design et identité visuelle
 
-Version : 0.1.33  
-Statut : 02.1–02.6 terminées au niveau conception ; huit compositions desktop, huit compositions mobiles et composants communs validés ; clôture 02.6 actée ; 02.7 à commencer  
+Version : 0.1.34  
+Statut : 02.1–02.6 terminées au niveau conception ; huit compositions desktop, huit compositions mobiles et composants communs validés ; clôture 02.6 actée ; 02.7 synthèse produite, validation finale attendue  
 Date : 2026-12-29  
 Référence de départ : 624a9b324eb6302d21d988e6aa84dc84ff14e22f
 
@@ -23,7 +23,7 @@ Ne pas modifier le site, créer le socle React, publier des médias privés ou c
 | 02.4 | Design system | Espacements, grilles, composants, états focus/hover/actif, médias et interactions | Terminée — choix de conception validés par le propriétaire |
 | 02.5 | Maquettes desktop | Accueil, catalogues, fiche fédératrice, fiche individuelle, parcours et contact ; état introuvable | Terminée au niveau conception — huit compositions v0.1 validées |
 | 02.6 | Maquettes mobile | Adaptations des pages et de la navigation ; vérification aux largeurs cibles | Terminée au niveau conception — clôture validée par le propriétaire ; contrôles complémentaires reportés à l’intégration |
-| 02.7 | Validation et clôture | Charte et maquettes approuvées, contrôles documentés et point de reprise pour le socle | À faire |
+| 02.7 | Validation et clôture | Charte et maquettes approuvées, contrôles documentés et point de reprise pour le socle | En cours — Design-Handoff v0.1.0 produit, validation finale attendue |
 
 ## 3. Étape 02.1 — Direction artistique validée
 
@@ -252,3 +252,9 @@ Voir [les maquettes desktop et le suivi](Design/Mockups/Desktop/README.md). Accu
 02.6.7 — Retour des essais locaux : Le propriétaire rapporte sept cas d’essai local L01–L07 réussis sous Firefox, sans remarque ni anomalie, aux dimensions déclarées 320 × 480, 834 × 1210, 393 × 851 et 360 × 768 px (largeur × hauteur). Résultats agrégés par cas, sans ventilation par fichier et dimension ; version de Firefox, système, zoom exact, dispositif tactile et tests de lecteur d’écran/réduction du mouvement non précisés. Les largeurs 320 et 360 sont celles de la matrice, 393 et 834 sont des dimensions complémentaires ; 390, 768, 1024 et 1440 de largeur ne sont pas explicitement rapportées. Aucun nouvel essai navigateur indépendant par l’assistant. Aucun écart nouveau signalé ; conservation des sources v0.1, report des contrôles complémentaires à l’intégration et maintien des points A01–A05 validés par le propriétaire. Voir [rapport v0.1.1](Design/Mockups/Mobile/Validation-Report.md).
 
 **Clôture 02.6 —** Le propriétaire valide explicitement les six points : bilan des contrôles statiques, résultats des sept cas d’essai locaux rapportés réussis sous Firefox, conservation sans modification des maquettes et composants v0.1, report des contrôles complémentaires à l’intégration, maintien des points de vigilance A01–A05 et clôture de la session 02.6. La session 02.6 est close au niveau conception ; les limitations du rapport restent applicables. Aucune couverture exhaustive, certification d’accessibilité ni recette du futur site n’est revendiquée. Les vérifications non documentées (largeurs exactes restantes, transition desktop, zoom/focus détaillés, tactile, technologies d’assistance et contrastes réels) sont reportées à l’intégration et à la recette. Les huit compositions desktop, huit compositions mobiles, composants communs et leurs sources sont préservés. Aucun changement de site, routage ou déploiement. Prochaine étape : 02.7 — validation et clôture de la conception visuelle. Voir [rapport v0.1.2](Design/Mockups/Mobile/Validation-Report.md).
+
+## 10. Étape 02.7 — Transmission et validation générale
+
+Les six orientations préliminaires 02.7 sont validées par le propriétaire : consolidation de l’identité et conservation du design system, des seize compositions et composants v0.1 sans modification ; création du document de transmission ; maintien des points A01–A05 et report des contrôles complémentaires ; préparation de la session 03. Le Design-Handoff v0.1.0 rassemble les références, jetons, conventions, inventaire, exigences d’intégration, résultats et limites, et décisions techniques ouvertes. Les 41 fichiers de référence (sept SVG de monogramme, 32 SVG/HTML des seize compositions et deux sources de composants mobiles) ont été vérifiés présents au commit de référence, sans modification ni nouveau test de rendu. Aucun code applicatif, dépendance, route, paramètre de déploiement ou contenu privé ajouté. Validation finale du document et clôture de la session 02 attendues.
+
+Voir [Design-Handoff.md](Design/Design-Handoff.md). Les documents de conception et les sources SVG/HTML sont inchangés ; le rapport de contrôle v0.1.2 reste la référence pour les résultats et limites. Après validation explicite du propriétaire, clôturer 02 puis ouvrir 03 afin de déterminer le socle détaillé avant d’initialiser l’application.
