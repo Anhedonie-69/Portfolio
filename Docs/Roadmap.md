@@ -1,6 +1,6 @@
 # Feuille de route — refonte du portfolio
 
-Version : 0.1.40  
+Version : 0.1.41  
 Statut : feuille de route initiale validée ; détail des sessions à préciser progressivement  
 Date : 2026-12-29
 
@@ -10,7 +10,7 @@ Les sessions décrivent des livrables et des points de validation, pas des éch�
 | --- | --- | --- | --- |
 | 00 — Initialisation | Auditer, fixer la vision et organiser les travaux | Audit, décisions, documentation, validation du cadre | Terminée — clôture validée par le propriétaire |
 | 01 — Conception fonctionnelle | Structurer les parcours, les contenus et la navigation | Arborescence et exigences v1 approuvées ; sélection des contenus et suivi des autorisations | Terminée — clôture validée par le propriétaire |
-| 02 — Design | Définir l'identité et les composants visuels | Maquettes desktop/mobile, palette, typographie, monogramme, états et interactions validés | En cours — 02.6.7 à commencer |
+| 02 — Design | Définir l'identité et les composants visuels | Maquettes desktop/mobile, palette, typographie, monogramme, états et interactions validés | En cours — 02.6.7 audit statique réalisé, essais locaux et validation finale attendus |
 | 03 — Socle et implémentation | Initialiser React/Vite/Tailwind, configurer routage, composants et pages | Build local reproductible, pages principales et navigation opérationnelles | À faire |
 | 04 — Intégration des réalisations | Présenter les projets et les preuves techniques disponibles | Fiches et médias approuvés, statuts exacts, liens et contenus réels | À faire |
 | 05 — Validation | Tester le site, ses parcours et le build de production | Rapport des tests, anomalies, contrôles responsive/accessibilité/performance et liens | À faire |
@@ -55,3 +55,5 @@ Les maquettes dépendent des parcours et contenus. L'implémentation ne débute 
 02.6.5 : Les six orientations préliminaires sont validées par le propriétaire ; pages Parcours et Contact mobiles v0.1 validées sans modification sur les six points de composition. Parcours : introduction et qualification, quatre groupes de compétences liés aux réalisations en une colonne, chronologie verticale de trois catégories illustratives, accès aux catalogues et au contact. Contact : trois canaux indicatifs sans liens externes ni formulaire, accès au parcours et aux catalogues. SVG 360 × 3040 et 360 × 1146 rendus et relus ; deux HTML autonomes avec navigation locale, structure, ancres et logique isolée du menu vérifiées. Rendu navigateur non effectué (Chromium indisponible). Informations et dates à confirmer, CV réservé aux candidatures ; aucun nouveau contenu privé ni changement du site. Voir [Maquettes mobiles](Design/Mockups/Mobile/README.md). Prochaine étape : 02.6.6.
 
 02.6.6 : Les six orientations préliminaires sont validées par le propriétaire ; page introuvable mobile v0.1 validée sans modification sur les six points de composition. Panneau centré avec angles cyan, code 404 à 96 px à 360 px, titre 34 px et message neutre, retour à l’accueil pleine largeur, deux liens secondaires empilés, en-tête et pied de page communs sans état de page active. SVG 360 × 891 rendu et relu ; HTML autonome, liens locaux, structure et logique isolée du menu vérifiés. Rendu navigateur non effectué (Chromium indisponible). Aucun changement de site, routage ou déploiement. Voir [Maquettes mobiles](Design/Mockups/Mobile/README.md). Prochaine étape : 02.6.7.
+
+02.6.7 : Les six axes de contrôle et la méthode analyse statique + essais locaux guidés sont validés par le propriétaire. Audit transversal des huit compositions mobiles et du prototype commun : neuf HTML et neuf SVG analysés, neuf SVG rendus à leurs dimensions, 169 liens locaux résolus (77 ancres internes, 73 liens de fichiers seuls, 19 liens de fichiers avec fragment), neuf scripts identiques vérifiés et testés sur DOM simulé ; palette, monogramme, titres, menus et contrastes nominaux cohérents. Comparaison des huit HTML desktop concernant les titres et l’ordre des catalogues. Écarts et limites documentés ; aucun défaut bloquant constaté dans le périmètre statique, aucune maquette modifiée. Chromium indisponible : contrôles navigateur, matrice des largeurs, clavier réel, tactile, zoom, focus visible et débordements non exécutés. Essais locaux guidés attendus, puis validation finale. Voir [rapport de contrôle](Design/Mockups/Mobile/Validation-Report.md). Étape suivante après clôture explicite : 02.7.

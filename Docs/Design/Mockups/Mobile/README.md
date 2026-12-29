@@ -1,8 +1,8 @@
 # Maquettes mobiles — session 02.6
 
-Version : 0.1.11  
+Version : 0.1.12  
 Date : 2026-12-29  
-Statut : 02.6.1 à 02.6.6 validées au niveau conception ; les huit compositions mobiles v0.1 et les composants communs sont validés ; contrôles et clôture 02.6.7 à réaliser.
+Statut : 02.6.1 à 02.6.6 validées au niveau conception ; 02.6.7 plan validé, audit statique transversal réalisé, essais locaux guidés et clôture attendus.
 
 Références : [maquettes desktop validées](../Desktop/README.md), [design system v0.1.1](../../Design-System.md), [session 02](../../../Session-02-Visual-Design.md).
 
@@ -16,7 +16,7 @@ Références : [maquettes desktop validées](../Desktop/README.md), [design syst
 | 02.6.4 | Étude fédératrice et fiche individuelle | v0.1 validées sans modification |
 | 02.6.5 | Parcours et Contact | v0.1 validées sans modification |
 | 02.6.6 | Page introuvable | v0.1 validée sans modification |
-| 02.6.7 | Contrôles et clôture des maquettes mobiles | À faire |
+| 02.6.7 | Contrôles et clôture des maquettes mobiles | Rapport v0.1 — essais locaux et validation finale attendus |
 
 ## 02.6.1 — Composants communs v0.1
 
@@ -176,3 +176,9 @@ Le propriétaire valide explicitement les six points : maquette mobile Parcours,
 Le propriétaire valide explicitement les six points : composition générale de la maquette mobile 404, traitement typographique du code 404, message explicatif et hiérarchie visuelle, retour à l’accueil comme action principale, présentation des accès secondaires, navigation commune et cohérence visuelle. Aucune modification demandée. Les deux sources SVG et HTML restent inchangées. Aucun nouvel essai HTML n’est rapporté pour cette étape ; les contrôles de rendu navigateur, responsive, clavier et accessibilité restent à effectuer. Prochaine étape : 02.6.7 — contrôles et clôture des maquettes mobiles.
 
 Les huit compositions mobiles sont validées au niveau conception. La clôture de la session 02.6 reste conditionnée au bilan des contrôles et à la validation du propriétaire.
+
+## 02.6.7 — Contrôles et clôture des maquettes mobiles
+
+Les six axes de contrôle et la méthode analyse statique + essais locaux guidés sont validés par le propriétaire. Audit transversal des huit compositions mobiles et du prototype commun : neuf HTML et neuf SVG analysés, neuf SVG rendus à leurs dimensions, 169 liens locaux résolus (77 ancres internes, 73 liens de fichiers seuls, 19 liens de fichiers avec fragment), neuf scripts identiques vérifiés et testés sur DOM simulé ; palette, monogramme, titres, menus et contrastes nominaux cohérents. Comparaison des huit HTML desktop concernant les titres et l’ordre des catalogues. Écarts et limites documentés ; aucun défaut bloquant constaté dans le périmètre statique, aucune maquette modifiée. Chromium indisponible : contrôles navigateur, matrice des largeurs, clavier réel, tactile, zoom, focus visible et débordements non exécutés. Essais locaux guidés attendus, puis validation finale.
+
+Voir le [rapport de contrôle v0.1 et le protocole local](Validation-Report.md) : résultats statiques, matrice responsive, écarts, priorités et cas d’essai. Les 18 sources des maquettes mobiles restent inchangées. Les résultats d’essais réels seront consignés séparément ; aucune clôture implicite de 02.6 ni validation d’accessibilité ou de fonctionnement du futur site.
