@@ -1,8 +1,8 @@
 # Maquettes mobiles — session 02.6
 
-Version : 0.1.0  
+Version : 0.1.1  
 Date : 2026-12-29  
-Statut : orientations 02.6.1 validées ; composants v0.1 réalisés, validation finale attendue.
+Statut : 02.6.1 terminée au niveau conception ; composants v0.1 validés sans modification.
 
 Références : [maquettes desktop validées](../Desktop/README.md), [design system v0.1.1](../../Design-System.md), [session 02](../../../Session-02-Visual-Design.md).
 
@@ -10,7 +10,7 @@ Références : [maquettes desktop validées](../Desktop/README.md), [design syst
 
 | Étape | Livraison | État |
 | --- | --- | --- |
-| 02.6.1 | Fondations et composants communs | v0.1 réalisée, à valider |
+| 02.6.1 | Fondations et composants communs | v0.1 validée sans modification |
 | 02.6.2 | Accueil | À faire |
 | 02.6.3 | Catalogues Jeu vidéo et Web | À faire |
 | 02.6.4 | Étude fédératrice et fiche individuelle | À faire |
@@ -38,10 +38,10 @@ Références : [maquettes desktop validées](../Desktop/README.md), [design syst
 - SVG analysé comme XML, rendu Inkscape à 792 × 1130 px, relu visuellement puis ajusté pour réserver suffisamment de hauteur au lien de fiche.
 - HTML analysé : identifiants uniques, ancres locales résolues, bouton et attributs de navigation, landmarks et titre principal présents. Code JavaScript analysé avec Node. Vérification isolée dans un DOM simulé : ouverture/fermeture, libellé et attributs, Échap/retour du focus, sélection/focus de la cible, basculement de largeur. Ce contrôle ne teste ni le DOM réel, ni les événements clavier natifs, ni les dimensions calculées par un navigateur.
 - Largeurs calculées selon le design system : 320 → 288 px, 360 → 328 px, 390 → 358 px, 768 → 720 px (deux cartes 348 px), 1440 → 1248 px (deux cartes 612 px).
-- Chromium système : exécutable manquant ; Chromium Playwright : binaire absent. Rendu HTML, absence effective de débordement (320/360/390/768/1024/1440), zoom, clavier, focus visible, contrastes en situation et comportement tactile restent à vérifier sur navigateur, puis à l'intégration. Aucune certification d'accessibilité.
+- Chromium système : exécutable manquant ; Chromium Playwright : binaire absent dans l'environnement de travail. Essai local du HTML signalé concluant par le propriétaire, couverture non précisée. Les contrôles systématiques du rendu et des débordements (320/360/390/768/1024/1440), zoom, clavier, focus visible, contrastes en situation et comportement tactile restent à effectuer sur navigateur, puis à l'intégration. Aucune certification d'accessibilité.
 
 Les exemples sont explicitement illustratifs, pas des preuves réelles ni des données métier validées. Aucun nom de projet non public, source privée, image de jeu, coordonnées supplémentaires ou contenu confidentiel n'est ajouté. Aucune modification du site ni de GitHub Pages.
 
-### Validation finale attendue
+### Validation finale — 02.6.1
 
-Valider la composition et les états de l'en-tête, les actions empilées, la carte, le sommaire et le pied de page, ou demander des modifications. Après accord, 02.6.2 — accueil mobile. La validation graphique ne vaut pas validation de rendu navigateur ni d'accessibilité de la future interface.
+Le propriétaire valide explicitement les six points : en-tête mobile fermé et déplié, actions et hiérarchie des boutons, carte projet, sommaire intégré, pied de page compact et cohérence visuelle générale. Aucune modification demandée. Essai local du prototype HTML rapporté concluant par le propriétaire ; navigateur, dimensions et couverture exacte des essais non précisés. Les contrôles exhaustifs multi-largeurs, clavier, focus, contraste et accessibilité restent à effectuer. Les deux sources SVG et HTML restent inchangées. Prochaine étape : 02.6.2 — accueil mobile. La validation de conception ne vaut pas recette de la future interface.

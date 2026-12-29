@@ -1,6 +1,6 @@
 # Feuille de route — refonte du portfolio
 
-Version : 0.1.29  
+Version : 0.1.30  
 Statut : feuille de route initiale validée ; détail des sessions à préciser progressivement  
 Date : 2026-12-29
 
@@ -10,7 +10,7 @@ Les sessions décrivent des livrables et des points de validation, pas des éch�
 | --- | --- | --- | --- |
 | 00 — Initialisation | Auditer, fixer la vision et organiser les travaux | Audit, décisions, documentation, validation du cadre | Terminée — clôture validée par le propriétaire |
 | 01 — Conception fonctionnelle | Structurer les parcours, les contenus et la navigation | Arborescence et exigences v1 approuvées ; sélection des contenus et suivi des autorisations | Terminée — clôture validée par le propriétaire |
-| 02 — Design | Définir l'identité et les composants visuels | Maquettes desktop/mobile, palette, typographie, monogramme, états et interactions validés | En cours — 02.6.1 |
+| 02 — Design | Définir l'identité et les composants visuels | Maquettes desktop/mobile, palette, typographie, monogramme, états et interactions validés | En cours — 02.6.2 à commencer |
 | 03 — Socle et implémentation | Initialiser React/Vite/Tailwind, configurer routage, composants et pages | Build local reproductible, pages principales et navigation opérationnelles | À faire |
 | 04 — Intégration des réalisations | Présenter les projets et les preuves techniques disponibles | Fiches et médias approuvés, statuts exacts, liens et contenus réels | À faire |
 | 05 — Validation | Tester le site, ses parcours et le build de production | Rapport des tests, anomalies, contrôles responsive/accessibilité/performance et liens | À faire |
@@ -44,4 +44,4 @@ Les maquettes dépendent des parcours et contenus. L'implémentation ne débute 
 
 **Clôture 02.5 —** 02.5.5 : maquette 404 desktop v0.1 validée sans modification. Les huit compositions desktop sont approuvées. Prochaine étape : 02.6 — maquettes mobile. Les sources SVG/HTML restent inchangées ; rendu 404, tests navigateur, accessibilité et routage restent à vérifier. Aucun changement applicatif ni publication.
 
-**02.6 — maquettes mobiles.** 02.6.1 : les sept orientations préliminaires sont validées par le propriétaire ; composants communs v0.1 réalisés (planche SVG et prototype HTML autonome), validation graphique finale attendue. Référence 360 px, contrôles complémentaires 320/390/768 px ; navigation statique dans le flux, cartes en colonne, sommaire intégré, pied de page compact, échelle et marges validées. SVG rendu et relu ; HTML et JS analysés, ancres locales contrôlées et logique du menu vérifiée sur DOM simulé. Rendu HTML et interactions navigateur non testés (Chromium indisponible). Aucun code du site modifié. [Maquettes mobiles](Design/Mockups/Mobile/README.md). Séquence : 02.6.1 composants ; 02.6.2 accueil ; 02.6.3 catalogues ; 02.6.4 fiches ; 02.6.5 parcours/contact ; 02.6.6 404 ; 02.6.7 contrôles et clôture. Prochaine étape après accord : 02.6.2.
+**02.6 — maquettes mobiles.** 02.6.1 : les sept orientations préliminaires sont validées par le propriétaire ; composants communs v0.1 (planche SVG et prototype HTML autonome) validés sans modification : en-tête, actions, carte, sommaire, pied de page et cohérence générale. Référence 360 px, contrôles complémentaires 320/390/768 px ; navigation statique dans le flux, cartes en colonne, sommaire intégré, pied de page compact, échelle et marges validées. SVG rendu et relu ; HTML et JS analysés, ancres locales contrôlées et logique du menu vérifiée sur DOM simulé. Rendu HTML et interactions navigateur non contrôlés par l'assistant (Chromium indisponible). Essai local du prototype HTML rapporté concluant par le propriétaire ; navigateur, dimensions et couverture exacte des essais non précisés. Les contrôles exhaustifs multi-largeurs, clavier, focus, contraste et accessibilité restent à effectuer. Aucun code du site modifié. [Maquettes mobiles](Design/Mockups/Mobile/README.md). Séquence : 02.6.1 composants ; 02.6.2 accueil ; 02.6.3 catalogues ; 02.6.4 fiches ; 02.6.5 parcours/contact ; 02.6.6 404 ; 02.6.7 contrôles et clôture. Prochaine étape : 02.6.2.
