@@ -1,8 +1,8 @@
 # Maquettes desktop — session 02.5
 
-Version : 0.1.9  
-Statut : accueil desktop v0.1 validé au niveau conception (02.5.1) ; catalogues desktop v0.1 validés au niveau conception (02.5.2) ; étude fédératrice et fiche individuelle v0.1 validées au niveau conception (02.5.3) ; Parcours et Contact v0.1 validés au niveau conception (02.5.4)  
-Date : 2026-12-28
+Version : 0.1.10  
+Statut : les huit compositions desktop v0.1 sont validées au niveau conception ; session 02.5 clôturée  
+Date : 2026-12-29
 
 Références : [design system v0.1.1](../../Design-System.md), [conception fonctionnelle 01.3](../../../Session-01-Functional-Design.md), [cahier des charges v1.0.0](../../../Functional-Requirements.md).
 
@@ -175,7 +175,7 @@ Les deux compositions v0.1 sont validées ; les fichiers SVG et HTML restent inc
 
 Deux SVG analysés comme XML, rendus à leur résolution avec Inkscape et relus visuellement. Deux HTML autonomes analysés avec un parseur HTML ; Chromium est présent sous forme de lanceur mais son exécutable manque, donc aucun rendu navigateur, test de navigation, focus, accessibilité ou responsive revendiqué. Les planches et HTML représentent la même composition sans garantie pixel à pixel. Les liens sont illustratifs, pas des actions fonctionnelles. Les exemples de chronologie, informations exactes et associations de compétences restent à vérifier et autoriser. Aucun code applicatif ni configuration Pages modifié.
 
-### Validation finale attendue
+### Validation finale
 
 Les deux compositions v0.1 sont validées sans modification par le propriétaire. Les SVG et HTML restent inchangés. Cette validation graphique ne vaut ni autorisation de diffusion des informations exactes ni validation du rendu navigateur. Prochaine étape : 02.5.5 — état introuvable, puis 02.6 — mobile.
 
@@ -189,4 +189,6 @@ Les deux compositions v0.1 sont validées sans modification par le propriétaire
 Le bandeau de travail ne fait pas partie du site. Aucun code applicatif ni configuration Pages modifié.
 
 
-**Clôture 02.5 —** 02.5.5 : maquette 404 desktop v0.1 validée sans modification. Les neuf compositions desktop sont approuvées. Prochaine étape : 02.6 — maquettes mobile. Les sources SVG/HTML restent inchangées ; rendu 404, tests navigateur, accessibilité et routage restent à vérifier. Aucun changement applicatif ni publication.
+**Clôture 02.5 —** 02.5.5 : maquette 404 desktop v0.1 validée sans modification. Les huit compositions desktop sont approuvées. Prochaine étape : 02.6 — maquettes mobile. Les sources SVG/HTML restent inchangées ; rendu 404, tests navigateur, accessibilité et routage restent à vérifier. Aucun changement applicatif ni publication.
+
+La suite est suivie dans les [maquettes mobiles](../Mobile/README.md). Ce décompte concerne les compositions de pages, non les neuf fiches de réalisation prévues.

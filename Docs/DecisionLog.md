@@ -1,6 +1,6 @@
 # Registre des décisions
 
-Date : 2026-12-28
+Date : 2026-12-29
 
 Ce registre indexe les décisions actées et les sujets ouverts ; les documents de référence conservent leurs détails et justifications.
 
@@ -50,19 +50,21 @@ Ce registre indexe les décisions actées et les sujets ouverts ; les documents 
 | Catalogues desktop (02.5.2) | Structure commune, hiérarchie et ordre des deux catalogues, présentation des cartes validés ; application RPG web dans les deux domaines avec une fiche et une source de données uniques. Contenus exacts à vérifier et autoriser | [Maquettes desktop](Design/Mockups/Desktop/README.md) |
 | Étude fédératrice et fiche individuelle desktop (02.5.3) | Compositions v0.1 validées : étude fédératrice, structure commune adaptable, sommaire latéral sticky desktop, systèmes et choix techniques, preuves, limites et navigation contextuelle. Contenus exacts, autorisations, interaction et rendu final à vérifier | [Maquettes desktop](Design/Mockups/Desktop/README.md) |
 | Parcours et Contact desktop (02.5.4) | Composition générale Parcours, groupes de compétences liés aux réalisations, chronologie verticale, composition épurée Contact et navigation contextuelle approuvés ; maquettes v0.1 validées sans modification | [Maquettes desktop](Design/Mockups/Desktop/README.md) |
-
 | Page introuvable desktop (02.5.5) | Cinq orientations approuvées ; composition v0.1 validée sans modification | [Maquettes desktop](Design/Mockups/Desktop/README.md) |
+| Préparation mobile (02.6.1) | Sept sous-étapes ; référence 360 px et contrôles 320/390/768 ; menu statique dans le flux ; colonne unique mobile ; sommaire intégré ; pied de page compact ; typographie et espacements mobiles validés. Composants v0.1 réalisés, validation finale attendue. | [Maquettes mobiles](Design/Mockups/Mobile/README.md) |
 
 ## Décisions à instruire et valider
 
 - Médias et contenu précis des réalisations à vérifier et autoriser ; critères d'acceptation validés mais résultats de tests encore à établir.
 - Choix technique du routage compatible avec la publication statique.
 - Configuration des dépendances, version de Node, structure React et stratégie de tests.
-- Maquettes mobile à définir selon le design system v0.1.1 ; fichiers de polices exacts, licences associées et rendu final à contrôler.
+- Composants mobiles v0.1 à valider graphiquement puis compositions des pages à définir selon le design system v0.1.1 ; fichiers de polices exacts, licences associées et rendu final à contrôler.
 - Liste des médias, sources et documents autorisés à paraître.
 - Stratégie GitHub Actions et plan de migration/retour arrière.
 
 Ajouter un ADR pour toute décision technique structurante, en distinguant proposition, décision et validation effective.
 
 
-**Clôture 02.5 —** 02.5.5 : maquette 404 desktop v0.1 validée sans modification. Les neuf compositions desktop sont approuvées. Prochaine étape : 02.6 — maquettes mobile. Les sources SVG/HTML restent inchangées ; rendu 404, tests navigateur, accessibilité et routage restent à vérifier. Aucun changement applicatif ni publication.
+**Clôture 02.5 —** 02.5.5 : maquette 404 desktop v0.1 validée sans modification. Les huit compositions desktop sont approuvées. Prochaine étape : 02.6 — maquettes mobile. Les sources SVG/HTML restent inchangées ; rendu 404, tests navigateur, accessibilité et routage restent à vérifier. Aucun changement applicatif ni publication.
+
+02.6.1 : les sept orientations préliminaires sont validées par le propriétaire ; composants communs v0.1 réalisés (planche SVG et prototype HTML autonome), validation graphique finale attendue. Référence 360 px, contrôles complémentaires 320/390/768 px ; navigation statique dans le flux, cartes en colonne, sommaire intégré, pied de page compact, échelle et marges validées. SVG rendu et relu ; HTML et JS analysés, ancres locales contrôlées et logique du menu vérifiée sur DOM simulé. Rendu HTML et interactions navigateur non testés (Chromium indisponible). Aucun code du site modifié.

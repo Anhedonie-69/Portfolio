@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="1130" viewBox="0 0 792 1130" role="img" aria-labelledby="title desc"><title id="title">Composants mobiles — 02.6.1 v0.1</title><desc id="desc">Spécimens à 360 pixels : en-tête fermé et déplié, actions, carte projet, sommaire dans le flux et pied de page.</desc>
+<rect x="0" y="0" width="792" height="1130" rx="0" fill="#223142"/>
+<text x="24" y="36" font-family="Space Grotesk, sans-serif" font-size="27" fill="#F2F4F7" font-weight="700" text-anchor="start">Composants mobiles · v0.1</text>
+<text x="24" y="61" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Session 02.6.1 · spécimens 360 px · contenus illustratifs</text>
+<text x="24" y="94" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="600" text-anchor="start">En-tête — menu fermé</text>
+<rect x="24" y="106" width="360" height="128" rx="0" fill="#111720" stroke="#39495A"/>
+<g transform="translate(40 118) scale(.3125)"><path fill="#62D9E8" d="M8 21H44V29H16V57H8Z M120 107H84V99H112V71H120Z"/><path fill="#F2F4F7" fill-rule="evenodd" d="M22 41H46L60 53V59L54 64L60 69V75L48 87H22Z M32 50V60H44L50 56V54L45 50Z M32 68V78H45L50 73V72L45 68Z"/><path fill="#F2F4F7" d="M66 41H76L86 55L96 41H106V87H96V58L86 72L76 58V87H66Z"/></g>
+<text x="88" y="144" font-family="Space Grotesk, sans-serif" font-size="16" fill="#F2F4F7" font-weight="600" text-anchor="start">Bruno Martignat</text>
+<rect x="276" y="116" width="92" height="44" rx="8" fill="#111720" stroke="#74889E"/>
+<path d="M289 132L304 132" stroke="#F2F4F7" stroke-width="1.8" fill="none"/>
+<path d="M289 138L304 138" stroke="#F2F4F7" stroke-width="1.8" fill="none"/>
+<path d="M289 144L304 144" stroke="#F2F4F7" stroke-width="1.8" fill="none"/>
+<text x="312" y="143" font-family="Inter, sans-serif" font-size="15" fill="#F2F4F7" font-weight="600" text-anchor="start">Menu</text>
+<path d="M24 170L384 170" stroke="#39495A" stroke-width="1" fill="none"/>
+<text x="40" y="214" font-family="Space Grotesk, sans-serif" font-size="34" fill="#F2F4F7" font-weight="700" text-anchor="start">Accueil</text>
+<text x="408" y="94" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="600" text-anchor="start">En-tête — menu déplié</text>
+<rect x="408" y="106" width="360" height="376" rx="0" fill="#111720" stroke="#39495A"/>
+<g transform="translate(424 118) scale(.3125)"><path fill="#62D9E8" d="M8 21H44V29H16V57H8Z M120 107H84V99H112V71H120Z"/><path fill="#F2F4F7" fill-rule="evenodd" d="M22 41H46L60 53V59L54 64L60 69V75L48 87H22Z M32 50V60H44L50 56V54L45 50Z M32 68V78H45L50 73V72L45 68Z"/><path fill="#F2F4F7" d="M66 41H76L86 55L96 41H106V87H96V58L86 72L76 58V87H66Z"/></g>
+<text x="472" y="144" font-family="Space Grotesk, sans-serif" font-size="16" fill="#F2F4F7" font-weight="600" text-anchor="start">Bruno Martignat</text>
+<rect x="652" y="116" width="100" height="44" rx="8" fill="#111720" stroke="#74889E"/>
+<path d="M665 131L677 143" stroke="#F2F4F7" stroke-width="1.8" fill="none"/>
+<path d="M677 131L665 143" stroke="#F2F4F7" stroke-width="1.8" fill="none"/>
+<text x="688" y="143" font-family="Inter, sans-serif" font-size="15" fill="#F2F4F7" font-weight="600" text-anchor="start">Fermer</text>
+<rect x="424" y="170" width="328" height="44" rx="4" fill="#1A2532"/>
+<rect x="424" y="170" width="2" height="44" rx="0" fill="#62D9E8"/>
+<path d="M438 203L488 203" stroke="#62D9E8" stroke-width="1" fill="none"/>
+<text x="438" y="198" font-family="Inter, sans-serif" font-size="16" fill="#62D9E8" font-weight="600" text-anchor="start">Accueil</text>
+<text x="438" y="246" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="600" text-anchor="start">Jeu vidéo</text>
+<text x="438" y="294" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="600" text-anchor="start">Web</text>
+<text x="438" y="342" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="600" text-anchor="start">Parcours</text>
+<text x="438" y="390" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="600" text-anchor="start">Contact</text>
+<path d="M408 418L768 418" stroke="#39495A" stroke-width="1" fill="none"/>
+<text x="424" y="462" font-family="Space Grotesk, sans-serif" font-size="34" fill="#F2F4F7" font-weight="700" text-anchor="start">Accueil</text>
+<text x="24" y="272" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="600" text-anchor="start">Actions empilées</text>
+<rect x="24" y="284" width="360" height="180" rx="0" fill="#111720" stroke="#39495A"/>
+<text x="40" y="327" font-family="Space Grotesk, sans-serif" font-size="26" fill="#F2F4F7" font-weight="600" text-anchor="start">Actions</text>
+<rect x="40" y="340" width="328" height="48" rx="8" fill="#62D9E8" stroke="#62D9E8"/>
+<text x="204" y="370" font-family="Inter, sans-serif" font-size="15" fill="#111720" font-weight="600" text-anchor="middle">Projets jeu vidéo  →</text>
+<rect x="40" y="400" width="328" height="48" rx="8" fill="#111720" stroke="#74889E"/>
+<text x="204" y="430" font-family="Inter, sans-serif" font-size="15" fill="#F2F4F7" font-weight="600" text-anchor="middle">Projets web  →</text>
+<text x="24" y="502" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="600" text-anchor="start">Sommaire dans le flux</text>
+<rect x="24" y="514" width="360" height="320" rx="0" fill="#111720" stroke="#39495A"/>
+<rect x="40" y="530" width="328" height="288" rx="12" fill="#1A2532" stroke="#39495A"/>
+<text x="56" y="565" font-family="Space Grotesk, sans-serif" font-size="21" fill="#F2F4F7" font-weight="600" text-anchor="start">Dans cette fiche</text>
+<text x="56" y="606" font-family="Inter, sans-serif" font-size="15" fill="#62D9E8" font-weight="400" text-anchor="start">Contexte et objectif</text>
+<text x="350" y="606" font-family="Inter, sans-serif" font-size="16" fill="#62D9E8" font-weight="400" text-anchor="end">↓</text>
+<path d="M56 622L352 622" stroke="#39495A" stroke-width="1" fill="none"/>
+<text x="56" y="650" font-family="Inter, sans-serif" font-size="15" fill="#62D9E8" font-weight="400" text-anchor="start">Contribution</text>
+<text x="350" y="650" font-family="Inter, sans-serif" font-size="16" fill="#62D9E8" font-weight="400" text-anchor="end">↓</text>
+<path d="M56 666L352 666" stroke="#39495A" stroke-width="1" fill="none"/>
+<text x="56" y="694" font-family="Inter, sans-serif" font-size="15" fill="#62D9E8" font-weight="400" text-anchor="start">Choix techniques</text>
+<text x="350" y="694" font-family="Inter, sans-serif" font-size="16" fill="#62D9E8" font-weight="400" text-anchor="end">↓</text>
+<path d="M56 710L352 710" stroke="#39495A" stroke-width="1" fill="none"/>
+<text x="56" y="738" font-family="Inter, sans-serif" font-size="15" fill="#62D9E8" font-weight="400" text-anchor="start">Preuves et validation</text>
+<text x="350" y="738" font-family="Inter, sans-serif" font-size="16" fill="#62D9E8" font-weight="400" text-anchor="end">↓</text>
+<path d="M56 754L352 754" stroke="#39495A" stroke-width="1" fill="none"/>
+<text x="56" y="782" font-family="Inter, sans-serif" font-size="15" fill="#62D9E8" font-weight="400" text-anchor="start">État et perspectives</text>
+<text x="350" y="782" font-family="Inter, sans-serif" font-size="16" fill="#62D9E8" font-weight="400" text-anchor="end">↓</text>
+<text x="408" y="520" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="600" text-anchor="start">Carte projet — média illustratif</text>
+<rect x="408" y="532" width="360" height="496" rx="0" fill="#111720" stroke="#39495A"/>
+<rect x="424" y="548" width="328" height="464" rx="12" fill="#1A2532" stroke="#39495A"/>
+<rect x="441" y="565" width="294" height="165.375" rx="12" fill="#111720" stroke="#74889E" stroke-dasharray="5 5"/>
+<g transform="translate(574 593)" stroke="#B5BFCE" stroke-width="1.5" fill="none"><rect x="3" y="5" width="26" height="22" rx="3"/><circle cx="11" cy="12" r="2"/><path d="m5 23 8-7 5 5 5-7 5 6"/></g>
+<text x="588" y="651" font-family="Inter, sans-serif" font-size="16" fill="#F2F4F7" font-weight="600" text-anchor="middle">Emplacement de média</text>
+<text x="588" y="675" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="middle">Non preuve · ratio 16:9</text>
+<rect x="441" y="746" width="96" height="28" rx="6" fill="#223142" stroke="#39495A"/>
+<text x="449" y="765" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Prototype</text>
+<text x="549" y="765" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">État à vérifier</text>
+<text x="441" y="806" font-family="Space Grotesk, sans-serif" font-size="21" fill="#F2F4F7" font-weight="600" text-anchor="start">Prototype de jeu</text>
+<text x="441" y="836" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="400" text-anchor="start">Synthèse des systèmes et de la</text>
+<text x="441" y="862" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="400" text-anchor="start">démarche du projet, à préciser</text>
+<text x="441" y="888" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="400" text-anchor="start">avant publication.</text>
+<rect x="441" y="908" width="190" height="28" rx="6" fill="#1A2532" stroke="#39495A"/>
+<text x="449" y="927" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Technologies à vérifier</text>
+<path d="M441 952L735 952" stroke="#39495A" stroke-width="1" fill="none"/>
+<text x="441" y="979" font-family="Inter, sans-serif" font-size="15" fill="#62D9E8" font-weight="600" text-anchor="start">Voir la fiche  →</text>
+<text x="24" y="872" font-family="Inter, sans-serif" font-size="16" fill="#B5BFCE" font-weight="600" text-anchor="start">Pied de page compact</text>
+<rect x="24" y="884" width="360" height="184" rx="0" fill="#111720" stroke="#39495A"/>
+<path d="M24 884L384 884" stroke="#39495A" stroke-width="1" fill="none"/>
+<g transform="translate(40 904) scale(.3125)"><path fill="#62D9E8" d="M8 21H44V29H16V57H8Z M120 107H84V99H112V71H120Z"/><path fill="#F2F4F7" fill-rule="evenodd" d="M22 41H46L60 53V59L54 64L60 69V75L48 87H22Z M32 50V60H44L50 56V54L45 50Z M32 68V78H45L50 73V72L45 68Z"/><path fill="#F2F4F7" d="M66 41H76L86 55L96 41H106V87H96V58L86 72L76 58V87H66Z"/></g>
+<text x="88" y="930" font-family="Space Grotesk, sans-serif" font-size="16" fill="#F2F4F7" font-weight="600" text-anchor="start">Bruno Martignat</text>
+<text x="40" y="973" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Jeu vidéo</text>
+<text x="212" y="973" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Web</text>
+<text x="40" y="1017" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Parcours</text>
+<text x="212" y="1017" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Contact</text>
+<text x="408" y="1054" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">360 px de largeur · 16 px de marge</text>
+<text x="408" y="1078" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">328 px utiles · cibles de 44 px minimum</text>
+<text x="408" y="1102" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Polices locales ou repli système.</text>
+</svg>
