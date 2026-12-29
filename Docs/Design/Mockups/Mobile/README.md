@@ -1,8 +1,8 @@
 # Maquettes mobiles — session 02.6
 
-Version : 0.1.10  
+Version : 0.1.11  
 Date : 2026-12-29  
-Statut : 02.6.1 à 02.6.5 validées au niveau conception ; 02.6.6 orientations validées, page introuvable v0.1 produite, validation finale attendue.
+Statut : 02.6.1 à 02.6.6 validées au niveau conception ; les huit compositions mobiles v0.1 et les composants communs sont validés ; contrôles et clôture 02.6.7 à réaliser.
 
 Références : [maquettes desktop validées](../Desktop/README.md), [design system v0.1.1](../../Design-System.md), [session 02](../../../Session-02-Visual-Design.md).
 
@@ -15,7 +15,7 @@ Références : [maquettes desktop validées](../Desktop/README.md), [design syst
 | 02.6.3 | Catalogues Jeu vidéo et Web | v0.1 validées sans modification |
 | 02.6.4 | Étude fédératrice et fiche individuelle | v0.1 validées sans modification |
 | 02.6.5 | Parcours et Contact | v0.1 validées sans modification |
-| 02.6.6 | Page introuvable | v0.1 produite — validation finale attendue |
+| 02.6.6 | Page introuvable | v0.1 validée sans modification |
 | 02.6.7 | Contrôles et clôture des maquettes mobiles | À faire |
 
 ## 02.6.1 — Composants communs v0.1
@@ -171,6 +171,8 @@ Le propriétaire valide explicitement les six points : maquette mobile Parcours,
 - Chromium Playwright indisponible (binaire absent) : aucun rendu HTML, test réel clavier/focus/tactile, ni vérification multi-largeurs, contrastes, zoom et débordements revendiqués. Contrôles à compléter en 02.6.7 et à l’intégration ; comportement des routes réelles à traiter à l’implémentation.
 - Aucun nouveau contenu privé, changement du site, code applicatif, routage ou paramètre de déploiement ; les maquettes précédemment validées restent inchangées.
 
-### État de validation
+### Validation finale — 02.6.6
 
-Les six choix préliminaires sont explicitement validés. La maquette mobile 404 v0.1 est soumise à validation finale ; étape suivante après validation : 02.6.7 — contrôles et clôture des maquettes mobiles.
+Le propriétaire valide explicitement les six points : composition générale de la maquette mobile 404, traitement typographique du code 404, message explicatif et hiérarchie visuelle, retour à l’accueil comme action principale, présentation des accès secondaires, navigation commune et cohérence visuelle. Aucune modification demandée. Les deux sources SVG et HTML restent inchangées. Aucun nouvel essai HTML n’est rapporté pour cette étape ; les contrôles de rendu navigateur, responsive, clavier et accessibilité restent à effectuer. Prochaine étape : 02.6.7 — contrôles et clôture des maquettes mobiles.
+
+Les huit compositions mobiles sont validées au niveau conception. La clôture de la session 02.6 reste conditionnée au bilan des contrôles et à la validation du propriétaire.
