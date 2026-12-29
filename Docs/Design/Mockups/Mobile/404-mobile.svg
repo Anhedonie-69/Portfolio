@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="891" viewBox="0 0 360 891" role="img" aria-labelledby="title desc"><title id="title">Page introuvable — maquette mobile v0.1</title><desc id="desc">Maquette fixe à 360 pixels. Panneau centré, code 404, retour à l’accueil, accès aux catalogues, navigation et pied de page communs. Liens illustratifs.</desc><rect width="360" height="891" fill="#111720"/>
+<rect x="0" y="0" width="360" height="44" rx="0" fill="#223142"/>
+<text x="180" y="18" font-family="Inter, sans-serif" font-size="13" fill="#B5BFCE" font-weight="400" text-anchor="middle">Maquette 404 mobile v0.1</text>
+<text x="180" y="34" font-family="Inter, sans-serif" font-size="12" fill="#B5BFCE" font-weight="400" text-anchor="middle">Liens locaux illustratifs</text>
+<g transform="translate(16 56) scale(.3125)"><path fill="#62D9E8" d="M8 21H44V29H16V57H8Z M120 107H84V99H112V71H120Z"/><path fill="#F2F4F7" fill-rule="evenodd" d="M22 41H46L60 53V59L54 64L60 69V75L48 87H22Z M32 50V60H44L50 56V54L45 50Z M32 68V78H45L50 73V72L45 68Z"/><path fill="#F2F4F7" d="M66 41H76L86 55L96 41H106V87H96V58L86 72L76 58V87H66Z"/></g>
+<text x="64" y="82" font-family="Space Grotesk, sans-serif" font-size="16" fill="#F2F4F7" font-weight="600" text-anchor="start">Bruno Martignat</text>
+<rect x="252" y="54" width="92" height="44" rx="8" fill="#111720" stroke="#74889E"/>
+<path d="M265 70L280 70" stroke="#F2F4F7" stroke-width="1.8" fill="none"/>
+<path d="M265 76L280 76" stroke="#F2F4F7" stroke-width="1.8" fill="none"/>
+<path d="M265 82L280 82" stroke="#F2F4F7" stroke-width="1.8" fill="none"/>
+<text x="288" y="81" font-family="Inter, sans-serif" font-size="15" fill="#F2F4F7" font-weight="600" text-anchor="start">Menu</text>
+<path d="M0 108L360 108" stroke="#39495A" stroke-width="1" fill="none"/>
+<rect x="16" y="148" width="328" height="518" rx="16" fill="#1A2532" stroke="#39495A"/>
+<path d="M32 184V164H52" fill="none" stroke="#62D9E8" stroke-width="2"/>
+<text x="180" y="202" font-family="Inter, sans-serif" font-size="14" fill="#DBAC70" font-weight="600" text-anchor="middle">ERREUR DE NAVIGATION</text>
+<text x="180" y="305" font-family="Space Grotesk, sans-serif" font-size="96" fill="#62D9E8" font-weight="700" text-anchor="middle">404</text>
+<text x="180" y="371" font-family="Space Grotesk, sans-serif" font-size="34" fill="#F2F4F7" font-weight="700" text-anchor="middle">Page introuvable</text>
+<text x="180" y="409" font-family="Inter, sans-serif" font-size="17" fill="#B5BFCE" font-weight="400" text-anchor="middle">La page que vous recherchez</text>
+<text x="180" y="436" font-family="Inter, sans-serif" font-size="17" fill="#B5BFCE" font-weight="400" text-anchor="middle">n’existe pas ou a été déplacée.</text>
+<rect x="37" y="470" width="286" height="48" rx="8" fill="#62D9E8" stroke="#62D9E8"/>
+<text x="180.0" y="500" font-family="Inter, sans-serif" font-size="15" fill="#111720" font-weight="600" text-anchor="middle">Retour à l’accueil</text>
+<text x="180" y="560" font-family="Inter, sans-serif" font-size="15" fill="#62D9E8" font-weight="600" text-anchor="middle">Projets jeu vidéo →</text>
+<path d="M110.2890625 564L249.7109375 564" stroke="#62D9E8" stroke-width="1" fill="none"/>
+<text x="180" y="608" font-family="Inter, sans-serif" font-size="15" fill="#62D9E8" font-weight="600" text-anchor="middle">Projets web →</text>
+<path d="M128.09375 612L231.90625 612" stroke="#62D9E8" stroke-width="1" fill="none"/>
+<path d="M308 650H328V630" fill="none" stroke="#62D9E8" stroke-width="2"/>
+<path d="M0 706L360 706" stroke="#39495A" stroke-width="1" fill="none"/>
+<g transform="translate(16 730) scale(.3125)"><path fill="#62D9E8" d="M8 21H44V29H16V57H8Z M120 107H84V99H112V71H120Z"/><path fill="#F2F4F7" fill-rule="evenodd" d="M22 41H46L60 53V59L54 64L60 69V75L48 87H22Z M32 50V60H44L50 56V54L45 50Z M32 68V78H45L50 73V72L45 68Z"/><path fill="#F2F4F7" d="M66 41H76L86 55L96 41H106V87H96V58L86 72L76 58V87H66Z"/></g>
+<text x="64" y="756" font-family="Space Grotesk, sans-serif" font-size="16" fill="#F2F4F7" font-weight="600" text-anchor="start">Bruno Martignat</text>
+<text x="16" y="805" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Jeu vidéo</text>
+<text x="188" y="805" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Web</text>
+<text x="16" y="849" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Parcours</text>
+<text x="188" y="849" font-family="Inter, sans-serif" font-size="14" fill="#B5BFCE" font-weight="400" text-anchor="start">Contact</text>
+</svg>

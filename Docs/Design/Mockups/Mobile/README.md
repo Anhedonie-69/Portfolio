@@ -1,8 +1,8 @@
 # Maquettes mobiles — session 02.6
 
-Version : 0.1.9  
+Version : 0.1.10  
 Date : 2026-12-29  
-Statut : 02.6.1 à 02.6.5 validées au niveau conception ; Parcours et Contact mobiles v0.1 validés sans modification.
+Statut : 02.6.1 à 02.6.5 validées au niveau conception ; 02.6.6 orientations validées, page introuvable v0.1 produite, validation finale attendue.
 
 Références : [maquettes desktop validées](../Desktop/README.md), [design system v0.1.1](../../Design-System.md), [session 02](../../../Session-02-Visual-Design.md).
 
@@ -15,7 +15,7 @@ Références : [maquettes desktop validées](../Desktop/README.md), [design syst
 | 02.6.3 | Catalogues Jeu vidéo et Web | v0.1 validées sans modification |
 | 02.6.4 | Étude fédératrice et fiche individuelle | v0.1 validées sans modification |
 | 02.6.5 | Parcours et Contact | v0.1 validées sans modification |
-| 02.6.6 | Page introuvable | À faire |
+| 02.6.6 | Page introuvable | v0.1 produite — validation finale attendue |
 | 02.6.7 | Contrôles et clôture des maquettes mobiles | À faire |
 
 ## 02.6.1 — Composants communs v0.1
@@ -149,3 +149,28 @@ Le propriétaire valide explicitement les six points : étude fédératrice mobi
 ### Validation finale — 02.6.5
 
 Le propriétaire valide explicitement les six points : maquette mobile Parcours, maquette mobile Contact, compétences et qualification professionnelle, chronologie verticale, navigation contextuelle et composants communs, cohérence visuelle et rythme vertical. Aucune modification demandée. Les quatre sources SVG et HTML restent inchangées. Aucun nouvel essai HTML n’est rapporté pour cette étape ; les contrôles de rendu navigateur, responsive, clavier et accessibilité restent à effectuer. Prochaine étape : 02.6.6 — page introuvable.
+
+## 02.6.6 — Page introuvable mobile v0.1
+
+- [Planche vectorielle SVG](404-mobile.svg), 360 × 891 px.
+- [Prototype HTML autonome](404-mobile.html), à ouvrir localement avec les autres maquettes du dossier.
+
+### Orientations validées et composition
+
+1. Composition centrée et épurée : panneau de la version desktop adapté à la largeur utile de 328 px, marges de 16 px, angles cyan opposés rappelant le monogramme, hauteur naturelle et défilement dans le flux. Le libellé de travail en haut de la planche n’est pas destiné au site.
+2. Code 404 : traitement typographique Space Grotesk, cyan, 96 px à 360 px ; adaptation à la largeur disponible, sans illustration de remplacement. Taille progressive jusqu’au palier desktop.
+3. Message explicatif et hiérarchie : libellé d’erreur ambre repris de la version desktop, H1 « Page introuvable » à 34 px et introduction neutre à 17 px.
+4. Retour à l’accueil : bouton primaire cyan, largeur disponible du panneau et hauteur minimale de 48 px ; lien local vers le prototype d’accueil.
+5. Les deux accès secondaires aux catalogues restent des liens distincts, empilés sur mobile, de hauteur minimale 44 px ; regroupement horizontal possible à partir de 768 px. Aucun changement de destination ni redirection automatique.
+6. Navigation et responsive : en-tête statique et menu dépliable dans le flux, pied de page commun, aucun élément marqué comme page courante. Panneau et contenu sans hauteur fixe ; adaptation CSS aux largeurs supérieures et menu horizontal sticky à partir de 1024 px. Il s’agit d’un prototype local, pas d’une gestion des routes introuvables.
+
+### Contrôles et limites
+
+- SVG analysé comme XML, rendu à 360 × 891 px avec Inkscape et relu visuellement. La planche n’est pas une capture du HTML ; hauteur et retours à la ligne peuvent varier avec les polices et dimensions du navigateur.
+- HTML analysé : un H1, identifiants uniques, aucune page active, un lien primaire suivi des deux liens secondaires, liens locaux et ancres résolus, aucune redirection automatique. En-tête/pied de page issus de Contact mobile avec liens adaptés ; script identique à l’accueil mobile. Syntaxe JS vérifiée et logique du menu testée sur DOM simulé.
+- Chromium Playwright indisponible (binaire absent) : aucun rendu HTML, test réel clavier/focus/tactile, ni vérification multi-largeurs, contrastes, zoom et débordements revendiqués. Contrôles à compléter en 02.6.7 et à l’intégration ; comportement des routes réelles à traiter à l’implémentation.
+- Aucun nouveau contenu privé, changement du site, code applicatif, routage ou paramètre de déploiement ; les maquettes précédemment validées restent inchangées.
+
+### État de validation
+
+Les six choix préliminaires sont explicitement validés. La maquette mobile 404 v0.1 est soumise à validation finale ; étape suivante après validation : 02.6.7 — contrôles et clôture des maquettes mobiles.
