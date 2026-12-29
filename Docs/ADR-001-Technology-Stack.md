@@ -1,7 +1,7 @@
 # ADR-001 — Socle technologique
 
 Date : 2026-12-28
-Statut : choix du socle validé par le propriétaire ; modalités détaillées à définir.
+Statut : socle et choix principaux 03.1 validés par le propriétaire ; gestionnaire, versions précises, routage, arborescence et tests à définir.
 
 ## Décision
 - React pour l'interface et les composants.
@@ -13,11 +13,19 @@ Statut : choix du socle validé par le propriétaire ; modalités détaillées �
 Réutilisation des compétences existantes, composants maintenables et déploiement statique sans serveur applicatif.
 
 ## Orientations proposées, à valider
-- Tailwind CSS 4 et intégration Vite.
+- Modalités d’intégration de Tailwind CSS 4 via le plugin Vite officiel.
 - Base de production /Portfolio/.
 - Automatisation du build et de la publication via GitHub Actions depuis main.
 - Stratégie de routage compatible avec GitHub Pages, y compris les liens directs et les rechargements.
-- Versions des dépendances, version Node, structure du projet et stratégie de tests à fixer avant initialisation.
+- Gestionnaire de paquets, versions précises et compatibilités des dépendances, structure du projet et stratégie de tests à fixer avant initialisation.
+
+## Décisions complémentaires — 03.1 (2026-12-29)
+
+- Node.js 24 LTS actualisée (24.24.0 rapportée par le propriétaire ; npm 11.21.3 disponible).
+- TypeScript en mode strict.
+- Familles cibles React 19, Vite 8, Tailwind CSS 4.
+- Reproductibilité et limitation des dépendances ; fichier de verrouillage unique versionné, installation figée, validation des versions directes exactes avant initialisation ; qualité par analyse statique et contrôle des types.
+- Le gestionnaire de paquets reste ouvert ; npm installé ne vaut pas décision de l'adopter. Voir [Session 03](Session-03-Technical-Implementation.md) pour la comparaison. Les orientations de base, routage et publication restent à valider.
 
 ## Contraintes
 Ne pas modifier la configuration actuelle de GitHub Pages ni la branche main avant validation de la migration et procédure de publication. Les versions et le workflow ne sont pas encore implémentés.

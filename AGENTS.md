@@ -1,8 +1,8 @@
 # AGENTS.md — Portfolio
 
-Version : 0.1.1  
-Statut : cadre de collaboration initial validé lors de la clôture de la session 00  
-Date : 2026-12-28
+Version : 0.1.2  
+Statut : cadre initial validé en session 00 ; accompagnement pédagogique demandé en 03.1  
+Date : 2026-12-29
 
 ## 1. Mission et périmètre
 
@@ -19,6 +19,7 @@ Refondre le portfolio public sur la branche `feature/portfolio-redesign` pour pr
 - Respecter le travail du propriétaire et ne pas écraser de changements existants. Si un conflit ou un changement local non publié affecte la tâche, arrêter et clarifier.
 - Faire valider les choix structurants (architecture, routage, design, dépendances, contenu public et publication) avant leur mise en œuvre.
 - Avancer par changements limités, explicables et vérifiables. Utiliser des messages de commit descriptifs.
+- Accompagner l’apprentissage du propriétaire au fil de l’implémentation : expliquer les objectifs, fichiers, mécanismes et choix du code fourni ; proposer des lectures guidées ou exercices ciblés et laisser le temps de pratiquer. Adapter le format à ses besoins, distinguer sa contribution personnelle du code proposé et ne pas présumer les connaissances acquises ni les résultats des essais. Vérifier l’état du travail local rapporté avant de sauvegarder un lot susceptible de se superposer à ses modifications.
 - Le propriétaire garde la maîtrise de la publication ; ne pas modifier main, la configuration Pages, les branches distantes ou les réglages sans accord explicite. Les commits sur la branche de refonte sont autorisés pour les travaux demandés.
 - Ne pas utiliser de force push, réécrire l'historique ou supprimer de données sans autorisation.
 - La synchronisation du clone local est réalisée par le propriétaire dans GitHub Desktop (Fetch origin puis Pull origin pour récupérer un commit distant).
