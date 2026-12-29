@@ -1,8 +1,8 @@
 # Maquettes mobiles — session 02.6
 
-Version : 0.1.6  
+Version : 0.1.7  
 Date : 2026-12-29  
-Statut : 02.6.1 à 02.6.3 terminées au niveau conception ; 02.6.4 orientations validées, étude et fiche mobiles v0.1 réalisées, validation finale attendue.
+Statut : 02.6.1 à 02.6.3 terminées au niveau conception ; 02.6.4 terminée au niveau conception ; étude et fiche mobiles v0.1 validées sans modification.
 
 Références : [maquettes desktop validées](../Desktop/README.md), [design system v0.1.1](../../Design-System.md), [session 02](../../../Session-02-Visual-Design.md).
 
@@ -13,7 +13,7 @@ Références : [maquettes desktop validées](../Desktop/README.md), [design syst
 | 02.6.1 | Fondations et composants communs | v0.1 validée sans modification |
 | 02.6.2 | Accueil | v0.1 validée sans modification |
 | 02.6.3 | Catalogues Jeu vidéo et Web | v0.1 validées sans modification |
-| 02.6.4 | Étude fédératrice et fiche individuelle | v0.1 réalisées, à valider |
+| 02.6.4 | Étude fédératrice et fiche individuelle | v0.1 validées sans modification |
 | 02.6.5 | Parcours et Contact | À faire |
 | 02.6.6 | Page introuvable | À faire |
 | 02.6.7 | Contrôles et clôture des maquettes mobiles | À faire |
@@ -121,6 +121,6 @@ Le propriétaire valide explicitement les six points : maquette mobile du catalo
 - Chromium Playwright indisponible (binaire absent) ; aucun rendu HTML, ni comportement réel du sommaire, focus, clavier, débordements, zoom, tactile, accessibilité/performance revendiqué. À compléter en 02.6.7 et à l’intégration.
 - Textes et désignations génériques repris des compositions desktop publiques, preuves et médias neutres à préparer ; pas de lore détaillé, source privée, nouveau statut affirmé, média inventé ni changement de code applicatif / déploiement. La fiche de prototype est un exemple de structure, non un bilan technique vérifié. Les huit fiches individuelles et l’étude fédératrice restent prévues, sans duplication de l’application RPG web.
 
-### Validation finale attendue — 02.6.4
+### Validation finale — 02.6.4
 
-Valider les deux compositions, le sommaire intégré, le schéma vertical, les blocs techniques et preuves, la navigation et la cohérence de lecture. Après accord, 02.6.5 — Parcours et Contact.
+Le propriétaire valide explicitement les six points : étude fédératrice mobile, fiche individuelle mobile, métadonnées et sommaire intégré, schéma vertical et blocs techniques, preuves, limites et perspectives, navigation contextuelle et cohérence visuelle. Aucune modification demandée. Les quatre sources SVG et HTML restent inchangées. Aucun nouvel essai HTML n’est rapporté pour cette étape ; les contrôles de rendu navigateur, responsive, clavier et accessibilité restent à effectuer. Prochaine étape : 02.6.5 — Parcours et Contact.
