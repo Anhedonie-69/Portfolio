@@ -1,8 +1,8 @@
 # Maquettes mobiles — session 02.6
 
-Version : 0.1.2  
+Version : 0.1.3  
 Date : 2026-12-29  
-Statut : 02.6.1 terminée au niveau conception ; 02.6.2 orientations validées, accueil mobile v0.1 réalisé, validation finale attendue.
+Statut : 02.6.1 terminée au niveau conception ; 02.6.2 terminée au niveau conception ; accueil mobile v0.1 validé sans modification.
 
 Références : [maquettes desktop validées](../Desktop/README.md), [design system v0.1.1](../../Design-System.md), [session 02](../../../Session-02-Visual-Design.md).
 
@@ -11,7 +11,7 @@ Références : [maquettes desktop validées](../Desktop/README.md), [design syst
 | Étape | Livraison | État |
 | --- | --- | --- |
 | 02.6.1 | Fondations et composants communs | v0.1 validée sans modification |
-| 02.6.2 | Accueil | v0.1 réalisée, à valider |
+| 02.6.2 | Accueil | v0.1 validée sans modification |
 | 02.6.3 | Catalogues Jeu vidéo et Web | À faire |
 | 02.6.4 | Étude fédératrice et fiche individuelle | À faire |
 | 02.6.5 | Parcours et Contact | À faire |
@@ -67,6 +67,6 @@ Le propriétaire valide explicitement les six points : en-tête mobile fermé et
 - Tentative de lancement Chromium Playwright : binaire absent ; aucun contrôle de rendu HTML, clavier réel, focus visible, dimensions, zoom, tactile ou performance revendiqué. Tests à mener lors de la validation mobile et de l'intégration.
 - Reprise des textes et désignations génériques du desktop public, sans nouveau nom non autorisé, média inventé, preuve, statut affirmé ou donnée privée. Les emplacements de médias, libellés de travail et ancres de démonstration sont à retirer/remplacer lors de l'intégration. Aucun changement de code applicatif ni de déploiement.
 
-### Validation finale attendue — 02.6.2
+### Validation finale — 02.6.2
 
-Valider la composition complète, la lisibilité et la hiérarchie des six zones, ou préciser les ajustements. Après accord, 02.6.3 — catalogues Jeu vidéo et Web.
+Le propriétaire valide explicitement les six points : introduction et accès aux domaines, composition du projet phare, réalisations sélectionnées, profil et compétences, contact et pied de page, cohérence visuelle et rythme vertical. Aucune modification demandée. Les sources SVG et HTML restent inchangées. Aucun nouvel essai HTML n’est rapporté pour cette étape ; les contrôles de rendu navigateur, responsive, clavier et accessibilité restent à effectuer. Prochaine étape : 02.6.3 — catalogues Jeu vidéo et Web.
