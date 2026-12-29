@@ -1,8 +1,8 @@
 # Rapport de contrôle — Maquettes mobiles (02.6.7)
 
-Version : 0.1.1  
+Version : 0.1.2  
 Date : 2026-12-29  
-Statut : audit statique réalisé ; sept cas locaux rapportés réussis sous Firefox ; validation finale attendue  
+Statut : bilan validé par le propriétaire ; sept cas locaux rapportés réussis sous Firefox ; session 02.6 clôturée au niveau conception  
 Référence examinée : `5b48f34d8d7768606cb77737d3fa206aea8b5ae2` — `feature/portfolio-redesign`
 
 Références : [suivi des maquettes mobiles](README.md), [design system](../../Design-System.md), [maquettes desktop](../Desktop/README.md), [cahier des charges](../../../Functional-Requirements.md) (F02, Q01, Q02, C06).
@@ -101,10 +101,10 @@ P = priorité ; — = complément. Aucune cellule individuelle n'est déclarée 
 | A01 | Importante pour le parcours réel | L'accueil et les premières maquettes emploient des ancres illustratives ; plusieurs menus renvoient à une section de l'accueil au lieu des pages Parcours/Contact créées plus tard. Liens résolus mais pas un parcours inter-pages homogène. | Préserver les sources v0.1 ; unifier les routes et destinations via les composants communs durant la session 03. Ne pas présenter ces ancres comme navigation finale. | Limite connue à traiter |
 | A02 | Mineure (amélioration d'usage) | Plusieurs liens « Voir la fiche » sont identiques dans accueil, catalogues, étude et spécimen. Le contexte de carte les distingue visuellement mais une liste de liens isolée pourrait être ambiguë. | Associer un nom accessible contextualisé au projet à l'intégration, sans modifier inutilement le libellé visuel. | À prévoir ; comportement lecteur d'écran non testé |
 | A03 | Importante pour fidélité finale | Les prototypes utilisent les familles locales si installées, sinon repli système ; pas de `@font-face` embarqué. | Héberger les véritables fichiers de police autorisés dans le futur site et vérifier repli, licences et métriques. | Limite volontaire des prototypes |
-| A04 | Importante pour le contrôle | Chromium indisponible : absence de vérification navigateur indépendante par l’assistant. | Sept cas locaux Firefox rapportés réussis ; compléter les dimensions exactes non rapportées et les contrôles détaillés lors de la recette du site intégré, sous réserve de validation finale. | Partiellement documenté par le retour local ; couverture exhaustive non établie |
+| A04 | Importante pour le contrôle | Chromium indisponible : absence de vérification navigateur indépendante par l’assistant. | Sept cas locaux Firefox rapportés réussis ; compléter les dimensions exactes non rapportées et les contrôles détaillés lors de l’intégration et de la recette du site intégré, conformément à la validation finale. | Partiellement documenté par le retour local ; couverture exhaustive non établie |
 | A05 | Importante pour diffusion | Emplacements neutres de médias, désignations/qualifications et canaux de contact indicatifs ; le CV n'est pas public. | Remplacer uniquement avec les contenus et preuves vérifiés et autorisés lors de l'intégration ; ne pas inventer de preuves ni données. | Limite volontaire |
 
-Aucun défaut bloquant constaté **dans le périmètre exécuté**. Les priorités et échéances proposées sont à confirmer par le propriétaire ; aucune correction des maquettes validées n'est effectuée ici.
+Aucun défaut bloquant constaté **dans le périmètre exécuté**. Le maintien des points A01–A05 et le report des contrôles complémentaires à l’intégration ont été validés par le propriétaire ; aucune correction des maquettes validées n'est effectuée ici.
 
 ## 6. Protocole d'essais locaux guidés
 
@@ -159,8 +159,19 @@ Bilan : 7/7 cas déclarés réussis, aucune anomalie signalée. Les dimensions s
 
 ## 8. Clôture et reprise
 
-Audit statique terminé et résultats locaux reçus. Aucun nouvel écart signalé ; aucun défaut bloquant constaté dans le périmètre statique. Proposition soumise au propriétaire : conserver les compositions v0.1 sans modification ; accepter le bilan des essais déclarés et reporter explicitement les vérifications complémentaires non documentées (largeurs exactes restantes, transition desktop, zoom/focus détaillés, tactile et technologies d’assistance, contraste en situation réelle) à l’intégration et à la recette. Conserver les points A01–A05 en suivi, avec les échéances proposées. Ces décisions de clôture restent à valider.
+Audit statique terminé et résultats locaux reçus. Aucun nouvel écart signalé ; aucun défaut bloquant constaté dans le périmètre statique.
+
+### Validation finale du propriétaire
+
+- Bilan des contrôles statiques : validé.
+- Résultats des essais locaux sous Firefox : validés tels que rapportés.
+- Conservation des maquettes et composants v0.1 : validée sans modification.
+- Report des contrôles complémentaires à l’intégration : validé.
+- Maintien des points de vigilance A01–A05 : validé.
+- Clôture de la session 02.6 : validée.
+
+Le propriétaire valide explicitement les six points : bilan des contrôles statiques, résultats des sept cas d’essai locaux rapportés réussis sous Firefox, conservation sans modification des maquettes et composants v0.1, report des contrôles complémentaires à l’intégration, maintien des points de vigilance A01–A05 et clôture de la session 02.6. La session 02.6 est close au niveau conception ; les limitations du rapport restent applicables. Aucune couverture exhaustive, certification d’accessibilité ni recette du futur site n’est revendiquée. Les vérifications non documentées (largeurs exactes restantes, transition desktop, zoom/focus détaillés, tactile, technologies d’assistance et contrastes réels) sont reportées à l’intégration et à la recette. Les huit compositions desktop, huit compositions mobiles, composants communs et leurs sources sont préservés. Aucun changement de site, routage ou déploiement. Prochaine étape : 02.7 — validation et clôture de la conception visuelle.
 
 La clôture de 02.6 ne constitue ni une recette du site intégré ni une certification d'accessibilité. Le routage, la gestion réelle de la 404, les médias, les polices embarquées, le build, les performances et les tests d'intégration restent à réaliser aux sessions 03–05.
 
-Prochaine étape après validation explicite du propriétaire : 02.7 — validation et clôture de la conception visuelle.
+Point de reprise : 02.7, avant l’implémentation. La validation générale de la session 02 reste à obtenir.

@@ -1,8 +1,8 @@
 # Maquettes mobiles — session 02.6
 
-Version : 0.1.13  
+Version : 0.1.14  
 Date : 2026-12-29  
-Statut : 02.6.1 à 02.6.6 validées au niveau conception ; 02.6.7 audit statique réalisé et résultats locaux reçus, validation finale attendue.
+Statut : session 02.6 clôturée au niveau conception ; huit compositions mobiles v0.1 et composants communs validés, bilan et report des contrôles complémentaires approuvés.
 
 Références : [maquettes desktop validées](../Desktop/README.md), [design system v0.1.1](../../Design-System.md), [session 02](../../../Session-02-Visual-Design.md).
 
@@ -16,7 +16,7 @@ Références : [maquettes desktop validées](../Desktop/README.md), [design syst
 | 02.6.4 | Étude fédératrice et fiche individuelle | v0.1 validées sans modification |
 | 02.6.5 | Parcours et Contact | v0.1 validées sans modification |
 | 02.6.6 | Page introuvable | v0.1 validée sans modification |
-| 02.6.7 | Contrôles et clôture des maquettes mobiles | Rapport v0.1.1 — sept cas locaux rapportés réussis, validation finale attendue |
+| 02.6.7 | Contrôles et clôture des maquettes mobiles | Rapport v0.1.2 validé, clôture 02.6 approuvée |
 
 ## 02.6.1 — Composants communs v0.1
 
@@ -179,10 +179,14 @@ Les huit compositions mobiles sont validées au niveau conception. La clôture d
 
 ## 02.6.7 — Contrôles et clôture des maquettes mobiles
 
-Les six axes de contrôle et la méthode analyse statique + essais locaux guidés sont validés par le propriétaire. Audit transversal des huit compositions mobiles et du prototype commun : neuf HTML et neuf SVG analysés, neuf SVG rendus à leurs dimensions, 169 liens locaux résolus (77 ancres internes, 73 liens de fichiers seuls, 19 liens de fichiers avec fragment), neuf scripts identiques vérifiés et testés sur DOM simulé ; palette, monogramme, titres, menus et contrastes nominaux cohérents. Comparaison des huit HTML desktop concernant les titres et l’ordre des catalogues. Écarts et limites documentés ; aucun défaut bloquant constaté dans le périmètre statique, aucune maquette modifiée. Chromium indisponible : contrôles navigateur, matrice des largeurs, clavier réel, tactile, zoom, focus visible et débordements non exécutés. Essais locaux guidés reçus ensuite, voir les résultats rapportés ci-dessous ; validation finale attendue.
+Les six axes de contrôle et la méthode analyse statique + essais locaux guidés sont validés par le propriétaire. Audit transversal des huit compositions mobiles et du prototype commun : neuf HTML et neuf SVG analysés, neuf SVG rendus à leurs dimensions, 169 liens locaux résolus (77 ancres internes, 73 liens de fichiers seuls, 19 liens de fichiers avec fragment), neuf scripts identiques vérifiés et testés sur DOM simulé ; palette, monogramme, titres, menus et contrastes nominaux cohérents. Comparaison des huit HTML desktop concernant les titres et l’ordre des catalogues. Écarts et limites documentés ; aucun défaut bloquant constaté dans le périmètre statique, aucune maquette modifiée. Chromium indisponible : contrôles navigateur, matrice des largeurs, clavier réel, tactile, zoom, focus visible et débordements non exécutés. Essais locaux guidés reçus ensuite (voir résultats rapportés ci-dessous), bilan et clôture validés par le propriétaire.
 
-Voir le [rapport de contrôle v0.1.1 et le protocole local](Validation-Report.md) : résultats statiques, matrice responsive, écarts, priorités et cas d’essai. Les 18 sources des maquettes mobiles restent inchangées. Les résultats d’essais réels sont consignés ci-dessous ; aucune clôture implicite de 02.6 ni validation d’accessibilité ou de fonctionnement du futur site.
+Voir le [rapport de contrôle v0.1.2 et le protocole local](Validation-Report.md) : résultats statiques, matrice responsive, écarts, priorités et cas d’essai. Les 18 sources des maquettes mobiles restent inchangées. Les résultats d’essais réels sont consignés ci-dessous ; clôture explicite de 02.6 sans validation d’accessibilité ou de fonctionnement du futur site.
 
 ### Retour des essais locaux
 
-Le propriétaire rapporte sept cas d’essai local L01–L07 réussis sous Firefox, sans remarque ni anomalie, aux dimensions déclarées 320 × 480, 834 × 1210, 393 × 851 et 360 × 768 px (largeur × hauteur). Résultats agrégés par cas, sans ventilation par fichier et dimension ; version de Firefox, système, zoom exact, dispositif tactile et tests de lecteur d’écran/réduction du mouvement non précisés. Les largeurs 320 et 360 sont celles de la matrice, 393 et 834 sont des dimensions complémentaires ; 390, 768, 1024 et 1440 de largeur ne sont pas explicitement rapportées. Aucun nouvel essai navigateur indépendant par l’assistant. Aucun écart nouveau signalé ; conserver les sources v0.1 et proposer les contrôles complémentaires et les points A01–A05 à traiter à l’intégration, sous réserve d’une validation finale explicite.
+Le propriétaire rapporte sept cas d’essai local L01–L07 réussis sous Firefox, sans remarque ni anomalie, aux dimensions déclarées 320 × 480, 834 × 1210, 393 × 851 et 360 × 768 px (largeur × hauteur). Résultats agrégés par cas, sans ventilation par fichier et dimension ; version de Firefox, système, zoom exact, dispositif tactile et tests de lecteur d’écran/réduction du mouvement non précisés. Les largeurs 320 et 360 sont celles de la matrice, 393 et 834 sont des dimensions complémentaires ; 390, 768, 1024 et 1440 de largeur ne sont pas explicitement rapportées. Aucun nouvel essai navigateur indépendant par l’assistant. Aucun écart nouveau signalé ; conservation des sources v0.1, report des contrôles complémentaires à l’intégration et maintien des points A01–A05 validés par le propriétaire.
+
+### Validation finale 02.6.7 et clôture 02.6
+
+Le propriétaire valide explicitement les six points : bilan des contrôles statiques, résultats des sept cas d’essai locaux rapportés réussis sous Firefox, conservation sans modification des maquettes et composants v0.1, report des contrôles complémentaires à l’intégration, maintien des points de vigilance A01–A05 et clôture de la session 02.6. La session 02.6 est close au niveau conception ; les limitations du rapport restent applicables. Aucune couverture exhaustive, certification d’accessibilité ni recette du futur site n’est revendiquée. Les vérifications non documentées (largeurs exactes restantes, transition desktop, zoom/focus détaillés, tactile, technologies d’assistance et contrastes réels) sont reportées à l’intégration et à la recette. Les huit compositions desktop, huit compositions mobiles, composants communs et leurs sources sont préservés. Aucun changement de site, routage ou déploiement. Prochaine étape : 02.7 — validation et clôture de la conception visuelle.
