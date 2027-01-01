@@ -1,7 +1,7 @@
 # ADR-001 — Socle technologique
 
 Date : 2026-12-28
-Statut : socle et choix principaux 03.1 validés par le propriétaire ; npm validé ; versions précises, routage, arborescence et tests à définir.
+Statut : 03.1 clôturée le 2027-01-01, socle et npm approuvés ; versions précises, routage, arborescence et tests à définir.
 
 ## Décision
 - React pour l'interface et les composants.
@@ -26,6 +26,10 @@ Réutilisation des compétences existantes, composants maintenables et déploiem
 - Familles cibles React 19, Vite 8, Tailwind CSS 4.
 - Reproductibilité et limitation des dépendances ; fichier de verrouillage unique versionné, installation figée, validation des versions directes exactes avant initialisation ; qualité par analyse statique et contrôle des types.
 - npm validé explicitement après comparaison ; npm 11.21.3 rapporté, référence initiale. Versionner package.json et package-lock.json, utiliser npm ci pour une installation reproductible et ne pas versionner node_modules. Voir [Session 03](Session-03-Technical-Implementation.md) pour les détails. Les orientations de base, routage et publication restent à valider.
+
+## Clôture 03.1 — 2027-01-01
+
+Les huit critères ont été validés par le propriétaire sans remarque. Les versions exactes et compatibilités restent à vérifier et faire valider avant initialisation en 03.4 ; l'approbation de cette exigence ne constitue pas un contrôle déjà réalisé. Aucun changement de code ni d'hébergement. Voir [Session 03](Session-03-Technical-Implementation.md). Prochaine étape : 03.2 — architecture.
 
 ## Contraintes
 Ne pas modifier la configuration actuelle de GitHub Pages ni la branche main avant validation de la migration et procédure de publication. Les versions et le workflow ne sont pas encore implémentés.
