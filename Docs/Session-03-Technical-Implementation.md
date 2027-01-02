@@ -1,7 +1,7 @@
 # Session 03 — Socle et implémentation
 
-Version : 0.1.6  
-Statut : 03.1 et 03.2.1 clôturées ; 03.2.2 A ouverte, choix approuvés et contrat de base documenté  
+Version : 0.1.7  
+Statut : 03.1, 03.2.1 et 03.2.2 A clôturées ; 03.2.2 B à ouvrir  
 Date : 2027-01-02  
 Référence de départ : ac4535960170998c07106d8fecc62560c3c8a7a8
 
@@ -18,7 +18,7 @@ Les maquettes guident l'implémentation ; le contenu définitif, les médias et 
 | Étape | Objet | Livrable / critère de passage | État |
 | --- | --- | --- | --- |
 | 03.1 | Environnement et choix technologiques | Environnement rapporté, langage et familles technologiques validés, gestionnaire et politique de reproductibilité, validation de l’étape | Terminée — clôture validée ; versions exactes à vérifier avant 03.4 |
-| 03.2 | Architecture de l’application | Arborescence, composants, données, conventions et stratégie de tests approuvés | En cours — 03.2.2 A, modèle de base documenté ; validation finale attendue |
+| 03.2 | Architecture de l’application | Arborescence, composants, données, conventions et stratégie de tests approuvés | En cours — 03.2.2 A clôturée ; B à ouvrir |
 | 03.3 | Routage et compatibilité GitHub Pages | Stratégie de routes et accès directs/rechargements/404, base et compilation validées | À faire |
 | 03.4 | Initialisation du projet | Configuration React/Vite/Tailwind validée et premier build reproductible | À faire |
 | 03.5 | Intégration du design system | Jetons, polices locales avec licences, monogramme, favicon, styles globaux et responsive | À faire |
@@ -123,7 +123,7 @@ Le propriétaire approuve explicitement les six choix préliminaires : découpag
 | Sous-étape | Objet | État |
 | --- | --- | --- |
 | 03.2.1 | Architecture générale et arborescence | Terminée — Architecture.md v0.1.1, clôture validée |
-| 03.2.2 | Modélisation des données en TypeScript | En cours — partie A, contrat documenté et exercice relu |
+| 03.2.2 | Modélisation des données en TypeScript | En cours — A clôturée ; B à ouvrir |
 | 03.2.3 | Organisation des composants et responsabilités | À faire |
 | 03.2.4 | Conventions de développement et stratégie de tests | À faire |
 | 03.2.5 | Consolidation, documentation et clôture | À faire |
@@ -144,8 +144,8 @@ Le propriétaire approuve cinq choix préliminaires : découpage de 03.2.2 en qu
 
 | Partie | Objet | État |
 | --- | --- | --- |
-| A | Identité et classification des réalisations | Choix approuvés, Data-Model v0.1.0 produit, validation finale attendue |
-| B | Fiches détaillées, médias et preuves | À faire |
+| A | Identité et classification des réalisations | Clôturée — Data-Model v0.1.1, validation finale reçue |
+| B | Fiches détaillées, médias et preuves | À ouvrir |
 | C | Parcours, compétences et relations | À faire |
 | D | Consolidation des modèles et validation | À faire |
 
@@ -153,4 +153,4 @@ Le document Data-Model.md v0.1.0 consigne le contrat de base Project et les unio
 
 Exercice TypeScript n°1 reçu et relu statiquement : structure générale de l'objet, identifiant distinct, deux technologies et déclaration de Catalogs cohérents. Correction à effectuer : guillemet ouvrant manquant sur summary ; nature application et état completed exigés par l'énoncé mais non utilisés ; second-project doit figurer dans game et web. Le parallèle de l'union littérale avec une enum C# est pertinent, préciser que l'union restreint les valeurs à la vérification des types ; finished est refusé pour ProjectStatus (réponse correcte) ; réponse sur les références inexistantes à corriger, ProjectId étant un alias de string, le compilateur n'établit pas l'existence dans la collection. Exemple corrigé et clarification fournis ; aucune compilation ni réussite pratique indépendante attestée. Ne pas publier le code d'exercice erroné comme source applicative.
 
-Partie A : choix préliminaires approuvés et contrat documenté ; correction/exercice de compréhension à revoir et validation finale de la partie attendue. Ensuite partie B — fiches détaillées, médias et preuves ; C — parcours, compétences et relations ; D — consolidation. Aucun fichier applicatif créé, aucune dépendance installée, compilation ni modification de main ou déploiement. Points A01–A05 maintenus ; versions exactes à confirmer avant 03.4.
+**Validation finale et clôture de 03.2.2 A — 2027-01-02 :** Le propriétaire valide explicitement les sept points : modèle de base Project ; identifiants stables et séparation de la nature et de l’état ; catalogues à références ordonnées ; contrôles de cohérence des données à prévoir ; correction et bilan pédagogique ; Data-Model.md v0.1.0 ; clôture de la partie A. Aucune remarque ni modification de fond demandée. La réponse de consolidation est correcte : un doublon de référence dans un même catalogue est accepté par le contrat TypeScript actuel (tableau de chaînes) et entraînerait deux cartes si la liste est parcourue sans contrôle. Il s’agit d’une violation de cohérence fonctionnelle, distincte d’une erreur de typage ; une référence commune à deux catalogues reste autorisée. Un contrôle d’intégrité doit détecter les doublons et références inexistantes, à définir en 03.2.4. Réponse conceptuelle relue, aucune compilation ou exécution attestée. Le modèle de base reste inchangé ; Data-Model.md v0.1.1 enregistre la clôture. Partie A clôturée au niveau conception ; partie B — fiches détaillées, médias et preuves — à ouvrir, puis C et D. Aucun fichier applicatif créé, aucune dépendance installée, compilation, modification de main ou déploiement. Points A01–A05 maintenus ; versions exactes à confirmer avant 03.4.
