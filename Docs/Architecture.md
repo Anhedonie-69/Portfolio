@@ -1,7 +1,7 @@
 # Architecture de l'application — Portfolio
 
-Version : 0.1.1  
-Statut : 03.2.1 clôturée ; architecture générale et arborescence validées ; détails 03.2.2–03.2.4 à définir  
+Version : 0.1.2  
+Statut : 03.2.1 clôturée ; 03.2.2 A ouverte, orientations de modélisation approuvées ; détails en cours  
 Date : 2027-01-02  
 Branche : `feature/portfolio-redesign`  
 Référence examinée : `c8246aeb59c978e374632e3444053dcc2da8592c`
@@ -82,7 +82,7 @@ types/ ───► data/ ───► pages/
 
 Les flèches représentent l'utilisation des contrats et la transmission logique des informations, non une carte d'import définitive. Les données ne doivent pas importer les pages ni les composants de présentation.
 
-Exemple : l'application RPG web peut appartenir aux deux catalogues via des références au même enregistrement. Les catalogues conservent leur ordre éditorial manuel distinct ; la carte est réutilisable et ouvre une fiche unique. Ne pas dupliquer titre, résumé, nature, état, technologies ou preuves ; une modification de la réalisation doit être reflétée dans les vues qui l'utilisent. L'identifiant stable, les collections d'appartenance, l'ordre, les variantes et la gestion des références inconnues seront précisés en 03.2.2 et 03.3. Ce modèle doit respecter F03 et F04, puis les liens directs et rechargements F08.
+Exemple : l'application RPG web peut appartenir aux deux catalogues via des références au même enregistrement. Les catalogues conservent leur ordre éditorial manuel distinct ; la carte est réutilisable et ouvre une fiche unique. Ne pas dupliquer titre, résumé, nature, état, technologies ou preuves ; une modification de la réalisation doit être reflétée dans les vues qui l'utilisent. En 03.2.2 A, l'identifiant stable, le modèle Project et les listes de références ordonnées par catalogue ont été approuvés. Les listes constituent la source de l'appartenance et de l'ordre éditorial ; les détails des variantes et des références inconnues restent à préciser. Voir [Data-Model.md](Data-Model.md). Ce modèle doit respecter F03 et F04, puis les liens directs et rechargements F08.
 
 Le site reste statique et sans back-end, compte ou CMS. Pas de gestion d'état globale imposée sans besoin. Les données exactes, liens, médias, statuts et preuves devront être vérifiés et autorisés avant intégration en session 04 ; pas de contenu privé dans une branche publique ni de preuve fictive.
 
@@ -108,3 +108,7 @@ Validation finale de 03.2.1 reçue le 2027-01-02 ; ensuite 03.2.2 — modélisat
 ## 7. Validation finale 03.2.1
 
 **Validation finale et clôture 03.2.1 — 2027-01-02 :** Le propriétaire valide explicitement les six points : architecture hybride et séparation des responsabilités ; isolation de la nouvelle application dans app/ ; arborescence prévisionnelle et création progressive ; mutualisation des données et composants ; document Architecture.md v0.1.0 ; bilan pédagogique et clôture de la session 03.2.1. Aucune remarque ni modification demandée. La session 03.2.1 est clôturée au niveau conception. Architecture.md v0.1.1 consigne la validation sans modification de fond. L'exercice de répartition des responsabilités a été correctement résolu conceptuellement (4/4) ; aucun nouveau test de code ni contrôle du poste n'est réalisé. Aucun fichier applicatif créé ou modifié, aucune installation, compilation, modification de configuration Pages, de main ni publication. Les modèles de données, composants précis, conventions, tests et routage restent à définir ; versions exactes à confirmer avant 03.4. Points A01–A05 et approche pédagogique mixte maintenus. Prochaine étape : 03.2.2 — modélisation des données en TypeScript, à ouvrir.
+
+## 8. Modélisation — 03.2.2, partie A
+
+Le propriétaire approuve cinq choix préliminaires : découpage de 03.2.2 en quatre parties A–D ; identifiant unique et stable par réalisation ; modèle de base Project ; séparation nature/état ; option B — catalogues constitués de références ordonnées. Le document Data-Model.md v0.1.0 consigne le contrat de base Project et les unions ProjectDomain, ProjectKind, ProjectStatus, ProjectId alias de string, et Catalogs = Record<ProjectDomain, readonly ProjectId[]>. Une collection unique de réalisations ; les listes ordonnées par domaine constituent la source de l'appartenance et de l'ordre éditorial, sans duplication d'une propriété domains. Une réalisation transversale peut être référencée dans chacun des deux catalogues et conserve une fiche unique. Les domaines affichés sont dérivés des listes. Unicité, stabilité des identifiants, existence et absence de doublons des références au sein d'un catalogue sont des exigences à vérifier par contrôles de cohérence : le contrat ne les garantit pas statiquement. Les routes, modèles détaillés, preuves et contenu restent ouverts. Voir [modèle de données v0.1.0](Data-Model.md). Partie A : choix préliminaires approuvés et contrat documenté ; correction/exercice de compréhension à revoir et validation finale de la partie attendue. Ensuite partie B — fiches détaillées, médias et preuves ; C — parcours, compétences et relations ; D — consolidation. Aucun fichier applicatif créé, aucune dépendance installée, compilation ni modification de main ou déploiement. Points A01–A05 maintenus ; versions exactes à confirmer avant 03.4.

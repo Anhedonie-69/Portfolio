@@ -1,7 +1,7 @@
 # Session 03 — Socle et implémentation
 
-Version : 0.1.5  
-Statut : 03.1 et 03.2.1 clôturées ; architecture générale validée ; 03.2.2 à ouvrir  
+Version : 0.1.6  
+Statut : 03.1 et 03.2.1 clôturées ; 03.2.2 A ouverte, choix approuvés et contrat de base documenté  
 Date : 2027-01-02  
 Référence de départ : ac4535960170998c07106d8fecc62560c3c8a7a8
 
@@ -18,7 +18,7 @@ Les maquettes guident l'implémentation ; le contenu définitif, les médias et 
 | Étape | Objet | Livrable / critère de passage | État |
 | --- | --- | --- | --- |
 | 03.1 | Environnement et choix technologiques | Environnement rapporté, langage et familles technologiques validés, gestionnaire et politique de reproductibilité, validation de l’étape | Terminée — clôture validée ; versions exactes à vérifier avant 03.4 |
-| 03.2 | Architecture de l’application | Arborescence, composants, données, conventions et stratégie de tests approuvés | En cours — 03.2.1 clôturée ; 03.2.2 à ouvrir |
+| 03.2 | Architecture de l’application | Arborescence, composants, données, conventions et stratégie de tests approuvés | En cours — 03.2.2 A, modèle de base documenté ; validation finale attendue |
 | 03.3 | Routage et compatibilité GitHub Pages | Stratégie de routes et accès directs/rechargements/404, base et compilation validées | À faire |
 | 03.4 | Initialisation du projet | Configuration React/Vite/Tailwind validée et premier build reproductible | À faire |
 | 03.5 | Intégration du design system | Jetons, polices locales avec licences, monogramme, favicon, styles globaux et responsive | À faire |
@@ -123,7 +123,7 @@ Le propriétaire approuve explicitement les six choix préliminaires : découpag
 | Sous-étape | Objet | État |
 | --- | --- | --- |
 | 03.2.1 | Architecture générale et arborescence | Terminée — Architecture.md v0.1.1, clôture validée |
-| 03.2.2 | Modélisation des données en TypeScript | À faire — prochaine étape à ouvrir |
+| 03.2.2 | Modélisation des données en TypeScript | En cours — partie A, contrat documenté et exercice relu |
 | 03.2.3 | Organisation des composants et responsabilités | À faire |
 | 03.2.4 | Conventions de développement et stratégie de tests | À faire |
 | 03.2.5 | Consolidation, documentation et clôture | À faire |
@@ -137,3 +137,20 @@ Exercice pédagogique de répartition des responsabilités : le propriétaire id
 Validation finale de 03.2.1 reçue le 2027-01-02 ; ensuite 03.2.2 — modélisation des données TypeScript. Versions exactes à confirmer avant 03.4. Points A01–A05 maintenus.
 
 **Validation finale et clôture 03.2.1 — 2027-01-02 :** Le propriétaire valide explicitement les six points : architecture hybride et séparation des responsabilités ; isolation de la nouvelle application dans app/ ; arborescence prévisionnelle et création progressive ; mutualisation des données et composants ; document Architecture.md v0.1.0 ; bilan pédagogique et clôture de la session 03.2.1. Aucune remarque ni modification demandée. La session 03.2.1 est clôturée au niveau conception. Architecture.md v0.1.1 consigne la validation sans modification de fond. L'exercice de répartition des responsabilités a été correctement résolu conceptuellement (4/4) ; aucun nouveau test de code ni contrôle du poste n'est réalisé. Aucun fichier applicatif créé ou modifié, aucune installation, compilation, modification de configuration Pages, de main ni publication. Les modèles de données, composants précis, conventions, tests et routage restent à définir ; versions exactes à confirmer avant 03.4. Points A01–A05 et approche pédagogique mixte maintenus. Prochaine étape : 03.2.2 — modélisation des données en TypeScript, à ouvrir.
+
+## 10. Étape 03.2.2 — Modélisation des données en TypeScript
+
+Le propriétaire approuve cinq choix préliminaires : découpage de 03.2.2 en quatre parties A–D ; identifiant unique et stable par réalisation ; modèle de base Project ; séparation nature/état ; option B — catalogues constitués de références ordonnées.
+
+| Partie | Objet | État |
+| --- | --- | --- |
+| A | Identité et classification des réalisations | Choix approuvés, Data-Model v0.1.0 produit, validation finale attendue |
+| B | Fiches détaillées, médias et preuves | À faire |
+| C | Parcours, compétences et relations | À faire |
+| D | Consolidation des modèles et validation | À faire |
+
+Le document Data-Model.md v0.1.0 consigne le contrat de base Project et les unions ProjectDomain, ProjectKind, ProjectStatus, ProjectId alias de string, et Catalogs = Record<ProjectDomain, readonly ProjectId[]>. Une collection unique de réalisations ; les listes ordonnées par domaine constituent la source de l'appartenance et de l'ordre éditorial, sans duplication d'une propriété domains. Une réalisation transversale peut être référencée dans chacun des deux catalogues et conserve une fiche unique. Les domaines affichés sont dérivés des listes. Unicité, stabilité des identifiants, existence et absence de doublons des références au sein d'un catalogue sont des exigences à vérifier par contrôles de cohérence : le contrat ne les garantit pas statiquement. Les routes, modèles détaillés, preuves et contenu restent ouverts. Voir [Data-Model.md](Data-Model.md) et [Architecture.md](Architecture.md).
+
+Exercice TypeScript n°1 reçu et relu statiquement : structure générale de l'objet, identifiant distinct, deux technologies et déclaration de Catalogs cohérents. Correction à effectuer : guillemet ouvrant manquant sur summary ; nature application et état completed exigés par l'énoncé mais non utilisés ; second-project doit figurer dans game et web. Le parallèle de l'union littérale avec une enum C# est pertinent, préciser que l'union restreint les valeurs à la vérification des types ; finished est refusé pour ProjectStatus (réponse correcte) ; réponse sur les références inexistantes à corriger, ProjectId étant un alias de string, le compilateur n'établit pas l'existence dans la collection. Exemple corrigé et clarification fournis ; aucune compilation ni réussite pratique indépendante attestée. Ne pas publier le code d'exercice erroné comme source applicative.
+
+Partie A : choix préliminaires approuvés et contrat documenté ; correction/exercice de compréhension à revoir et validation finale de la partie attendue. Ensuite partie B — fiches détaillées, médias et preuves ; C — parcours, compétences et relations ; D — consolidation. Aucun fichier applicatif créé, aucune dépendance installée, compilation ni modification de main ou déploiement. Points A01–A05 maintenus ; versions exactes à confirmer avant 03.4.
