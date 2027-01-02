@@ -1,8 +1,8 @@
 # Session 03 — Socle et implémentation
 
-Version : 0.1.3  
-Statut : 03.1 clôturée ; choix technologiques et approche mixte approuvés ; versions exactes à confirmer avant 03.4 ; 03.2 à ouvrir  
-Date : 2027-01-01  
+Version : 0.1.4  
+Statut : 03.1 clôturée ; 03.2 ouverte, orientations 03.2.1 approuvées ; document d'architecture produit, validation finale de 03.2.1 attendue  
+Date : 2027-01-02  
 Référence de départ : ac4535960170998c07106d8fecc62560c3c8a7a8
 
 ## 1. Objectif et cadre
@@ -18,7 +18,7 @@ Les maquettes guident l'implémentation ; le contenu définitif, les médias et 
 | Étape | Objet | Livrable / critère de passage | État |
 | --- | --- | --- | --- |
 | 03.1 | Environnement et choix technologiques | Environnement rapporté, langage et familles technologiques validés, gestionnaire et politique de reproductibilité, validation de l’étape | Terminée — clôture validée ; versions exactes à vérifier avant 03.4 |
-| 03.2 | Architecture de l’application | Arborescence, composants, données, conventions et stratégie de tests approuvés | À faire — prochaine étape à ouvrir |
+| 03.2 | Architecture de l’application | Arborescence, composants, données, conventions et stratégie de tests approuvés | En cours — 03.2.1, architecture générale documentée, validation finale attendue |
 | 03.3 | Routage et compatibilité GitHub Pages | Stratégie de routes et accès directs/rechargements/404, base et compilation validées | À faire |
 | 03.4 | Initialisation du projet | Configuration React/Vite/Tailwind validée et premier build reproductible | À faire |
 | 03.5 | Intégration du design system | Jetons, polices locales avec licences, monogramme, favicon, styles globaux et responsive | À faire |
@@ -115,3 +115,23 @@ L'approche mixte est retenue pour toute l'implémentation : conception commune, 
 **Validation finale et clôture 03.1 — 2027-01-01 :** Le propriétaire valide explicitement les huit points : vérification de l'environnement local et actualisation de Node.js ; npm ; TypeScript strict ; socle technologique cible ; confirmation des versions exactes avant initialisation en 03.4 ; qualité et reproductibilité ; méthode d'apprentissage mixte ; clôture de la session 03.1. Aucune remarque ni modification demandée. La session 03.1 est clôturée au niveau des choix technologiques et du cadre de travail. Référence d'environnement rapportée : Node.js 24.24.0 LTS et npm 11.21.3 ; familles React 19/Vite 8/Tailwind CSS 4 et TypeScript strict retenues. La confirmation des versions exactes et des compatibilités avant toute initialisation en 03.4 est validée comme exigence, non comme contrôle déjà effectué. Aucun nouveau contrôle du poste, installation applicative, build, modification de code, de main ou déploiement. L'approche mixte et les points A01–A05 restent applicables. Prochaine étape : 03.2 — architecture de l'application, à ouvrir ; 03.3 — routage à traiter ensuite avant initialisation.
 
 À l'ouverture de 03.2, proposer et valider l’organisation des sources, les responsabilités des composants, la modélisation TypeScript des données (fiche unique pour les projets transversaux), les conventions et la stratégie de tests. Prévoir lecture guidée ou exercice personnel et revue. Traiter le routage et la préservation des sources existantes avant initialisation.
+
+## 9. Session 03.2 — Architecture de l'application
+
+Le propriétaire approuve explicitement les six choix préliminaires : découpage de 03.2 en cinq sous-étapes ; option C — architecture hybride ; option B — application isolée dans app/ ; arborescence prévisionnelle ; séparation des responsabilités et données communes ; création progressive des fichiers et dossiers. Aucune remarque.
+
+| Sous-étape | Objet | État |
+| --- | --- | --- |
+| 03.2.1 | Architecture générale et arborescence | Orientations approuvées, Architecture.md v0.1.0 produit, validation finale attendue |
+| 03.2.2 | Modélisation des données en TypeScript | À faire |
+| 03.2.3 | Organisation des composants et responsabilités | À faire |
+| 03.2.4 | Conventions de développement et stratégie de tests | À faire |
+| 03.2.5 | Consolidation, documentation et clôture | À faire |
+
+Le document Architecture.md v0.1.0 consigne ces orientations : application React/TypeScript dans app/ et documentation Docs/ à la racine ; organisation par catégories techniques et regroupements fonctionnels lorsque justifiés, src/assets, components, pages, data, types, styles et utils si nécessaire ; point d'entrée et composition principale ; sources anciennes préservées, une source de données par réalisation et fiche unique pour les projets transversaux. Les règles de sélection et d'ordre éditorial, modèles TypeScript, composantisation précise, conventions, tests et routage restent à détailler. La stratégie de compilation et le traitement des sources historiques seront validés avant implémentation/publication. Voir [Architecture.md](Architecture.md).
+
+Au commit c8246aeb59c978e374632e3444053dcc2da8592c, index.html, assets/projects.js et tailwind.config.js ont été vérifiés présents ; app/package.json et app/index.html non trouvés (404). Contrôle limité à ces chemins et aux documents consultés, pas un inventaire exhaustif du répertoire. Aucun fichier applicatif créé, déplacé ou modifié ; aucune installation, compilation, configuration Pages ni publication.
+
+Exercice pédagogique de répartition des responsabilités : le propriétaire identifie correctement data (titre et description), types (contrat TypeScript), components (affichage de la carte) et pages (sélection et composition du catalogue). La logique de sélection peut être extraite ultérieurement si réutilisée ; l’ordre éditorial appartient aux données/configuration et la page orchestre. Réponse conceptuelle correcte, aucune exécution de code ni maîtrise globale attestée.
+
+Validation finale de 03.2.1 attendue ; ensuite 03.2.2 — modélisation des données TypeScript. Versions exactes à confirmer avant 03.4. Points A01–A05 maintenus.

@@ -1,6 +1,6 @@
 # Point de reprise — refonte du portfolio
 
-Date : 2027-01-01
+Date : 2027-01-02
 Branche de travail : feature/portfolio-redesign
 Commit de référence initial : d1a4297179c4a787b91a51acc4a28c82dc881d28
 
@@ -50,6 +50,8 @@ Commit de référence initial : d1a4297179c4a787b91a51acc4a28c82dc881d28
 
 - **Validation finale et clôture 03.1 — 2027-01-01 :** Le propriétaire valide explicitement les huit points : vérification de l'environnement local et actualisation de Node.js ; npm ; TypeScript strict ; socle technologique cible ; confirmation des versions exactes avant initialisation en 03.4 ; qualité et reproductibilité ; méthode d'apprentissage mixte ; clôture de la session 03.1. Aucune remarque ni modification demandée. La session 03.1 est clôturée au niveau des choix technologiques et du cadre de travail. Référence d'environnement rapportée : Node.js 24.24.0 LTS et npm 11.21.3 ; familles React 19/Vite 8/Tailwind CSS 4 et TypeScript strict retenues. La confirmation des versions exactes et des compatibilités avant toute initialisation en 03.4 est validée comme exigence, non comme contrôle déjà effectué. Aucun nouveau contrôle du poste, installation applicative, build, modification de code, de main ou déploiement. L'approche mixte et les points A01–A05 restent applicables. Prochaine étape : 03.2 — architecture de l'application, à ouvrir ; 03.3 — routage à traiter ensuite avant initialisation.
 
+- 03.2.1 : Le propriétaire approuve explicitement les six choix préliminaires : découpage de 03.2 en cinq sous-étapes ; option C — architecture hybride ; option B — application isolée dans app/ ; arborescence prévisionnelle ; séparation des responsabilités et données communes ; création progressive des fichiers et dossiers. Aucune remarque. Le document Architecture.md v0.1.0 consigne ces orientations : application React/TypeScript dans app/ et documentation Docs/ à la racine ; organisation par catégories techniques et regroupements fonctionnels lorsque justifiés, src/assets, components, pages, data, types, styles et utils si nécessaire ; point d'entrée et composition principale ; sources anciennes préservées, une source de données par réalisation et fiche unique pour les projets transversaux. Les règles de sélection et d'ordre éditorial, modèles TypeScript, composantisation précise, conventions, tests et routage restent à détailler. La stratégie de compilation et le traitement des sources historiques seront validés avant implémentation/publication. Au commit c8246aeb59c978e374632e3444053dcc2da8592c, index.html, assets/projects.js et tailwind.config.js ont été vérifiés présents ; app/package.json et app/index.html non trouvés (404). Contrôle limité à ces chemins et aux documents consultés, pas un inventaire exhaustif du répertoire. Aucun fichier applicatif créé, déplacé ou modifié ; aucune installation, compilation, configuration Pages ni publication. Exercice pédagogique de répartition des responsabilités : le propriétaire identifie correctement data (titre et description), types (contrat TypeScript), components (affichage de la carte) et pages (sélection et composition du catalogue). La logique de sélection peut être extraite ultérieurement si réutilisée ; l’ordre éditorial appartient aux données/configuration et la page orchestre. Réponse conceptuelle correcte, aucune exécution de code ni maîtrise globale attestée. Validation finale de 03.2.1 attendue ; ensuite 03.2.2 — modélisation des données TypeScript. Versions exactes à confirmer avant 03.4. Points A01–A05 maintenus.
+
 ## Documents
 - [Audit initial](Portfolio-Audit.md)
 - [ADR-001 — Socle technologique](ADR-001-Technology-Stack.md)
@@ -61,13 +63,14 @@ Commit de référence initial : d1a4297179c4a787b91a51acc4a28c82dc881d28
 - [Session 01 — conception fonctionnelle](Session-01-Functional-Design.md)
 - [Session 02 — design et identité visuelle](Session-02-Visual-Design.md)
 - [Session 03 — socle et implémentation](Session-03-Technical-Implementation.md)
+- [Architecture — organisation de l'application](Architecture.md)
 - [Design system — choix validés](Design/Design-System.md)
 - [Design-Handoff — référence de transmission vers le socle](Design/Design-Handoff.md)
 - [Maquettes desktop — suivi](Design/Mockups/Desktop/README.md)
 - [Maquettes mobiles — suivi](Design/Mockups/Mobile/README.md)
 
 ## Reprise
-**Session 03.2 — Architecture de l’application, à ouvrir.** Clôture de 03.1 approuvée le 2027-01-01 sur les huit critères, sans remarque. Voir [Session 03 v0.1.3](Session-03-Technical-Implementation.md), [ADR-001](ADR-001-Technology-Stack.md), [cahier des charges](Functional-Requirements.md) et [Design-Handoff](Design/Design-Handoff.md). Proposer arborescence, responsabilités des composants, modèles de données TypeScript, conventions et stratégie de tests ; prévoir travail pédagogique mixte. Les versions directes exactes et compatibilités sont à confirmer avant 03.4 après décisions 03.2–03.3 ; aucun code, configuration, routage ou déploiement modifié. Points A01–A05 maintenus.
+**Session 03.2.1 — Architecture générale et arborescence, validation finale attendue.** 03.2 ouverte ; cinq sous-étapes et six choix préliminaires approuvés, Architecture v0.1.0 produit (hybride, app/ isolée, arborescence prévisionnelle et données communes). Exercice de répartition des responsabilités correctement résolu conceptuellement. Voir [Architecture.md](Architecture.md), [Session 03 v0.1.4](Session-03-Technical-Implementation.md) et [ADR-001](ADR-001-Technology-Stack.md). Après validation finale, reprendre par 03.2.2 — modèles de données TypeScript. Les versions exactes et compatibilités restent à confirmer avant 03.4. Aucun changement de code, site, routage ou déploiement. Points A01–A05 maintenus.
 
 La clôture de la session 01 concerne la conception fonctionnelle et le périmètre, non le développement ou la publication du futur site. Les vérifications de rendu mobile dans un navigateur, d'accessibilité, de performances et de liens externes restent planifiées. Les vérifications statiques et isolées de la maquette de composants mobiles sont documentées. Aucun build React n'a été lancé.
 
