@@ -1,7 +1,7 @@
 # Session 03 — Socle et implémentation
 
-Version : 0.1.4  
-Statut : 03.1 clôturée ; 03.2 ouverte, orientations 03.2.1 approuvées ; document d'architecture produit, validation finale de 03.2.1 attendue  
+Version : 0.1.5  
+Statut : 03.1 et 03.2.1 clôturées ; architecture générale validée ; 03.2.2 à ouvrir  
 Date : 2027-01-02  
 Référence de départ : ac4535960170998c07106d8fecc62560c3c8a7a8
 
@@ -18,7 +18,7 @@ Les maquettes guident l'implémentation ; le contenu définitif, les médias et 
 | Étape | Objet | Livrable / critère de passage | État |
 | --- | --- | --- | --- |
 | 03.1 | Environnement et choix technologiques | Environnement rapporté, langage et familles technologiques validés, gestionnaire et politique de reproductibilité, validation de l’étape | Terminée — clôture validée ; versions exactes à vérifier avant 03.4 |
-| 03.2 | Architecture de l’application | Arborescence, composants, données, conventions et stratégie de tests approuvés | En cours — 03.2.1, architecture générale documentée, validation finale attendue |
+| 03.2 | Architecture de l’application | Arborescence, composants, données, conventions et stratégie de tests approuvés | En cours — 03.2.1 clôturée ; 03.2.2 à ouvrir |
 | 03.3 | Routage et compatibilité GitHub Pages | Stratégie de routes et accès directs/rechargements/404, base et compilation validées | À faire |
 | 03.4 | Initialisation du projet | Configuration React/Vite/Tailwind validée et premier build reproductible | À faire |
 | 03.5 | Intégration du design system | Jetons, polices locales avec licences, monogramme, favicon, styles globaux et responsive | À faire |
@@ -122,8 +122,8 @@ Le propriétaire approuve explicitement les six choix préliminaires : découpag
 
 | Sous-étape | Objet | État |
 | --- | --- | --- |
-| 03.2.1 | Architecture générale et arborescence | Orientations approuvées, Architecture.md v0.1.0 produit, validation finale attendue |
-| 03.2.2 | Modélisation des données en TypeScript | À faire |
+| 03.2.1 | Architecture générale et arborescence | Terminée — Architecture.md v0.1.1, clôture validée |
+| 03.2.2 | Modélisation des données en TypeScript | À faire — prochaine étape à ouvrir |
 | 03.2.3 | Organisation des composants et responsabilités | À faire |
 | 03.2.4 | Conventions de développement et stratégie de tests | À faire |
 | 03.2.5 | Consolidation, documentation et clôture | À faire |
@@ -134,4 +134,6 @@ Au commit c8246aeb59c978e374632e3444053dcc2da8592c, index.html, assets/projects.
 
 Exercice pédagogique de répartition des responsabilités : le propriétaire identifie correctement data (titre et description), types (contrat TypeScript), components (affichage de la carte) et pages (sélection et composition du catalogue). La logique de sélection peut être extraite ultérieurement si réutilisée ; l’ordre éditorial appartient aux données/configuration et la page orchestre. Réponse conceptuelle correcte, aucune exécution de code ni maîtrise globale attestée.
 
-Validation finale de 03.2.1 attendue ; ensuite 03.2.2 — modélisation des données TypeScript. Versions exactes à confirmer avant 03.4. Points A01–A05 maintenus.
+Validation finale de 03.2.1 reçue le 2027-01-02 ; ensuite 03.2.2 — modélisation des données TypeScript. Versions exactes à confirmer avant 03.4. Points A01–A05 maintenus.
+
+**Validation finale et clôture 03.2.1 — 2027-01-02 :** Le propriétaire valide explicitement les six points : architecture hybride et séparation des responsabilités ; isolation de la nouvelle application dans app/ ; arborescence prévisionnelle et création progressive ; mutualisation des données et composants ; document Architecture.md v0.1.0 ; bilan pédagogique et clôture de la session 03.2.1. Aucune remarque ni modification demandée. La session 03.2.1 est clôturée au niveau conception. Architecture.md v0.1.1 consigne la validation sans modification de fond. L'exercice de répartition des responsabilités a été correctement résolu conceptuellement (4/4) ; aucun nouveau test de code ni contrôle du poste n'est réalisé. Aucun fichier applicatif créé ou modifié, aucune installation, compilation, modification de configuration Pages, de main ni publication. Les modèles de données, composants précis, conventions, tests et routage restent à définir ; versions exactes à confirmer avant 03.4. Points A01–A05 et approche pédagogique mixte maintenus. Prochaine étape : 03.2.2 — modélisation des données en TypeScript, à ouvrir.

@@ -1,7 +1,7 @@
 # ADR-001 — Socle technologique
 
 Date : 2026-12-28
-Statut : 03.1 clôturée ; orientations d'architecture générale approuvées en 03.2.1 ; versions précises, routage, structure détaillée et tests à définir.
+Statut : 03.1 clôturée ; architecture générale approuvée et 03.2.1 clôturée le 2027-01-02 ; versions précises, routage, structure détaillée et tests à définir.
 
 ## Décision
 - React pour l'interface et les composants.
@@ -34,7 +34,7 @@ Les huit critères ont été validés par le propriétaire sans remarque. Les ve
 ## Orientations d'architecture approuvées — 03.2.1 (2027-01-02)
 
 - Architecture hybride par catégories techniques avec regroupements fonctionnels justifiés, nouvelle application isolée dans app/ ; anciennes sources conservées à ce stade.
-- Arborescence prévisionnelle, séparation des responsabilités, données communes et création progressive approuvées ; aucun fichier applicatif créé. Voir [Architecture.md](Architecture.md). Validation finale 03.2.1 attendue ; modèles, composants, conventions, tests et routage restent à préciser.
+- Arborescence prévisionnelle, séparation des responsabilités, données communes et création progressive approuvées ; aucun fichier applicatif créé. Voir [Architecture.md](Architecture.md). Validation finale des six critères reçue le 2027-01-02 sans remarque ; [Architecture v0.1.1](Architecture.md) approuvée au niveau conception. Modèles, composants, conventions, tests et routage restent à préciser ; prochaine étape 03.2.2 — modélisation des données en TypeScript.
 
 ## Contraintes
 Ne pas modifier la configuration actuelle de GitHub Pages ni la branche main avant validation de la migration et procédure de publication. Les versions et le workflow ne sont pas encore implémentés.

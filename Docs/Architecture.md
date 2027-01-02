@@ -1,7 +1,7 @@
 # Architecture de l'application — Portfolio
 
-Version : 0.1.0  
-Statut : orientations 03.2.1 approuvées ; validation finale de l'étape attendue ; détails 03.2.2–03.2.4 à définir  
+Version : 0.1.1  
+Statut : 03.2.1 clôturée ; architecture générale et arborescence validées ; détails 03.2.2–03.2.4 à définir  
 Date : 2027-01-02  
 Branche : `feature/portfolio-redesign`  
 Référence examinée : `c8246aeb59c978e374632e3444053dcc2da8592c`
@@ -103,4 +103,8 @@ Exercice pédagogique de répartition des responsabilités : le propriétaire id
 | 03.3 | Routage, comportement 404 et liens directs, base et compilation pour GitHub Pages |
 | 03.4 | Compatibilité et versions exactes des dépendances approuvées avant initialisation, génération contrôlée, installation, build et tests prévus |
 
-Validation finale de 03.2.1 attendue ; ensuite 03.2.2 — modélisation des données TypeScript. Versions exactes à confirmer avant 03.4. Points A01–A05 maintenus.
+Validation finale de 03.2.1 reçue le 2027-01-02 ; ensuite 03.2.2 — modélisation des données TypeScript. Versions exactes à confirmer avant 03.4. Points A01–A05 maintenus.
+
+## 7. Validation finale 03.2.1
+
+**Validation finale et clôture 03.2.1 — 2027-01-02 :** Le propriétaire valide explicitement les six points : architecture hybride et séparation des responsabilités ; isolation de la nouvelle application dans app/ ; arborescence prévisionnelle et création progressive ; mutualisation des données et composants ; document Architecture.md v0.1.0 ; bilan pédagogique et clôture de la session 03.2.1. Aucune remarque ni modification demandée. La session 03.2.1 est clôturée au niveau conception. Architecture.md v0.1.1 consigne la validation sans modification de fond. L'exercice de répartition des responsabilités a été correctement résolu conceptuellement (4/4) ; aucun nouveau test de code ni contrôle du poste n'est réalisé. Aucun fichier applicatif créé ou modifié, aucune installation, compilation, modification de configuration Pages, de main ni publication. Les modèles de données, composants précis, conventions, tests et routage restent à définir ; versions exactes à confirmer avant 03.4. Points A01–A05 et approche pédagogique mixte maintenus. Prochaine étape : 03.2.2 — modélisation des données en TypeScript, à ouvrir.
